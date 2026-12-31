@@ -194,9 +194,91 @@
   pointer-events: auto;
 }
 
-/* Smooth Logo & Heading Fade-In */
+/* Animated Brand Emblem Lockup (Navbar & Footer) */
 .brand-link {
-  animation: tph-fade-in 0.55s var(--ease-luxury) both;
+  animation: tph-brand-entrance 0.85s var(--ease-luxury) both;
+}
+
+.brand-orbit-ring {
+  animation: tph-globe-spin 16s linear infinite;
+}
+
+.brand-aura {
+  animation: tph-brand-aura-pulse 4.5s ease-in-out infinite;
+}
+
+.brand-logo-img {
+  animation: tph-brand-float 5.5s ease-in-out infinite;
+}
+
+.brand-logo-stage::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: linear-gradient(115deg, transparent 36%, rgba(255, 255, 255, 0.65) 50%, transparent 64%) no-repeat;
+  background-size: 260% 100%;
+  background-position: 180% 0;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 3;
+  animation: tph-logo-sheen 6.5s ease-in-out infinite;
+}
+
+.brand-link:hover .brand-logo-img {
+  animation-play-state: paused;
+  transform: scale(1.09) translateY(-2px) rotate(-2deg);
+  filter: drop-shadow(0 10px 20px rgba(224, 159, 36, 0.36));
+}
+
+.brand-link:hover .brand-orbit-ring {
+  border-color: rgba(224, 159, 36, 0.9);
+  animation-duration: 6.5s;
+}
+
+@keyframes tph-brand-entrance {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) scale(0.82);
+  }
+  70% {
+    opacity: 1;
+    transform: translate3d(0, 1px, 0) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes tph-brand-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-2.5px) scale(1.018); }
+}
+
+@keyframes tph-brand-aura-pulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.07);
+  }
+}
+
+@keyframes tph-logo-sheen {
+  0%, 70% {
+    opacity: 0;
+    background-position: 180% 0;
+  }
+  80% {
+    opacity: 0.78;
+  }
+  94%, 100% {
+    opacity: 0;
+    background-position: -80% 0;
+  }
 }
 
 @keyframes tph-fade-in {
@@ -1146,7 +1228,13 @@ html.gsap-managed [data-reveal] {
   .tph-preloader-plane,
   .globe-orbit-ring,
   .cloud-drift-layer,
-  .plane-window-cloud {
+  .plane-window-cloud,
+  .brand-link,
+  .brand-orbit-ring,
+  .brand-aura,
+  .brand-logo-img,
+  .brand-logo-stage::after,
+  .footer-logo-img {
     transform: none !important;
     animation: none !important;
   }

@@ -36,12 +36,17 @@
       </div>
 
       <div class="container nav-bar">
-        <a href="index.html" class="brand-link" aria-label="${TPHStore.escapeHtml(company.brandName)} Home">
-          <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)} Logo" class="brand-badge" />
-          <div>
-            <span class="brand-name">${TPHStore.escapeHtml(company.brandName)}</span>
-            <span class="brand-sub">${TPHStore.escapeHtml(company.tagline)}</span>
-          </div>
+        <a href="index.html" class="brand-link" aria-label="${TPHStore.escapeHtml(company.brandName)} — ${TPHStore.escapeHtml(company.tagline)}">
+          <span class="brand-logo-stage">
+            <span class="brand-aura" aria-hidden="true"></span>
+            <span class="brand-orbit-ring" aria-hidden="true">
+              <span class="brand-orbit-plane">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+              </span>
+            </span>
+            <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)} Logo" class="brand-logo-img" />
+          </span>
+          <span class="sr-only">${TPHStore.escapeHtml(company.brandName)} — ${TPHStore.escapeHtml(company.tagline)}</span>
         </a>
 
         <nav class="desktop-nav" aria-label="Main Navigation">
@@ -129,10 +134,9 @@
 
     drawer.innerHTML = `
       <div class="mobile-drawer-head">
-        <div>
-          <strong class="font-display" style="font-size:1.05rem;">${TPHStore.escapeHtml(company.brandName)}</strong>
-          <div style="font-size:0.72rem; color:var(--tph-gold);">${TPHStore.escapeHtml(company.tagline)}</div>
-        </div>
+        <a href="index.html" class="mobile-drawer-brand" aria-label="${TPHStore.escapeHtml(company.brandName)} Home">
+          <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)} Logo" class="mobile-drawer-logo" />
+        </a>
         <button type="button" id="tph-mobile-close" class="circle-btn" aria-label="Close navigation menu">&times;</button>
       </div>
       <div class="mobile-drawer-links">
@@ -174,13 +178,9 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.9rem;">
-              <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)}" style="width:52px; height:52px; border-radius:50%; background:#fff; padding:2px; object-fit:contain; border:1px solid var(--tph-gold);" />
-              <div>
-                <div class="font-display" style="font-size:1.15rem; font-weight:600; color:var(--tph-teal);">${TPHStore.escapeHtml(company.brandName)}</div>
-                <div style="font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tph-gold-deep);">${TPHStore.escapeHtml(company.tagline)}</div>
-              </div>
-            </div>
+            <a href="index.html" class="footer-logo-link" aria-label="${TPHStore.escapeHtml(company.brandName)} Home">
+              <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)} Logo" class="footer-logo-img" />
+            </a>
             <p style="font-size:0.86rem; color:var(--tph-ink-muted); margin:0 0 1rem; max-width:34ch;">
               End-to-end holiday planning, visa documentation, flights, hotels, cruises, and forex backed by our Mumbai, Gurugram, and Turkey teams.
             </p>
