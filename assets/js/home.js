@@ -367,7 +367,7 @@
             <article class="card card-lift testimonial-card" data-reveal>
               <button type="button" class="card-media" data-review-id="${TPHStore.escapeHtml(r.id)}" style="border:0; padding:0; width:100%; cursor:pointer; text-align:left;">
                 <img src="${TPHStore.escapeHtml(r.posterUrl || "assets/images/hero/hero-serenity.jpg")}" alt="${TPHStore.escapeHtml(r.customerName)}" loading="lazy" class="media-zoom" />
-                <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,45,48,0.2), rgba(5,45,48,0.82)); display:flex; align-items:flex-end; justify-content:space-between; padding:1rem;">
+                <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(7,32,54,0.2), rgba(7,32,54,0.82)); display:flex; align-items:flex-end; justify-content:space-between; padding:1rem;">
                   <span class="badge badge-gold">${TPHStore.escapeHtml(r.destination)}</span>
                   ${hasVid ? `<span class="play-badge" style="width:38px; height:38px;">&#9654;</span>` : `<span class="badge badge-dark">Verified Review</span>`}
                 </div>

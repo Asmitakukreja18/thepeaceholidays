@@ -233,7 +233,7 @@
       stage.innerHTML = `
         <div style="position:relative; width:100%; height:100%;">
           <img src="${escapeHtml(item.posterUrl || "assets/images/hero/hero-serenity.jpg")}" alt="${escapeHtml(item.title)}" style="width:100%; height:100%; object-fit:cover; opacity:0.62;" />
-          <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:1.5rem; color:var(--tph-ivory); background:rgba(5,45,48,0.55);">
+          <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:1.5rem; color:var(--tph-ivory); background:rgba(7,32,54,0.55);">
             <span class="badge badge-gold">Video Slot Ready</span>
             <p style="margin:0.75rem 0 0; max-width:36ch; font-size:0.9rem;">Upload the real MP4 / WebM video or YouTube / Vimeo link for this item in <strong>admin.html</strong>.</p>
           </div>

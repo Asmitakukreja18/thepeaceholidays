@@ -222,7 +222,7 @@
             <button type="button" class="card card-lift" data-dvid="${TPHStore.escapeHtml(v.id)}" style="text-align:left; cursor:pointer; padding:0;">
               <div class="card-media">
                 <img src="${TPHStore.escapeHtml(v.posterUrl || dest.image)}" alt="${TPHStore.escapeHtml(v.title)}" loading="lazy" class="media-zoom" />
-                <div style="position:absolute; inset:0; background:rgba(5,45,48,0.45); display:flex; align-items:center; justify-content:center;">
+                <div style="position:absolute; inset:0; background:rgba(7,32,54,0.45); display:flex; align-items:center; justify-content:center;">
                   <span class="play-badge">&#9654;</span>
                 </div>
               </div>

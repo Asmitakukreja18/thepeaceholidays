@@ -1,15 +1,15 @@
 /* ==========================================================================
    THE PEACE HOLIDAYS — OFFICIAL LOGO LIGHT LUXURY COLOUR TOKENS
-   Airy Cream Ivory (#FFF9ED) + Crisp White (#FFFFFF) + Royal Gold (#D6A12B) +
-   Soft Sky Accent (#EBF6FC / #4BA7DB) + Refined Dark Teal Typography (#0E3D42)
+   Warm Ivory (#FFFAF0) + Crisp White (#FFFFFF) + Royal Gold (#E09F24) +
+   Sky Blue (#4BA7DB / #EEF7FC) + Deep Ocean Navy (#0B304D) — Zero Green Cast
    ========================================================================== */
 
 :root {
-  /* Official Logo Brand Palette (Light & Airy, Zero Heavy Green Walls) */
-  --tph-teal: #0e3d42;
-  --tph-teal-dark: #09292d;
-  --tph-teal-mid: #16555c;
-  --tph-teal-soft: rgba(14, 61, 66, 0.06);
+  /* Official Logo Brand Palette (Ocean Navy + Royal Gold + Sky Blue + Warm Ivory) */
+  --tph-teal: #0b304d;
+  --tph-teal-dark: #072036;
+  --tph-teal-mid: #164b75;
+  --tph-teal-soft: rgba(11, 48, 77, 0.06);
   --tph-gold: #e09f24;
   --tph-gold-deep: #be8012;
   --tph-gold-soft: rgba(224, 159, 36, 0.14);
@@ -19,15 +19,15 @@
   --tph-sand: #f6efe0;
   --tph-sand-deep: #eadec6;
   --tph-white: #ffffff;
-  --tph-ink: #173034;
-  --tph-ink-muted: #52676b;
+  --tph-ink: #0f253a;
+  --tph-ink-muted: #4b6175;
 
   /* Borders & Shadows */
-  --tph-border: rgba(14, 61, 66, 0.11);
-  --tph-border-strong: rgba(14, 61, 66, 0.22);
-  --tph-shadow-sm: 0 4px 16px rgba(14, 61, 66, 0.05);
-  --tph-shadow-md: 0 12px 32px rgba(14, 61, 66, 0.08);
-  --tph-shadow-lg: 0 24px 56px rgba(14, 61, 66, 0.13);
+  --tph-border: rgba(11, 48, 77, 0.11);
+  --tph-border-strong: rgba(11, 48, 77, 0.22);
+  --tph-shadow-sm: 0 4px 16px rgba(11, 48, 77, 0.06);
+  --tph-shadow-md: 0 12px 32px rgba(11, 48, 77, 0.09);
+  --tph-shadow-lg: 0 24px 56px rgba(11, 48, 77, 0.14);
 
   /* Typography */
   --font-display: "Playfair Display", Georgia, "Times New Roman", serif;

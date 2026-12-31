@@ -110,8 +110,8 @@
         </div>
         <div class="tph-map-stage">
           <svg viewBox="0 0 760 220" fill="none" class="tph-map-svg" aria-label="Travel route map from India to Europe, Dubai, and Southeast Asia">
-            <path d="M20 55H740M20 110H740M20 165H740" stroke="rgba(14,61,66,0.08)" stroke-width="1" />
-            <path d="M160 15V205M380 15V205M600 15V205" stroke="rgba(14,61,66,0.08)" stroke-width="1" />
+            <path d="M20 55H740M20 110H740M20 165H740" stroke="rgba(11,48,77,0.08)" stroke-width="1" />
+            <path d="M160 15V205M380 15V205M600 15V205" stroke="rgba(11,48,77,0.08)" stroke-width="1" />
 
             <!-- Flight Route Arcs -->
             <path class="tph-map-arc" d="M 380 135 Q 250 38 118 68" stroke="#E09F24" stroke-width="2" stroke-dasharray="5 5" />
@@ -123,8 +123,8 @@
             <!-- Hub Markers -->
             <g class="tph-map-hub">
               <circle cx="118" cy="68" r="10" fill="rgba(75,167,219,0.2)" />
-              <circle cx="118" cy="68" r="4" fill="#0E3D42" />
-              <text x="118" y="92" text-anchor="middle" fill="#0E3D42" font-size="11" font-weight="600">Europe / UK</text>
+              <circle cx="118" cy="68" r="4" fill="#0B304D" />
+              <text x="118" y="92" text-anchor="middle" fill="#0B304D" font-size="11" font-weight="600">Europe / UK</text>
             </g>
             <g class="tph-map-hub">
               <circle cx="195" cy="72" r="11" fill="rgba(224,159,36,0.22)" />
@@ -133,23 +133,23 @@
             </g>
             <g class="tph-map-hub">
               <circle cx="268" cy="112" r="9" fill="rgba(75,167,219,0.2)" />
-              <circle cx="268" cy="112" r="4" fill="#0E3D42" />
-              <text x="268" y="135" text-anchor="middle" fill="#0E3D42" font-size="11" font-weight="600">Dubai / UAE</text>
+              <circle cx="268" cy="112" r="4" fill="#0B304D" />
+              <text x="268" y="135" text-anchor="middle" fill="#0B304D" font-size="11" font-weight="600">Dubai / UAE</text>
             </g>
             <g class="tph-map-hub">
               <circle cx="380" cy="135" r="14" fill="rgba(224,159,36,0.28)" />
-              <circle cx="380" cy="135" r="5.5" fill="#0E3D42" />
-              <text x="380" y="164" text-anchor="middle" fill="#0E3D42" font-size="12" font-weight="700">Mumbai &amp; Gurugram</text>
+              <circle cx="380" cy="135" r="5.5" fill="#0B304D" />
+              <text x="380" y="164" text-anchor="middle" fill="#0B304D" font-size="12" font-weight="700">Mumbai &amp; Gurugram</text>
             </g>
             <g class="tph-map-hub">
               <circle cx="565" cy="112" r="9" fill="rgba(75,167,219,0.2)" />
-              <circle cx="565" cy="112" r="4" fill="#0E3D42" />
-              <text x="565" y="96" text-anchor="middle" fill="#0E3D42" font-size="11" font-weight="600">Singapore &amp; Vietnam</text>
+              <circle cx="565" cy="112" r="4" fill="#0B304D" />
+              <text x="565" y="96" text-anchor="middle" fill="#0B304D" font-size="11" font-weight="600">Singapore &amp; Vietnam</text>
             </g>
             <g class="tph-map-hub">
               <circle cx="645" cy="152" r="10" fill="rgba(75,167,219,0.2)" />
-              <circle cx="645" cy="152" r="4.5" fill="#0E3D42" />
-              <text x="645" y="176" text-anchor="middle" fill="#0E3D42" font-size="11" font-weight="600">Bali &amp; Australia</text>
+              <circle cx="645" cy="152" r="4.5" fill="#0B304D" />
+              <text x="645" y="176" text-anchor="middle" fill="#0B304D" font-size="11" font-weight="600">Bali &amp; Australia</text>
             </g>
           </svg>
         </div>
