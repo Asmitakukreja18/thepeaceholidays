@@ -62,54 +62,63 @@
       const priority = box.dataset.priority === "true";
       const hoverOnly = box.dataset.hoverOnly === "true";
       let userPaused = false;
-      let videoEl = null;
+      let videoEl = box.querySelector("video");
 
       const toggleBtn = box.querySelector(".video-toggle-btn");
 
       function attachVideo() {
-        if (videoEl) return videoEl;
-        videoEl = document.createElement("video");
-        videoEl.muted = true;
-        videoEl.defaultMuted = true;
-        videoEl.loop = true;
-        videoEl.autoplay = !hoverOnly && priority;
-        videoEl.playsInline = true;
-        videoEl.setAttribute("muted", "");
-        videoEl.setAttribute("playsinline", "");
-        videoEl.preload = priority ? "auto" : "metadata";
         const img = box.querySelector("img");
-        if (img) videoEl.poster = img.getAttribute("src") || "";
+        if (!videoEl) {
+          videoEl = document.createElement("video");
+          videoEl.muted = true;
+          videoEl.defaultMuted = true;
+          videoEl.loop = true;
+          videoEl.autoplay = !hoverOnly;
+          videoEl.playsInline = true;
+          videoEl.setAttribute("muted", "");
+          videoEl.setAttribute("playsinline", "");
+          videoEl.preload = priority ? "auto" : "metadata";
+          if (img) videoEl.poster = img.getAttribute("src") || "";
 
-        if (webm) {
-          const s = document.createElement("source");
-          s.src = webm;
-          s.type = "video/webm";
-          videoEl.appendChild(s);
-        }
-        if (mp4) {
-          const s = document.createElement("source");
-          s.src = mp4;
-          if (!/\.mov(\?|$)/i.test(mp4)) {
-            s.type = "video/mp4";
+          if (webm) {
+            const s = document.createElement("source");
+            s.src = webm;
+            s.type = "video/webm";
+            videoEl.appendChild(s);
           }
-          videoEl.appendChild(s);
+          if (mp4) {
+            const s = document.createElement("source");
+            s.src = mp4;
+            if (!/\.mov(\?|$)/i.test(mp4)) {
+              s.type = "video/mp4";
+            }
+            videoEl.appendChild(s);
+          }
+
+          if (img) {
+            img.insertAdjacentElement("afterend", videoEl);
+          } else {
+            box.appendChild(videoEl);
+          }
         }
 
-        const markPlaying = () => box.classList.add("is-playing");
-        videoEl.addEventListener("loadeddata", markPlaying);
-        videoEl.addEventListener("canplay", markPlaying);
-        videoEl.addEventListener("playing", markPlaying);
-        videoEl.addEventListener("error", () => {
-          box.classList.remove("is-playing");
-        });
-
-        box.insertBefore(videoEl, box.firstChild.nextSibling);
-        if (videoEl.readyState >= 2) markPlaying();
+        if (!videoEl.dataset.tphBound) {
+          videoEl.dataset.tphBound = "1";
+          const markPlaying = () => box.classList.add("is-playing");
+          videoEl.addEventListener("loadeddata", markPlaying);
+          videoEl.addEventListener("canplay", markPlaying);
+          videoEl.addEventListener("playing", markPlaying);
+          videoEl.addEventListener("error", () => {
+            box.classList.remove("is-playing");
+          });
+          if (videoEl.readyState >= 2) markPlaying();
+        }
         return videoEl;
       }
 
       function playVideo() {
-        if (reducedMotion() || userPaused) return;
+        if (userPaused) return;
+        if (reducedMotion() && !priority) return;
         const v = attachVideo();
         const p = v.play();
         if (p && typeof p.catch === "function") {

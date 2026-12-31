@@ -735,12 +735,23 @@ textarea {
   transition: opacity 0.45s ease, transform 0.75s var(--ease-luxury);
 }
 
+.ambient-video-box img {
+  z-index: 1;
+  opacity: 1;
+}
+
 .ambient-video-box video {
+  z-index: 2;
   opacity: 0;
 }
 
 .ambient-video-box.is-playing video {
   opacity: 1;
+}
+
+.ambient-video-box.is-playing img {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .video-toggle-btn {
