@@ -21,6 +21,7 @@ assert(htmlFiles.length >= 14, "Expected at least 14 HTML pages");
 for (const hf of htmlFiles) {
   const txt = fs.readFileSync(path.join(ROOT, hf), "utf8");
   assert(txt.includes('name="viewport"'), `Missing viewport in ${hf}`);
+  assert(!txt.includes("tph-preloader-flight") && !txt.includes("PREPARING YOUR JOURNEY"), `Orphaned old preloader markup found in ${hf}`);
   for (const m of txt.matchAll(/(?:href|src)="(assets\/[^"]+)"/g)) {
     const assetPath = path.join(ROOT, m[1]);
     assert(fs.existsSync(assetPath), `Missing asset ${m[1]} referenced in ${hf}`);
