@@ -25,8 +25,14 @@
     <!-- 1. CINEMATIC FULL-SCREEN VIDEO HERO -->
     <section class="hero-section" id="hero-section">
       <div class="hero-media" id="hero-media-slot">
-        <div class="ambient-video-box">
-          <img src="assets/images/hero/hero-serenity.jpg" alt="The Peace Holidays scenic horizon" class="media-zoom" />
+        <div class="ambient-video-box"
+             data-mp4="assets/videos/hero-peace-holidays.mp4"
+             data-webm=""
+             data-priority="true"
+             data-hover-only="false"
+             data-parallax="36">
+          <img src="assets/images/hero/hero-serenity.jpg" alt="The Peace Holidays scenic horizon" decoding="async" class="media-zoom" />
+          <button type="button" class="video-toggle-btn" aria-label="Pause background video">Pause Video</button>
         </div>
       </div>
       <div class="hero-scrim"></div>

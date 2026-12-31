@@ -22,15 +22,21 @@
     const heroVideo = (videos || []).find((v) => v.placement === "hero");
     const heroMediaSlot = document.getElementById("hero-media-slot");
     if (heroMediaSlot) {
-      heroMediaSlot.innerHTML = TPHVideo.createAmbientVideoHTML({
-        mp4Url: heroVideo?.mp4Url,
-        webmUrl: heroVideo?.webmUrl,
-        posterUrl: heroVideo?.posterUrl || "assets/images/hero/hero-serenity.jpg",
-        alt: heroVideo?.title || "The Peace Holidays scenic horizon",
-        priority: true,
-        showControl: Boolean(heroVideo?.mp4Url || heroVideo?.webmUrl),
-        parallax: 36,
-      });
+      const targetMp4 = heroVideo?.mp4Url || "assets/videos/hero-peace-holidays.mp4";
+      const targetWebm = heroVideo?.webmUrl || "";
+      const existingBox = heroMediaSlot.querySelector(".ambient-video-box");
+      if (!existingBox || existingBox.dataset.mp4 !== targetMp4 || existingBox.dataset.webm !== targetWebm) {
+        heroMediaSlot.innerHTML = TPHVideo.createAmbientVideoHTML({
+          mp4Url: targetMp4,
+          webmUrl: targetWebm,
+          posterUrl: heroVideo?.posterUrl || "assets/images/hero/hero-serenity.jpg",
+          alt: heroVideo?.title || "The Peace Holidays scenic horizon",
+          priority: true,
+          showControl: Boolean(targetMp4 || targetWebm),
+          parallax: 36,
+        });
+      }
+      TPHVideo.mountAmbientVideos(heroMediaSlot);
       if (heroVideo?.description) {
         const sub = document.getElementById("hero-subtitle-text");
         if (sub) sub.textContent = heroVideo.description;

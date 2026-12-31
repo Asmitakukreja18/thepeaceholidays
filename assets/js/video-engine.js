@@ -70,8 +70,12 @@
         if (videoEl) return videoEl;
         videoEl = document.createElement("video");
         videoEl.muted = true;
+        videoEl.defaultMuted = true;
         videoEl.loop = true;
+        videoEl.autoplay = !hoverOnly && priority;
         videoEl.playsInline = true;
+        videoEl.setAttribute("muted", "");
+        videoEl.setAttribute("playsinline", "");
         videoEl.preload = priority ? "auto" : "metadata";
         const img = box.querySelector("img");
         if (img) videoEl.poster = img.getAttribute("src") || "";
@@ -91,14 +95,16 @@
           videoEl.appendChild(s);
         }
 
-        videoEl.addEventListener("canplay", () => {
-          box.classList.add("is-playing");
-        });
+        const markPlaying = () => box.classList.add("is-playing");
+        videoEl.addEventListener("loadeddata", markPlaying);
+        videoEl.addEventListener("canplay", markPlaying);
+        videoEl.addEventListener("playing", markPlaying);
         videoEl.addEventListener("error", () => {
           box.classList.remove("is-playing");
         });
 
         box.insertBefore(videoEl, box.firstChild.nextSibling);
+        if (videoEl.readyState >= 2) markPlaying();
         return videoEl;
       }
 

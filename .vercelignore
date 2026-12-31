@@ -1,6 +1,8 @@
 server.py
 uploads
-assets/videos
+assets/videos/*.mov
+assets/videos/*.webm
+assets/videos/*.m4v
 ANIMATION_MAP.md
 DEPLOYMENT_VERCEL.md
 data/admin-config.json

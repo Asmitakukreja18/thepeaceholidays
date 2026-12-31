@@ -748,6 +748,11 @@ textarea {
   color: var(--tph-gold);
 }
 
+.hero-media .video-toggle-btn {
+  bottom: 3.4rem;
+  right: clamp(1rem, 3vw, 2rem);
+}
+
 /* Horizontal Drag-Scroll Destination Video Cards */
 .carousel-toolbar {
   display: flex;
