@@ -1,0 +1,1074 @@
+/* ==========================================================================
+   THE PEACE HOLIDAYS — CREATIVE TRAVEL ANIMATION SYSTEM
+   Aviation & exploration motifs, custom airplane preloader, smooth reveals,
+   subtle zoom, gold line transitions, and strict prefers-reduced-motion care.
+   ========================================================================== */
+
+/* 1. GLOBAL 3D EARTH & ORBITING AIRPLANES PRELOADER (Black & Antique Metallic Gold) */
+.tph-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: radial-gradient(circle at 50% 48%, #16181c 0%, #090a0d 55%, #030405 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.55s var(--ease-luxury), visibility 0.55s var(--ease-luxury);
+}
+
+.tph-preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.tph-earth-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tph-preloader-brand {
+  position: relative;
+  z-index: 2;
+  margin-top: min(44vh, 330px);
+  text-align: center;
+  padding-inline: 1.25rem;
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity 0.7s var(--ease-luxury), transform 0.7s var(--ease-luxury);
+  pointer-events: none;
+}
+
+.tph-preloader-brand.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.tph-preloader-brand-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 3.6vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  background: linear-gradient(120deg, #b8841b 0%, #f4dc96 48%, #d6a12b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 2px 24px rgba(214, 161, 43, 0.22);
+}
+
+.tph-preloader-tagline {
+  margin-top: 0.45rem;
+  font-size: clamp(0.68rem, 1.3vw, 0.85rem);
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: rgba(244, 220, 150, 0.86);
+}
+
+.tph-preloader-skip {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 3;
+  background: rgba(15, 17, 21, 0.72);
+  border: 1px solid rgba(214, 161, 43, 0.45);
+  color: #f4dc96;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.tph-preloader-skip:hover {
+  border-color: var(--tph-gold);
+  background: rgba(214, 161, 43, 0.16);
+}
+
+/* Simple Page Fade Transition */
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--tph-ivory);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s var(--ease-smooth), visibility 0.2s var(--ease-smooth);
+}
+
+.page-curtain.is-active {
+  opacity: 0.9;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Smooth Logo & Heading Fade-In */
+.brand-link {
+  animation: tph-fade-in 0.55s var(--ease-luxury) both;
+}
+
+@keyframes tph-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.hero-reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition: opacity 0.68s var(--ease-luxury), transform 0.68s var(--ease-luxury);
+}
+
+body.hero-ready .hero-reveal-item,
+html.no-js .hero-reveal-item {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+body.hero-ready .hero-reveal-item[data-stagger="1"] { transition-delay: 60ms; }
+body.hero-ready .hero-reveal-item[data-stagger="2"] { transition-delay: 140ms; }
+body.hero-ready .hero-reveal-item[data-stagger="3"] { transition-delay: 220ms; }
+body.hero-ready .hero-reveal-item[data-stagger="4"] { transition-delay: 300ms; }
+body.hero-ready .hero-reveal-item[data-stagger="5"] { transition-delay: 380ms; }
+
+/* Subtle Cinematic Zoom on Hero Background Video / Image */
+.hero-media .ambient-video-box img,
+.hero-media .ambient-video-box video {
+  animation: tph-hero-cinematic-zoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes tph-hero-cinematic-zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.045); }
+}
+
+/* ==========================================================================
+   2. REUSABLE TRAVEL-THEMED MOTIFS
+   ========================================================================== */
+
+/* Subtle Rotating Globe */
+.tph-motif-globe {
+  color: var(--tph-gold);
+  animation: tph-globe-spin 28s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes tph-globe-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Animated Compass Needle */
+.tph-motif-compass {
+  color: var(--tph-teal);
+  flex-shrink: 0;
+}
+
+.tph-compass-needle {
+  transform-origin: 16px 16px;
+  animation: tph-compass-seek 5.5s ease-in-out infinite alternate;
+}
+
+@keyframes tph-compass-seek {
+  0% { transform: rotate(-14deg); }
+  45% { transform: rotate(10deg); }
+  100% { transform: rotate(-4deg); }
+}
+
+/* Animated Location Pin Beacon */
+.tph-pin-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--tph-teal);
+}
+
+.tph-pin-ring {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--tph-gold);
+  opacity: 0;
+  animation: tph-pin-pulse 2.6s var(--ease-luxury) infinite;
+}
+
+@keyframes tph-pin-pulse {
+  0% { transform: scale(0.5); opacity: 0.75; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+
+/* Passport Stamp & Suitcase Micro-Animations */
+.tph-passport-stamp {
+  transition: transform 0.45s var(--ease-luxury);
+}
+
+.card-lift:hover .tph-passport-stamp,
+.section-head:hover .tph-passport-stamp {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.tph-suitcase-icon {
+  color: var(--tph-teal);
+  transition: transform 0.35s var(--ease-luxury);
+}
+
+.section-head:hover .tph-suitcase-icon {
+  transform: translateY(-2px);
+}
+
+/* Airplane Flying Along Dotted Flight Path Divider */
+.tph-flight-divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding-block: 0.5rem;
+  overflow: hidden;
+}
+
+.tph-flight-track {
+  position: relative;
+  width: min(100%, 640px);
+  height: 54px;
+}
+
+.tph-flight-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.tph-route-draw {
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+  transition: stroke-dashoffset 1.6s var(--ease-luxury);
+}
+
+.tph-flight-divider.is-revealed .tph-route-draw {
+  stroke-dashoffset: 0;
+}
+
+.tph-plane-runner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: var(--tph-gold);
+  offset-path: path("M 10 38 Q 320 4 630 34");
+  offset-rotate: auto 90deg;
+  offset-distance: 0%;
+  opacity: 0;
+}
+
+.tph-flight-divider.is-revealed .tph-plane-runner {
+  animation: tph-plane-glide 3.2s var(--ease-luxury) 0.15s forwards;
+}
+
+@keyframes tph-plane-glide {
+  0% { offset-distance: 0%; opacity: 0; }
+  12% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0.85; }
+}
+
+.tph-flight-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--tph-gold-deep);
+}
+
+/* Global Route Map Card */
+.tph-route-map-card {
+  background: linear-gradient(135deg, var(--tph-teal) 0%, var(--tph-teal-dark) 100%);
+  border: 1px solid rgba(214, 161, 43, 0.35);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 3vw, 2.2rem);
+  color: var(--tph-ivory);
+  box-shadow: var(--tph-shadow-md);
+}
+
+.tph-map-stage {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tph-map-svg {
+  width: 100%;
+  min-width: 520px;
+  height: auto;
+  display: block;
+}
+
+.tph-map-arc {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  transition: stroke-dashoffset 1.6s var(--ease-luxury);
+}
+
+.tph-route-map-card.is-revealed .tph-map-arc {
+  stroke-dashoffset: 0;
+}
+
+.tph-delay-1 { transition-delay: 0.25s; }
+.tph-delay-2 { transition-delay: 0.45s; }
+.tph-delay-3 { transition-delay: 0.65s; }
+
+/* Golden Line Transitions Between Sections */
+.gold-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(214, 161, 43, 0.65) 50%, transparent 100%);
+  transform: scaleX(0.25);
+  opacity: 0;
+  transition: transform 0.9s var(--ease-luxury), opacity 0.7s ease;
+}
+
+.gold-divider.is-revealed {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* ==========================================================================
+   3. SIGNATURE TRAVEL INTERACTIONS
+   ========================================================================== */
+
+/* Thin Golden Scroll Progress Flight-Path Indicator */
+.tph-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 9990;
+  background: rgba(7, 63, 61, 0.12);
+  pointer-events: none;
+}
+
+.tph-scroll-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--tph-teal) 0%, var(--tph-gold) 100%);
+  position: relative;
+  transition: width 60ms linear;
+}
+
+.tph-scroll-progress-plane {
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  color: var(--tph-gold);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+}
+
+/* Desktop-Only Compass-Inspired Custom Cursor */
+.tph-compass-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(214, 161, 43, 0.85);
+  pointer-events: none;
+  z-index: 9995;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, opacity 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tph-compass-cursor::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--tph-gold);
+}
+
+.tph-compass-cursor.is-visible {
+  opacity: 1;
+}
+
+.tph-compass-cursor.is-hovering {
+  width: 42px;
+  height: 42px;
+  background: rgba(214, 161, 43, 0.12);
+  border-color: var(--tph-gold);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .tph-compass-cursor {
+    display: none !important;
+  }
+}
+
+/* Soft Cloud-Like Horizon Transition (Hero -> Discovery) */
+.cloud-transition {
+  position: relative;
+  z-index: 3;
+  margin-top: -54px;
+  line-height: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.cloud-transition svg {
+  width: 100%;
+  height: 60px;
+  display: block;
+}
+
+.cloud-drift-layer {
+  animation: tph-cloud-drift 18s ease-in-out infinite alternate;
+}
+
+@keyframes tph-cloud-drift {
+  from { transform: translateX(-16px); }
+  to { transform: translateX(16px); }
+}
+
+/* Airplane Window Destination Showcase */
+.plane-window-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.plane-window-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.9rem;
+}
+
+.plane-window-frame {
+  position: relative;
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 3 / 4;
+  border-radius: 140px;
+  padding: 10px;
+  background: linear-gradient(155deg, #0d5c59 0%, var(--tph-teal-dark) 100%);
+  border: 2px solid rgba(214, 161, 43, 0.55);
+  box-shadow: inset 0 6px 18px rgba(0, 0, 0, 0.35), var(--tph-shadow-md);
+  overflow: hidden;
+}
+
+.plane-window-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 130px;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 249, 237, 0.25);
+}
+
+.plane-window-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-luxury);
+}
+
+.plane-window-card:hover .plane-window-inner img {
+  transform: scale(1.07);
+}
+
+.plane-window-cloud {
+  position: absolute;
+  bottom: -8%;
+  left: -25%;
+  width: 150%;
+  height: 40%;
+  background: radial-gradient(ellipse at 50% 80%, rgba(255, 249, 237, 0.65) 0%, rgba(255, 249, 237, 0) 70%);
+  pointer-events: none;
+  animation: tph-window-clouds 11s ease-in-out infinite alternate;
+}
+
+@keyframes tph-window-clouds {
+  from { transform: translateX(-8%); opacity: 0.45; }
+  to { transform: translateX(8%); opacity: 0.72; }
+}
+
+/* Passport Stamp Seal Reveal */
+.tph-stamp-seal {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.75rem;
+  border: 1.5px dashed var(--tph-gold);
+  border-radius: 999px;
+  color: var(--tph-gold);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: rgba(21, 48, 47, 0.72);
+  transform: rotate(-5deg) scale(1.18);
+  opacity: 0;
+  transition: transform 0.55s var(--ease-luxury), opacity 0.4s ease;
+}
+
+.is-revealed .tph-stamp-seal,
+.dest-video-card:hover .tph-stamp-seal {
+  transform: rotate(-4deg) scale(1);
+  opacity: 1;
+}
+
+/* Animated Location Pin Drop */
+.tph-pin-drop {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transform: translateY(-10px);
+  opacity: 0;
+  transition: transform 0.5s var(--ease-luxury), opacity 0.4s ease;
+}
+
+.is-revealed .tph-pin-drop,
+.dest-video-card .tph-pin-drop {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Clip-Mask Image Reveal */
+[data-clip-reveal] {
+  clip-path: inset(10% 0 0 0 round 14px);
+  opacity: 0.4;
+  transition: clip-path 0.85s var(--ease-luxury), opacity 0.65s ease;
+}
+
+[data-clip-reveal].is-revealed {
+  clip-path: inset(0 0 0 0 round 14px);
+  opacity: 1;
+}
+
+/* Golden Border Tracing on Hover */
+.gold-border-trace {
+  position: relative;
+}
+
+.gold-border-trace::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(120deg, transparent 20%, rgba(214, 161, 43, 0.85) 50%, transparent 80%);
+  background-size: 220% 220%;
+  background-position: 100% 0;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, background-position 0.75s var(--ease-luxury);
+}
+
+.gold-border-trace:hover::after {
+  opacity: 1;
+  background-position: 0 100%;
+}
+
+/* Boarding-Pass Inspired Package Cards */
+.boarding-card {
+  position: relative;
+}
+
+.boarding-route-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  background: var(--tph-ivory);
+  border: 1px dashed rgba(214, 161, 43, 0.55);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--tph-teal);
+  letter-spacing: 0.06em;
+}
+
+.boarding-stub {
+  position: relative;
+  border-top: 1.5px dashed rgba(7, 63, 61, 0.22);
+  padding-top: 0.9rem;
+  margin-top: 0.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Boarding-Pass Enquiry Success Confirmation Ticket */
+.boarding-pass-ticket {
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--tph-gold);
+  background: var(--tph-ivory);
+  overflow: hidden;
+  box-shadow: var(--tph-shadow-md);
+  animation: tph-card-in 0.5s var(--ease-luxury) both;
+}
+
+.boarding-pass-head {
+  background: var(--tph-teal);
+  color: var(--tph-ivory);
+  padding: 0.85rem 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.boarding-pass-body {
+  padding: 1.15rem 1.2rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.boarding-pass-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1.5px dashed rgba(7, 63, 61, 0.22);
+}
+
+/* Suitcase Lid Reveal */
+.suitcase-reveal {
+  transform-origin: bottom center;
+  transition: transform 0.6s var(--ease-luxury);
+}
+
+.is-revealed .suitcase-reveal {
+  animation: tph-suitcase-open 0.75s var(--ease-luxury) both;
+}
+
+@keyframes tph-suitcase-open {
+  0% { transform: translateY(8px) scaleY(0.9); }
+  55% { transform: translateY(-2px) scaleY(1.04); }
+  100% { transform: translateY(0) scaleY(1); }
+}
+
+/* Rotating Globe with Orbiting Markers */
+.globe-orbit-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+}
+
+.globe-orbit-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed rgba(214, 161, 43, 0.48);
+  animation: tph-globe-spin 16s linear infinite;
+}
+
+.globe-orbit-dot {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  background: var(--tph-gold);
+  box-shadow: 0 0 8px rgba(214, 161, 43, 0.8);
+}
+
+/* Destination Counter Pill */
+.dest-counter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--tph-sand);
+  border: 1px solid rgba(214, 161, 43, 0.45);
+  color: var(--tph-teal);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Boarding-Pass Explore Transition Overlay */
+.boarding-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(21, 48, 47, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.boarding-transition.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.boarding-transition-card {
+  padding: 1.25rem 2rem;
+  border-radius: 14px;
+  border: 1.5px dashed var(--tph-gold);
+  background: var(--tph-teal);
+  color: var(--tph-ivory);
+  text-align: center;
+  transform: translateY(12px);
+  transition: transform 0.28s var(--ease-luxury);
+}
+
+.boarding-transition.is-active .boarding-transition-card {
+  transform: translateY(0);
+}
+
+/* Airplane Back-to-Top Interaction */
+.back-to-top-plane {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 54;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid var(--tph-gold);
+  background: var(--tph-teal);
+  color: var(--tph-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--tph-shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px);
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.28s var(--ease-luxury), background-color 0.2s ease;
+}
+
+.back-to-top-plane.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top-plane:hover {
+  background: var(--tph-teal-dark);
+  transform: translateY(-3px);
+}
+
+.back-to-top-plane.is-launching svg {
+  animation: tph-plane-takeoff 0.55s var(--ease-luxury) forwards;
+}
+
+@keyframes tph-plane-takeoff {
+  0% { transform: translateY(0); opacity: 1; }
+  70% { transform: translateY(-18px) scale(1.1); opacity: 0.2; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Minimal Royal Gold Line Accent Animation */
+.eyebrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1.5px;
+  background: var(--tph-gold);
+  transform-origin: left center;
+  transform: scaleX(0.35);
+  transition: transform 0.6s var(--ease-luxury);
+}
+
+.is-revealed .eyebrow::after,
+.hero-reveal-item.eyebrow::after,
+.section-head:hover .eyebrow::after {
+  transform: scaleX(1);
+}
+
+/* Gentle Scroll-Triggered Section Entrances (No Layout Shift) */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 0.65s var(--ease-luxury), transform 0.65s var(--ease-luxury);
+  will-change: opacity, transform;
+}
+
+[data-reveal="fade-left"] {
+  transform: translate3d(-16px, 0, 0);
+}
+
+[data-reveal="fade-right"] {
+  transform: translate3d(16px, 0, 0);
+}
+
+[data-reveal="scale"] {
+  transform: scale(0.985);
+}
+
+[data-reveal].is-revealed,
+html.gsap-managed [data-reveal] {
+  will-change: auto;
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Refined Button Hover Effects */
+.btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition:
+    transform var(--dur-fast) var(--ease-luxury),
+    background-color var(--dur-fast) var(--ease-smooth),
+    border-color var(--dur-fast) var(--ease-smooth),
+    color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-fast) var(--ease-smooth);
+}
+
+.btn:hover {
+  transform: translateY(-1.5px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn .btn-arrow {
+  transition: transform var(--dur-fast) var(--ease-luxury);
+  flex-shrink: 0;
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+/* Subtle Card Hover Lift & Image/Video Zoom */
+.card-lift {
+  transition:
+    transform var(--dur-med) var(--ease-luxury),
+    box-shadow var(--dur-med) var(--ease-luxury),
+    border-color var(--dur-fast) var(--ease-smooth);
+}
+
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--tph-shadow-md);
+  border-color: rgba(214, 161, 43, 0.55);
+}
+
+.media-zoom {
+  transition: transform 0.65s var(--ease-luxury);
+}
+
+.card-lift:hover .media-zoom,
+.dest-video-card:hover .media-zoom,
+.reel-card:hover .media-zoom {
+  transform: scale(1.035);
+}
+
+/* Passport-inspired corner notch on Visa cards */
+.visa-card {
+  position: relative;
+}
+
+.visa-card::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 14px;
+  height: 14px;
+  border-top: 1.5px solid rgba(214, 161, 43, 0.45);
+  border-right: 1.5px solid rgba(214, 161, 43, 0.45);
+  border-top-right-radius: 4px;
+  pointer-events: none;
+  transition: border-color 0.25s ease;
+}
+
+.visa-card:hover::before {
+  border-color: var(--tph-gold);
+}
+
+/* Smooth Filter Reflow Transitions */
+.filter-item-enter {
+  animation: tph-card-in 0.35s var(--ease-luxury) both;
+}
+
+@keyframes tph-card-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Form Focus & Feedback */
+.field-control {
+  transition:
+    border-color var(--dur-fast) var(--ease-smooth),
+    box-shadow var(--dur-fast) var(--ease-smooth),
+    background-color var(--dur-fast) var(--ease-smooth);
+}
+
+.field-control:focus {
+  outline: none;
+  border-color: var(--tph-teal);
+  background-color: var(--tph-white);
+  box-shadow: 0 0 0 3px rgba(214, 161, 43, 0.22);
+}
+
+.form-success-card {
+  animation: tph-card-in 0.4s var(--ease-luxury) both;
+}
+
+/* Subtle Skeleton Loading States */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--tph-sand);
+  border-radius: var(--radius-md);
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: tph-shimmer 1.6s infinite;
+}
+
+@keyframes tph-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Modal Entrance */
+.modal-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.28s var(--ease-smooth), visibility 0.28s var(--ease-smooth);
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-dialog {
+  transform: translate3d(0, 12px, 0);
+  transition: transform 0.32s var(--ease-luxury);
+}
+
+.modal-backdrop.is-open .modal-dialog {
+  transform: translate3d(0, 0, 0);
+}
+
+[data-parallax] {
+  will-change: transform;
+}
+
+/* ==========================================================================
+   ACCESSIBILITY: PREFERS-REDUCED-MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-reveal-item,
+  [data-reveal],
+  [data-clip-reveal],
+  .gold-divider,
+  .tph-stamp-seal,
+  .tph-pin-drop {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .tph-route-draw,
+  .tph-map-arc {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .btn:hover,
+  .card-lift:hover,
+  .card-lift:hover .media-zoom,
+  .dest-video-card:hover .media-zoom,
+  .reel-card:hover .media-zoom,
+  .hero-media .ambient-video-box img,
+  .hero-media .ambient-video-box video,
+  .tph-motif-globe,
+  .tph-compass-needle,
+  .tph-pin-ring,
+  .tph-preloader-plane,
+  .globe-orbit-ring,
+  .cloud-drift-layer,
+  .plane-window-cloud {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .tph-compass-cursor {
+    display: none !important;
+  }
+
+  .skeleton::after {
+    display: none !important;
+  }
+}

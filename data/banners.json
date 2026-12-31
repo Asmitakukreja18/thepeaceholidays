@@ -1,0 +1,32 @@
+[
+  {
+    "id": "banner-turkey-aegean",
+    "eyebrow": "Promotional Spotlight",
+    "title": "Cappadocia & Aegean Coastline With Our Kuşadası Office",
+    "description": "Experience Turkey with direct local coordination—from Istanbul and Cappadocia sunrise balloons to Ephesus and Pamukkale.",
+    "ctaLabel": "Explore Turkey",
+    "ctaHref": "destination.html?slug=turkey",
+    "secondaryLabel": "Check Turkey Visa",
+    "secondaryHref": "visa-country.html?country=turkey",
+    "mp4Url": "",
+    "webmUrl": "",
+    "posterUrl": "assets/images/destinations/turkey.jpg",
+    "active": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "banner-bali-luxury",
+    "eyebrow": "Curated Escapes",
+    "title": "Sunrise Over Bali Villas & Himalayan Valleys",
+    "description": "Handpicked domestic and international holidays designed around unhurried pacing, reliable transfers, and verified hospitality.",
+    "ctaLabel": "Browse Packages",
+    "ctaHref": "packages.html",
+    "secondaryLabel": "Plan Custom Trip",
+    "secondaryHref": "#book-your-trip",
+    "mp4Url": "",
+    "webmUrl": "",
+    "posterUrl": "assets/images/destinations/bali.jpg",
+    "active": true,
+    "sortOrder": 2
+  }
+]

@@ -1,0 +1,28 @@
+# Dependencies & build artifacts
+node_modules/
+.vercel/
+*.log
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Sensitive runtime files (stored in MongoDB Atlas in production)
+data/admin-config.json
+data/enquiries.json
+
+# Large video binaries must NOT be committed to Git (host on Cloudinary / CDN)
+uploads/
+assets/videos/*.mp4
+assets/videos/*.webm
+assets/videos/*.mov
+assets/videos/*.m4v
+*.mp4
+*.webm
+*.mov
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+__pycache__/

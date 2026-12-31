@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /data/
+Disallow: /api/
+
+Sitemap: https://thepeaceholidays.com/sitemap.xml

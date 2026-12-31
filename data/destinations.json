@@ -1,0 +1,364 @@
+[
+  {
+    "slug": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "cities": ["Kuta", "Ubud", "Nusa Penida", "Bedugul", "Uluwatu"],
+    "scope": "international",
+    "categories": ["beach-island", "culture-heritage", "mountains-nature"],
+    "tagline": "Emerald rice terraces, cliffside temples, and island serenity",
+    "description": "Bali pairs spiritual temple architecture and Ubud highland greenery with Nusa Penida coves, water adventures, and unhurried coastal evenings.",
+    "image": "assets/images/destinations/bali.jpg",
+    "gallery": ["assets/images/destinations/bali.jpg"],
+    "bestTimeToVisit": "April – October",
+    "attractions": [
+      "Nusa Penida (Kelingking Cliff, Broken Beach, Crystal Bay)",
+      "Uluwatu Temple & Kecak Fire Dance",
+      "Ulun Danu Beratan & Tanah Lot",
+      "Ubud Rice Terraces & Kintamani Swing",
+      "Ayung River Rafting & Tegenungan Waterfall"
+    ],
+    "experiences": [
+      "Private sunset dinner along Jimbaran or Uluwatu cliffs",
+      "Full-day island boat crossing to Nusa Penida",
+      "Balinese spa wellness & Ubud highland coffee tasting"
+    ],
+    "highlights": ["7D / 6N curated route", "Deluxe & Premium stay tiers", "South Bali & Nusa Penida"],
+    "packageSlugs": ["bali-island-escape"],
+    "visaSlug": "indonesia",
+    "featured": true
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "cities": ["Dubai", "Bur Dubai", "Abu Dhabi Excursion"],
+    "scope": "international",
+    "categories": ["city-luxury", "culture-heritage"],
+    "tagline": "Architectural icons, desert dunes, and curated urban luxury",
+    "description": "Experience world-record skylines, 4-star hospitality in Bur Dubai, golden-hour desert safaris, and iconic theme parks tailored for families and couples.",
+    "image": "assets/images/destinations/dubai.jpg",
+    "gallery": ["assets/images/destinations/dubai.jpg"],
+    "bestTimeToVisit": "November – March",
+    "attractions": [
+      "Burj Khalifa (124th Floor) & Dubai Fountain Show",
+      "Dubai Frame & Jumeirah Mosque",
+      "Desert Safari with Dune Bashing",
+      "Ferrari World Abu Dhabi",
+      "Miracle Garden & Global Village"
+    ],
+    "experiences": [
+      "Golden-hour 4x4 dune bashing with desert camp dinner",
+      "Dubai Marina Dhow Dinner Cruise",
+      "Yas Island Ferrari World full-day excursion"
+    ],
+    "highlights": ["4-Star Bur Dubai stays", "City tour & Desert Safari", "Theme park excursions"],
+    "packageSlugs": ["dubai-signature-tour"],
+    "visaSlug": "uae",
+    "featured": true
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "cities": ["Marina Bay", "Sentosa Island", "Mandai"],
+    "scope": "international",
+    "categories": ["city-luxury", "beach-island"],
+    "tagline": "Garden city skylines, Sentosa adventures, and seamless hospitality",
+    "description": "A clean, world-class city-state combining Gardens by the Bay, Marina Bay Sands SkyPark, Universal Studios, and curated wildlife parks.",
+    "image": "assets/images/destinations/singapore.jpg",
+    "gallery": ["assets/images/destinations/singapore.jpg"],
+    "bestTimeToVisit": "Year-round (Feb – Aug peak clarity)",
+    "attractions": [
+      "Marina Bay Sands SkyPark & Gardens by the Bay",
+      "Universal Studios Singapore",
+      "Sentosa Island Attractions",
+      "Mandai Wildlife Reserve",
+      "Museum of Ice Cream & Orchard Shopping"
+    ],
+    "experiences": [
+      "Night Safari & Mandai Wildlife evening trail",
+      "Sentosa Island cable car & Universal Studios full day",
+      "Marina Bay evening light & waterfront promenade"
+    ],
+    "highlights": ["Ibis Styles & Novotel stay options", "6D / 5N family-friendly pace", "Universal Studios access"],
+    "packageSlugs": ["singapore-city-sentosa"],
+    "visaSlug": "singapore",
+    "featured": true
+  },
+  {
+    "slug": "thailand",
+    "name": "Thailand",
+    "country": "Thailand",
+    "cities": ["Bangkok", "Pattaya", "Phuket", "Krabi"],
+    "scope": "international",
+    "categories": ["beach-island", "culture-heritage", "city-luxury"],
+    "tagline": "Golden temples, island hopping, and vibrant coastal getaways",
+    "description": "Flexible Thailand itineraries spanning Bangkok's temples and markets alongside Pattaya beaches or Phuket & Krabi island escapes.",
+    "image": "assets/images/destinations/thailand.jpg",
+    "gallery": ["assets/images/destinations/thailand.jpg"],
+    "bestTimeToVisit": "November – April",
+    "attractions": [
+      "Bangkok Grand Palace & Chao Phraya River",
+      "Coral Island (Koh Larn) & Pattaya Coast",
+      "Phi Phi Islands & Krabi Limestone Cliffs",
+      "Floating Markets & Cultural Shows"
+    ],
+    "experiences": [
+      "Speedboat island hopping across turquoise bays",
+      "Chao Phraya Princess evening dinner cruise",
+      "Traditional Thai wellness & night market walks"
+    ],
+    "highlights": ["Customizable city + island combos", "Honeymoon & group friendly", "Direct flight connectivity"],
+    "packageSlugs": ["thailand-bangkok-pattaya"],
+    "visaSlug": "thailand",
+    "featured": true
+  },
+  {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "country": "Vietnam",
+    "cities": ["Hanoi", "Ha Long Bay", "Da Nang", "Hoi An", "Ho Chi Minh City"],
+    "scope": "international",
+    "categories": ["culture-heritage", "mountains-nature", "beach-island"],
+    "tagline": "Limestone karsts, lantern towns, and rich culinary heritage",
+    "description": "Explore Vietnam's north-to-south highlights—from Hanoi's Old Quarter and Ha Long Bay cruises to Da Nang beaches and Ho Chi Minh City.",
+    "image": "assets/images/destinations/vietnam.jpg",
+    "gallery": ["assets/images/destinations/vietnam.jpg"],
+    "bestTimeToVisit": "February – April & August – October",
+    "attractions": [
+      "Ha Long Bay Cruise & Limestone Karsts",
+      "Hanoi Old Quarter & Ninh Binh",
+      "Da Nang Golden Bridge (Ba Na Hills)",
+      "Hoi An Ancient Lantern Town"
+    ],
+    "experiences": [
+      "Overnight cruise sailing Ha Long Bay karsts",
+      "Hoi An lantern evening & coconut basket boat ride",
+      "Ba Na Hills cable car to Golden Hand Bridge"
+    ],
+    "highlights": ["Hanoi, Da Nang & Saigon hubs", "Promotional group & couple rates", "E-Visa supported"],
+    "packageSlugs": ["vietnam-heritage-highlights"],
+    "visaSlug": "vietnam",
+    "featured": true
+  },
+  {
+    "slug": "bhutan",
+    "name": "Bhutan",
+    "country": "Bhutan",
+    "cities": ["Phuentsholing", "Thimphu", "Paro"],
+    "scope": "international",
+    "categories": ["mountains-nature", "culture-heritage"],
+    "tagline": "Himalayan passes, monastic fortresses, and timeless calm",
+    "description": "Journey overland from Bagdogra/NJP through Phuentsholing into the valleys of Thimphu and Paro across Dochula Pass.",
+    "image": "assets/images/destinations/bhutan.jpg",
+    "gallery": ["assets/images/destinations/bhutan.jpg"],
+    "bestTimeToVisit": "March – May & September – November",
+    "attractions": [
+      "Dochula Pass (108 Druk Wangyal Chortens)",
+      "Thimphu Memorial Chorten & Local Dzongs",
+      "Paro Valley & Himalayan River Confluences",
+      "Local Crafts & Heritage Markets"
+    ],
+    "experiences": [
+      "Guided hike option to Paro Taktsang (Tiger's Nest)",
+      "Himalayan mountain pass photography at Dochula",
+      "Traditional Bhutanese hot-stone bath"
+    ],
+    "highlights": ["Budget & Deluxe package tiers", "Bagdogra / NJP overland route", "Thimphu & Paro valleys"],
+    "packageSlugs": ["bhutan-himalayan-trail"],
+    "visaSlug": "bhutan",
+    "featured": true
+  },
+  {
+    "slug": "turkey",
+    "name": "Turkey",
+    "country": "Turkey",
+    "cities": ["Istanbul", "Kuşadası", "Cappadocia", "Ephesus", "Pamukkale"],
+    "scope": "international",
+    "categories": ["culture-heritage", "city-luxury"],
+    "tagline": "Where continents meet—supported by our Kuşadası office",
+    "description": "From Istanbul's Bosphorus and Cappadocia's valleys to Aegean coastlines in Kuşadası, backed directly by The Peace Holidays' Turkey office.",
+    "image": "assets/images/destinations/turkey.jpg",
+    "gallery": ["assets/images/destinations/turkey.jpg"],
+    "bestTimeToVisit": "April – June & September – November",
+    "attractions": [
+      "Istanbul Historic Peninsula & Bosphorus Cruise",
+      "Cappadocia Fairy Chimneys & Hot Air Balloons",
+      "Ancient City of Ephesus near Kuşadası",
+      "Pamukkale Thermal Travertines"
+    ],
+    "experiences": [
+      "Sunrise hot-air balloon viewing over Cappadocia",
+      "Private Bosphorus strait sunset cruise",
+      "Aegean coast & Ephesus guided day tour from Kuşadası"
+    ],
+    "highlights": ["Local office in Kuşadası, Turkey", "Bespoke heritage & coastal circuits", "Sticker / E-Visa guidance"],
+    "packageSlugs": [],
+    "visaSlug": "turkey",
+    "featured": true
+  },
+  {
+    "slug": "manali",
+    "name": "Manali & Kullu",
+    "country": "India",
+    "cities": ["Chandigarh", "Manali", "Solang Valley", "Kullu", "Naggar"],
+    "scope": "domestic",
+    "categories": ["mountains-nature", "culture-heritage"],
+    "tagline": "Snow-dusted Himalayan valleys, cedar forests, and mountain drives",
+    "description": "A classic Himachal Pradesh escape from Chandigarh to Manali featuring Solang Valley snow vistas, ancient temples, and Naggar's heritage.",
+    "image": "assets/images/destinations/manali.jpg",
+    "gallery": ["assets/images/destinations/manali.jpg"],
+    "bestTimeToVisit": "October – June",
+    "attractions": [
+      "Solang Valley (Snow views & adventure activities)",
+      "Hadimba Devi & Ghatotkacha Temples",
+      "Naggar Castle & Nicholas Roerich Art Gallery",
+      "Kullu Valley & River Rafting Stretch"
+    ],
+    "experiences": [
+      "Atal Tunnel & Sissu snow valley excursion",
+      "Paragliding & snow activities at Solang Valley",
+      "Riverside cafe & pine-trail walks in Old Manali"
+    ],
+    "highlights": ["5D / 4N Chandigarh roundtrip", "Family & honeymoon favorite", "Sightseeing & valley excursions"],
+    "packageSlugs": ["manali-himalayan-getaway"],
+    "featured": true
+  },
+  {
+    "slug": "andaman",
+    "name": "Andaman Islands",
+    "country": "India",
+    "cities": ["Port Blair", "Havelock Island (Swaraj Dweep)", "Neil Island"],
+    "scope": "domestic",
+    "categories": ["beach-island", "mountains-nature"],
+    "tagline": "Turquoise lagoons, coral reefs, and tranquil island beaches",
+    "description": "Clear emerald waters, white-sand beaches at Radhanagar, and serene island ferries—ideal for relaxed domestic honeymoon and family trips.",
+    "image": "assets/images/destinations/andaman.jpg",
+    "gallery": ["assets/images/destinations/andaman.jpg"],
+    "bestTimeToVisit": "October – May",
+    "attractions": [
+      "Radhanagar Beach (Havelock Island)",
+      "Cellular Jail Light & Sound Show",
+      "Elephant Beach Snorkeling & Water Sports",
+      "Neil Island Natural Bridge"
+    ],
+    "experiences": [
+      "Coral reef snorkeling & scuba diving at Havelock",
+      "Sunset walk along Radhanagar Beach",
+      "Private inter-island catamaran crossings"
+    ],
+    "highlights": ["Curated island transfers", "Honeymoon & family friendly", "Promotional packages available"],
+    "packageSlugs": ["andaman-island-retreat"],
+    "featured": true
+  },
+  {
+    "slug": "kanyakumari-rameshwaram",
+    "name": "Kanyakumari & Rameshwaram",
+    "country": "India",
+    "cities": ["Trivandrum", "Kanyakumari", "Rameshwaram", "Kodaikanal", "Madurai"],
+    "scope": "domestic",
+    "categories": ["culture-heritage", "mountains-nature", "beach-island"],
+    "tagline": "Sacred coastal shrines, Pamban Bridge vistas, and Kodaikanal hills",
+    "description": "A serene South India spiritual and hill circuit linking Trivandrum, Kanyakumari's sunrise coast, Rameshwaram's Pamban Bridge, cool Kodaikanal valleys, and Madurai.",
+    "image": "assets/images/destinations/kerala.jpg",
+    "gallery": ["assets/images/destinations/kerala.jpg"],
+    "bestTimeToVisit": "October – March",
+    "attractions": [
+      "Vivekananda Rock Memorial & Kanyakumari Sunrise",
+      "Ramanathaswamy Temple & Pamban Bridge",
+      "Dhanushkodi & APJ Abdul Kalam Memorial",
+      "Kodaikanal Coaker's Walk & Pine Forest",
+      "Meenakshi Amman Temple, Madurai"
+    ],
+    "experiences": [
+      "Triveni Sangam sunrise & sunset viewing at Kanyakumari",
+      "Scenic drive across Pamban Bridge to Dhanushkodi",
+      "Mist-filled boating & waterfall trails in Kodaikanal"
+    ],
+    "highlights": ["6N / 7D South India circuit", "AC private vehicle & Deluxe hotels", "Ideal for families & seniors"],
+    "packageSlugs": ["kanyakumari-rameshwaram-tour"],
+    "featured": true
+  },
+  {
+    "slug": "kashmir",
+    "name": "Kashmir",
+    "country": "India",
+    "cities": ["Srinagar", "Gulmarg", "Pahalgam", "Sonmarg"],
+    "scope": "domestic",
+    "categories": ["mountains-nature", "culture-heritage"],
+    "tagline": "Dal Lake houseboats, alpine meadows, and serene mountain mornings",
+    "description": "Custom domestic itineraries across Srinagar houseboats, Gulmarg gondola peaks, and Pahalgam's pine-lined valleys.",
+    "image": "assets/images/destinations/kashmir.jpg",
+    "gallery": ["assets/images/destinations/kashmir.jpg"],
+    "bestTimeToVisit": "March – October & Dec – Feb (Snow)",
+    "attractions": [
+      "Dal Lake Shikara Ride & Houseboat Stay",
+      "Gulmarg Gondola & Snow Meadows",
+      "Pahalgam Betaab & Aru Valleys",
+      "Mughal Gardens of Srinagar"
+    ],
+    "experiences": [
+      "Dawn Shikara glide across mirror-calm Dal Lake",
+      "Phase 1 & 2 Gondola ascent in Gulmarg",
+      "Pine valley pony & river trail in Pahalgam"
+    ],
+    "highlights": ["Custom family & honeymoon stays", "Private cab transfers", "Tailored itinerary pacing"],
+    "packageSlugs": [],
+    "featured": true
+  },
+  {
+    "slug": "kerala",
+    "name": "Kerala",
+    "country": "India",
+    "cities": ["Kochi", "Munnar", "Thekkady", "Alleppey"],
+    "scope": "domestic",
+    "categories": ["mountains-nature", "beach-island", "culture-heritage"],
+    "tagline": "Misty tea hills, calm backwaters, and timeless coastal warmth",
+    "description": "Unhurried journeys from Munnar's emerald tea estates and Thekkady's spice hills to private Alleppey backwater houseboats.",
+    "image": "assets/images/destinations/kerala.jpg",
+    "gallery": ["assets/images/destinations/kerala.jpg"],
+    "bestTimeToVisit": "September – March",
+    "attractions": [
+      "Alleppey Backwater Houseboats",
+      "Munnar Tea Plantations & Eravikulam",
+      "Fort Kochi Heritage Promenade",
+      "Thekkady Periyar Wildlife Sanctuary"
+    ],
+    "experiences": [
+      "Overnight private Kettuvallam houseboat in Alleppey",
+      "Munnar sunrise over rolling tea gardens",
+      "Kathakali cultural evening & spice plantation walk"
+    ],
+    "highlights": ["Houseboat & hill-station pairing", "Family & wellness friendly", "Bespoke ground support"],
+    "packageSlugs": [],
+    "featured": false
+  },
+  {
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "country": "India",
+    "cities": ["Jaipur", "Udaipur", "Jodhpur", "Jaisalmer"],
+    "scope": "domestic",
+    "categories": ["culture-heritage", "city-luxury"],
+    "tagline": "Royal palaces, desert forts, and heritage hospitality",
+    "description": "Tailored cultural and luxury circuits across Jaipur's Amber Fort, Udaipur's lakes, Jodhpur's Mehrangarh, and Jaisalmer dunes.",
+    "image": "assets/images/destinations/rajasthan.jpg",
+    "gallery": ["assets/images/destinations/rajasthan.jpg"],
+    "bestTimeToVisit": "October – March",
+    "attractions": [
+      "Amber Fort & City Palace, Jaipur",
+      "Lake Pichola & City Palace, Udaipur",
+      "Mehrangarh Fort, Jodhpur",
+      "Sam Sand Dunes, Jaisalmer"
+    ],
+    "experiences": [
+      "Lake Pichola sunset boat cruise in Udaipur",
+      "Luxury desert camp evening in Jaisalmer",
+      "Heritage palace stays & private chauffeur circuit"
+    ],
+    "highlights": ["Heritage & luxury stays", "Private chauffeur-driven circuits", "Custom multi-city pacing"],
+    "packageSlugs": [],
+    "featured": false
+  }
+]

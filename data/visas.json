@@ -1,0 +1,491 @@
+{
+  "categories": [
+    {
+      "id": "e-visa",
+      "label": "E-Visa",
+      "description": "Electronic or online visa applications with pre-submission photo, passport, and arrival-card review."
+    },
+    {
+      "id": "sticker-visa",
+      "label": "Sticker Visa",
+      "description": "Embassy / VFS stamping visas with full document audit, cover letter drafting, and biometric appointment support."
+    },
+    {
+      "id": "visa-on-arrival",
+      "label": "Visa on Arrival",
+      "description": "Pre-departure e-VOA and airport Visa-on-Arrival eligibility checks, hotel/return ticket prep, and entry fee advisories."
+    },
+    {
+      "id": "visa-free",
+      "label": "Visa-Free Countries",
+      "description": "Current visa-exempt entry rules, mandatory digital arrival cards (MDAC/TDAC), and border permit guidance."
+    }
+  ],
+  "authorityDisclaimer": "Visa fees, VFS charges, and processing timelines are set by respective Embassies, Consulates, and Immigration Authorities and change periodically. Processing durations and visa approvals are solely at the discretion of the relevant authorities; The Peace Holidays provides structured documentation support and never promises guaranteed visa approval.",
+  "countries": [
+    {
+      "slug": "uae",
+      "country": "United Arab Emirates (Dubai)",
+      "isoCode": "AE",
+      "flag": "🇦🇪",
+      "region": "Middle East",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business", "Transit"],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current ICP/GDRFA window",
+      "stayAndValidity": "30 / 60 days options (subject to authority)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic UAE tourist, business, and transit visa assistance with pre-submission document review for Indian passport holders.",
+      "documents": [
+        "Clear color scan of valid passport (minimum 6 months validity from travel date)",
+        "Recent passport-size color photograph against white background",
+        "Confirmed return flight itinerary and hotel reservation",
+        "PAN card / supporting financial proof if requested by immigration"
+      ],
+      "workflowNotes": [
+        "Current embassy/ICP fee & express vs. standard timelines confirmed prior to submission.",
+        "Approval and processing speed remain subject to UAE immigration authorities."
+      ]
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "isoCode": "SG",
+      "flag": "🇸🇬",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Authorized Agent / VFS Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per ICA / Authorized Agent schedule",
+      "stayAndValidity": "Subject to ICA approval (typically up to 30 days per entry)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Authorized documentation support for Singapore E-Visa applications including Form 14A verification, cover letter drafting, and SG Arrival Card guidance.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Duly filled & signed Form 14A visa application form",
+        "Recent matte-finish color photographs (35mm × 45mm, 80% face coverage, white background)",
+        "Covering letter detailing itinerary & employer NOC (if employed)",
+        "Updated 3–6 months bank statement (stamped & signed) + confirmed flights & hotel"
+      ],
+      "workflowNotes": [
+        "Travelers must also complete the mandatory SG Arrival Card within 3 days prior to arrival.",
+        "Approval is solely at the discretion of Singapore ICA."
+      ]
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "isoCode": "VN",
+      "flag": "🇻🇳",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Official Portal Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per official Vietnam Immigration portal",
+      "stayAndValidity": "Single or Multiple entry options (up to 90 days configurable)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end Vietnam E-Visa filing and error-free port-of-entry verification for arrivals in Hanoi, Da Nang, or Ho Chi Minh City.",
+      "documents": [
+        "Passport biodata page scan (6+ months validity)",
+        "Digital portrait photo (white background, no glasses)",
+        "Intended entry/exit dates and exact Vietnam port of entry",
+        "Confirmed hotel address in Vietnam"
+      ],
+      "workflowNotes": [
+        "Port of entry accuracy is verified against your flight ticket prior to filing."
+      ]
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "isoCode": "AU",
+      "flag": "🇦🇺",
+      "region": "Oceania",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify DHA Subclass 600 Fee",
+      "vfsFee": "Biometrics (if applicable)",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Australian Dept. of Home Affairs",
+      "stayAndValidity": "Subclass 600 Visitor Visa (per DHA decision)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Online Subclass 600 Tourist & Business Stream visa preparation via ImmiAccount with thorough financial and employment tie documentation.",
+      "documents": [
+        "Passport scan + old passport travel history",
+        "6 months bank statements, 3 years ITR, salary slips / business registration",
+        "Employment NOC / leave approval and detailed travel itinerary",
+        "National ID (Aadhaar / PAN) & travel insurance"
+      ],
+      "workflowNotes": [
+        "Biometrics may be required at VFS depending on Department of Home Affairs instructions."
+      ]
+    },
+    {
+      "slug": "azerbaijan",
+      "country": "Azerbaijan",
+      "isoCode": "AZ",
+      "flag": "🇦🇿",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify ASAN Visa Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Standard or Urgent ASAN portal window",
+      "stayAndValidity": "Up to 30 days stay (per ASAN E-Visa)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Fast electronic ASAN Visa filing assistance for Baku and Azerbaijan leisure or business itineraries.",
+      "documents": [
+        "Valid passport biodata scan (6+ months validity beyond departure)",
+        "Hotel booking & flight details",
+        "Email & contact details for e-visa delivery"
+      ],
+      "workflowNotes": [
+        "Exact ASAN government fee and urgent/standard timelines verified prior to filing."
+      ]
+    },
+    {
+      "slug": "uzbekistan",
+      "country": "Uzbekistan",
+      "isoCode": "UZ",
+      "flag": "🇺🇿",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Official E-Visa Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per official Uzbekistan E-Visa portal",
+      "stayAndValidity": "Up to 30 days (Single / Multiple configurable)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic Uzbekistan tourist visa preparation for Tashkent, Samarkand, and Bukhara circuits.",
+      "documents": [
+        "Passport biodata scan (minimum 6 months validity)",
+        "Digital passport-size photograph",
+        "Flight & hotel details"
+      ],
+      "workflowNotes": [
+        "Ensure passport validity exceeds planned stay by at least 3–6 months."
+      ]
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "isoCode": "SA",
+      "flag": "🇸🇦",
+      "region": "Middle East",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Portal Fee + Mandatory Insurance",
+      "vfsFee": "Tasheer / VFS (if sticker required)",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Saudi MOFA / eligibility",
+      "stayAndValidity": "Depends on eligible E-Visa vs. Consulate category",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Eligibility check and application guidance for Saudi Arabia Tourist E-Visa (where eligible) or Tasheer/Embassy visa filing.",
+      "documents": [
+        "Valid passport (6+ months validity)",
+        "Digital photo (white background)",
+        "Valid US/UK/Schengen visa proof (if applying under eligible E-Visa route)",
+        "Hotel & return flight booking"
+      ],
+      "workflowNotes": [
+        "E-Visa eligibility depends on holding valid/used qualifying visas or residency; otherwise Tasheer submission applies."
+      ]
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "isoCode": "NZ",
+      "flag": "🇳🇿",
+      "region": "Oceania",
+      "category": "e-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Immigration NZ Fee + IVL",
+      "vfsFee": "VAC Fee (if applicable)",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Immigration New Zealand",
+      "stayAndValidity": "Visitor Visa (per Immigration NZ approval)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Comprehensive online Visitor Visa preparation for New Zealand including itinerary, financial ties, and supporting translations.",
+      "documents": [
+        "Valid passport + previous travel history",
+        "Bank statements, ITRs, employment NOC / business ownership proof",
+        "Detailed day-wise itinerary, return flights & hotel bookings"
+      ],
+      "workflowNotes": [
+        "Processing times fluctuate seasonally; apply well ahead of travel dates."
+      ]
+    },
+    {
+      "slug": "schengen",
+      "country": "Schengen (Europe)",
+      "isoCode": "EU",
+      "flag": "🇪🇺",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Consulate EUR-to-INR Rate",
+      "vfsFee": "Verify VFS Global Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Consulate & VFS appointment availability",
+      "stayAndValidity": "Short-stay Type C (per Embassy approval)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end Schengen sticker visa file preparation across France, Switzerland, Italy, Germany, Austria, and neighboring states.",
+      "documents": [
+        "Original passport (valid 3+ months beyond return, issued within 10 years) + old passports",
+        "Signed Schengen visa application form & 2 biometric photos (35mm × 45mm)",
+        "Detailed covering letter, day-wise itinerary & employer NOC / business proof",
+        "6 months stamped bank statements + 3 years ITR + 3 months salary slips",
+        "Confirmed flight itinerary, hotel bookings & mandatory Schengen travel medical insurance (min. €30,000)"
+      ],
+      "workflowNotes": [
+        "Biometric appointment scheduling and complete file audit handled prior to VFS submission.",
+        "Visa issuance and validity remain strictly at the discretion of the respective Embassy."
+      ]
+    },
+    {
+      "slug": "united-kingdom",
+      "country": "United Kingdom",
+      "isoCode": "GB",
+      "flag": "🇬🇧",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify UKVI Tier Fee",
+      "vfsFee": "VFS Centre / Optional Priority",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to UKVI Standard / Priority queues",
+      "stayAndValidity": "6 Months / 2 / 5 / 10 Years (subject to UKVI)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured UK Standard Visitor Visa assistance covering UKVI application drafting, financial document checklist review, and VFS biometrics prep.",
+      "documents": [
+        "Valid passport + previous passports",
+        "Completed UKVI online application & VFS appointment confirmation",
+        "6 months stamped bank statements, 3 years ITR & employment/business proofs",
+        "Flight & hotel reservations / invitation letter (if visiting family)"
+      ],
+      "workflowNotes": [
+        "UKVI fees vary by validity duration and priority options; verified prior to payment."
+      ]
+    },
+    {
+      "slug": "united-states",
+      "country": "United States (B1/B2)",
+      "isoCode": "US",
+      "flag": "🇺🇸",
+      "region": "Americas",
+      "category": "sticker-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Official MRV Fee",
+      "vfsFee": "OFC / VAC Biometrics Included in MRV Process",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to US Consulate interview slot availability",
+      "stayAndValidity": "B1/B2 Visitor Visa (subject to Consular Officer approval)",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "DS-160 preparation, CGI Federal profile setup, biometric/interview readiness checklist, and document organization for US B1/B2 visitor visas.",
+      "documents": [
+        "Valid passport (6+ months validity) & all old passports",
+        "DS-160 confirmation page & appointment confirmation",
+        "Employment / business ties, financial records (ITR, bank statements) & travel plan"
+      ],
+      "workflowNotes": [
+        "MRV fee and interview wait times are verified directly against official US Visa scheduling rules."
+      ]
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "isoCode": "TR",
+      "flag": "🇹🇷",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": ["Tourist", "Business"],
+      "embassyFee": "Verify Embassy / Gateway Fee",
+      "vfsFee": "Gateway / VFS Fee (if Sticker)",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Gateway / Consulate or conditional E-Visa",
+      "stayAndValidity": "Per nationality & US/UK/Schengen visa eligibility",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Specialized Turkey visa support backed by our local office in Kuşadası—covering conditional E-Visa checks and full sticker visa filing.",
+      "documents": [
+        "Original passport (6+ months validity) + old passports",
+        "2 biometric photographs (50mm × 60mm / embassy spec)",
+        "Covering letter, employer NOC / business proof, 3–6 months bank statements & ITR",
+        "Flight booking, hotel confirmation & valid travel insurance"
+      ],
+      "workflowNotes": [
+        "Indian travelers holding valid US, UK, Schengen, or Ireland visas may qualify for Turkish E-Visa; others apply via Sticker Visa."
+      ]
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia (Bali)",
+      "isoCode": "ID",
+      "flag": "🇮🇩",
+      "region": "Asia",
+      "category": "visa-on-arrival",
+      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "embassyFee": "Verify IDR VoA / e-VOA Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Pre-departure e-VOA or Airport VoA Counter",
+      "stayAndValidity": "30 days (subject to Indonesian Immigration rules)",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Pre-departure e-VOA filing and Bali tourism levy / customs declaration guidance to avoid airport delays upon landing in Denpasar.",
+      "documents": [
+        "Valid passport with minimum 6 months validity",
+        "Confirmed return or onward flight ticket",
+        "Hotel reservation in Bali / Indonesia",
+        "Digital photograph (for pre-departure e-VOA)"
+      ],
+      "workflowNotes": [
+        "We verify current Bali Provincial Tourism Levy and arrival declaration portals prior to departure."
+      ]
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "isoCode": "JO",
+      "flag": "🇯🇴",
+      "region": "Middle East",
+      "category": "visa-on-arrival",
+      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "embassyFee": "Verify JOD VoA / Jordan Pass Rule",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Airport VoA or Pre-arranged E-Visa",
+      "stayAndValidity": "Subject to Jordanian Immigration rules",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Guidance on Jordan Visa on Arrival, Jordan Pass eligibility, and pre-departure hotel/return-ticket compliance.",
+      "documents": [
+        "Valid passport (6+ months validity)",
+        "Confirmed return flight & hotel booking",
+        "Jordan Pass (if applicable for Petra & fee waiver rules)"
+      ],
+      "workflowNotes": [
+        "Entry rules and Jordan Pass benefits are confirmed against current Ministry of Interior circulars."
+      ]
+    },
+    {
+      "slug": "maldives",
+      "country": "Maldives",
+      "isoCode": "MV",
+      "flag": "🇲🇻",
+      "region": "Asia",
+      "category": "visa-on-arrival",
+      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "embassyFee": "Gratis on Arrival (Verify IMUGA)",
+      "vfsFee": "N/A",
+      "serviceCharge": "Optional IMUGA Filing Support",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Granted on Arrival + IMUGA within 96h prior",
+      "stayAndValidity": "Up to 30 days (subject to Maldives Immigration)",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Hassle-free Maldives Visa on Arrival checklist including mandatory IMUGA Traveller Declaration completion within 96 hours of arrival.",
+      "documents": [
+        "Machine-readable passport (valid 1+ month, 6+ months recommended)",
+        "Confirmed resort / hotel booking & return flight",
+        "Submitted IMUGA Traveller Health/Arrival Declaration QR"
+      ],
+      "workflowNotes": [
+        "Our team assists with IMUGA declaration accuracy ahead of your flight."
+      ]
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "isoCode": "TH",
+      "flag": "🇹🇭",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "embassyFee": "Verify Current Exemption / TDAC Rule",
+      "vfsFee": "N/A (unless long-stay E-Visa)",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Pre-departure entry & arrival card review",
+      "stayAndValidity": "Subject to current Royal Thai Immigration policy",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Up-to-date Thailand entry advisory covering visa-exempt conditions, Digital Arrival Card prerequisites, and sticker/e-visa options for longer stays.",
+      "documents": [
+        "Valid passport (minimum 6 months validity)",
+        "Confirmed return flight tickets & hotel accommodation voucher",
+        "Proof of sufficient funds & Digital Arrival Card (as applicable)"
+      ],
+      "workflowNotes": [
+        "Visa-free policies update periodically; our Visa Desk confirms applicable rules prior to your travel date."
+      ]
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "isoCode": "MY",
+      "flag": "🇲🇾",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "embassyFee": "Verify Exemption + MDAC",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "MDAC submission within 3 days prior to arrival",
+      "stayAndValidity": "Subject to Malaysian Immigration policy",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Guidance on Malaysia visa-exempt travel for Indian passport holders, mandatory Malaysia Digital Arrival Card (MDAC) filing, and business visa rules.",
+      "documents": [
+        "Valid passport (minimum 6 months validity)",
+        "Completed Malaysia Digital Arrival Card (MDAC) within 3 days prior to arrival",
+        "Confirmed return flights & hotel reservation"
+      ],
+      "workflowNotes": [
+        "Policy validity and MDAC requirements are verified ahead of departure for every traveler."
+      ]
+    },
+    {
+      "slug": "bhutan",
+      "country": "Bhutan (Entry Permit & SDF)",
+      "isoCode": "BT",
+      "flag": "🇧🇹",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "embassyFee": "Verify Current SDF Rate",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Pre-arrival / Border permit coordination",
+      "stayAndValidity": "Configured per travel itinerary",
+      "lastVerified": "Admin-configurable — verify before travel",
+      "summary": "Entry permit processing, Sustainable Development Fee (SDF) briefing, and travel document coordination for Indian and international travelers.",
+      "documents": [
+        "Valid Indian Passport (6+ months) or Voter ID (children require Birth Certificate / Passport)",
+        "Confirmed hotel & route itinerary (Phuentsholing / Thimphu / Paro)",
+        "Passport-size photographs"
+      ],
+      "workflowNotes": [
+        "Permit rules and SDF rates are verified with Bhutanese authorities prior to confirmation."
+      ]
+    }
+  ]
+}

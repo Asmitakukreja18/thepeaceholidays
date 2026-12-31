@@ -1,0 +1,19 @@
+# Clean LiteSpeed/Apache video range support & caching
+<IfModule mod_headers.c>
+  Header set Accept-Ranges "bytes"
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType video/webm "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+Options -Indexes

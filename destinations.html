@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — Domestic &amp; International | The Peace Holidays</title>
+  <meta name="description" content="Explore domestic India and international travel destinations curated by The Peace Holidays." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+  <div id="tph-preloader" class="tph-preloader" aria-hidden="true">
+    <script>try{if(sessionStorage.getItem("tph_earth_preloader_seen")==="1"){document.currentScript.parentNode.style.display="none";}}catch(e){}</script>
+  </div>
+      <div class="tph-preloader-title">The Peace Holidays</div>
+      <div class="tph-preloader-flight">
+        <svg class="tph-preloader-svg" viewBox="0 0 320 92" fill="none">
+          <path d="M 18 76 Q 160 8 302 68" stroke="rgba(214,161,43,0.25)" stroke-width="1.8" stroke-dasharray="5 6" />
+          <path class="tph-preloader-path-draw" d="M 18 76 Q 160 8 302 68" stroke="#D6A12B" stroke-width="2" stroke-dasharray="5 6" />
+          <circle cx="18" cy="76" r="3.5" fill="#D6A12B" />
+          <circle cx="302" cy="68" r="3.5" fill="#D6A12B" />
+        </svg>
+        <span class="tph-preloader-plane">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+          </svg>
+        </span>
+      </div>
+      <div class="tph-preloader-sub">PREPARING YOUR JOURNEY...</div>
+    </div>
+  </div>
+      <div class="tph-preloader-title">The Peace Holidays</div>
+      <div class="tph-preloader-sub">Journey to Peace of Mind</div>
+      <div class="tph-preloader-line"></div>
+    </div>
+  </div>
+  <header id="site-header"></header>
+  <main>
+    <section class="section section-teal" style="padding-block:3.5rem;">
+      <div class="container">
+        <div style="display:flex; align-items:center; gap:0.55rem;" class="hero-reveal-item" data-stagger="1">
+          <span data-motif="compass" data-size="22" style="display:inline-flex; color:var(--tph-gold);"></span>
+          <p class="eyebrow" style="color:var(--tph-gold);">Curated Geography</p>
+        </div>
+        <h1 class="section-title hero-reveal-item" data-stagger="2" style="color:var(--tph-ivory);">Destinations Explorer</h1>
+        <p class="section-desc hero-reveal-item" data-stagger="3">Browse domestic retreats and international escapes with attractions, experiences, video previews, and customizable itineraries.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:grid; gap:1.5rem;">
+        <div class="form-card" style="padding:1.25rem;" data-reveal>
+          <div class="form-grid form-grid-2" style="align-items:end;">
+            <div>
+              <label class="field-label" for="dest-search">Search Destination or City</label>
+              <input class="field-control" id="dest-search" type="text" placeholder="e.g., Bali, Dubai, Manali, Kanyakumari, Kashmir..." />
+            </div>
+            <div>
+              <span class="field-label">Scope</span>
+              <div class="filter-pills" id="dest-scope-filters">
+                <button type="button" class="pill-btn is-active" data-scope="all">All</button>
+                <button type="button" class="pill-btn" data-scope="international">International</button>
+                <button type="button" class="pill-btn" data-scope="domestic">India Domestic</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3" id="destinations-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/fallback-data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/video-engine.js"></script>
+  <script src="assets/js/travel-motifs.js"></script>
+  <script src="assets/js/earth-preloader.js"></script>
+  <script src="assets/js/motion.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/catalog.js"></script>
+</body>
+</html>

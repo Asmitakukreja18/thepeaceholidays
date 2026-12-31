@@ -1,0 +1,155 @@
+{
+  "brandName": "The Peace Holidays",
+  "tagline": "Journey to Peace of Mind",
+  "subTagline": "Travel • Explore • Relax",
+  "domain": "https://thepeaceholidays.com",
+  "email": "thepeaceholidays77@gmail.com",
+  "whatsappNumber": "918169473039",
+  "whatsappDisplay": "+91 81694 73039",
+  "primaryPhones": [
+    { "display": "+91 81694 73039", "href": "tel:+918169473039" },
+    { "display": "+91 95941 41969", "href": "tel:+919594141969" }
+  ],
+  "stats": {
+    "travelersAssisted": 2000,
+    "yearsExperience": 8,
+    "officesCount": 3,
+    "visaCategoriesCount": 4
+  },
+  "logos": {
+    "badge": "assets/images/brand/logo-badge.png",
+    "wordmark": "assets/images/brand/logo-wordmark.png"
+  },
+  "offices": [
+    {
+      "id": "mumbai-hq",
+      "city": "Mumbai",
+      "label": "Mumbai Headquarters",
+      "country": "India",
+      "address": "Eruchshaw Building, Ground Floor, 249, Dr. Dadabhai Naoroji Road, Opposite ICICI Bank, Borabazar Precinct, Ballard Estate, Fort, Mumbai, Maharashtra – 400001",
+      "phone": "+91 81694 73039 / +91 95941 41969",
+      "phoneHref": "tel:+918169473039",
+      "hours": "Mon – Sat · 10:00 AM – 7:00 PM IST"
+    },
+    {
+      "id": "gurugram",
+      "city": "Gurugram",
+      "label": "Gurugram Office",
+      "country": "India",
+      "address": "Plot No. 25B, Institutional Area, Sector 32, Gurugram, Haryana – 122001",
+      "phone": "+91 95941 41969 / +91 77180 20703",
+      "phoneHref": "tel:+917718020703",
+      "hours": "Mon – Sat · 10:00 AM – 7:00 PM IST"
+    },
+    {
+      "id": "kusadasi-turkey",
+      "city": "Kuşadası",
+      "label": "Turkey Office",
+      "country": "Turkey",
+      "address": "Cumhuriyet Mahallesi Muammer Ülgen Sokak No: 15/2, Kuşadası, Turkey",
+      "phone": "+90 507 407 9247",
+      "phoneHref": "tel:+905074079247",
+      "hours": "Mon – Sat · 10:00 AM – 6:30 PM TRT"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Rahul Rokade",
+      "role": "Owner & Proprietor",
+      "experience": "8+ Years in Travel & Tourism",
+      "initials": "RR",
+      "bio": "With over eight years of hands-on experience in the travel and tourism industry, Rahul founded The Peace Holidays after experiencing first-hand the planning friction, coordination breakdowns, and last-minute issues travelers face—building an agency dedicated to simple, structured, and stress-free journeys."
+    },
+    {
+      "name": "Payal",
+      "role": "Co-Founder & Creative Head",
+      "experience": "Experience & Brand Architecture",
+      "initials": "P",
+      "bio": "Payal leads the creative vision and itinerary design at The Peace Holidays, structuring traveler-friendly holiday and visa solutions so every journey feels calm, transparent, and thoughtfully organized from first enquiry to safe return."
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "All Travel Services Under One Roof",
+      "description": "Flights, hotel reservations, curated holiday packages, visa documentation, passport assistance, train bookings, cruises, airport transfers, and forex."
+    },
+    {
+      "title": "Three Regional Offices (India & Turkey)",
+      "description": "On-ground support backed by offices in Mumbai (Ballard Estate, Fort), Gurugram (Sector 32), and Kuşadası, Turkey."
+    },
+    {
+      "title": "Transparent Pricing & Clear Itineraries",
+      "description": "Unhurried domestic and international tour pacing tailored to your dates, group size, and hotel tier—with zero hidden surprises."
+    },
+    {
+      "title": "Dedicated Visa & Documentation Desk",
+      "description": "Structured checklists across E-Visas, Sticker Visas, Visa on Arrival, and Visa-Free advisory with thorough pre-submission verification."
+    }
+  ],
+  "services": [
+    {
+      "slug": "flight-booking",
+      "name": "Flight Ticketing",
+      "shortTitle": "Flights",
+      "tagline": "Domestic & international airfares with sensible layovers",
+      "description": "Tailored flight routings across full-service and low-cost carriers—aligned with your hotel check-in, visa dates, baggage rules, and family or group seating.",
+      "highlights": ["One-way, roundtrip & multi-city routes", "Group & corporate fare coordination", "Schedule & baggage support"]
+    },
+    {
+      "slug": "hotel-reservations",
+      "name": "Hotel & Resort Bookings",
+      "shortTitle": "Hotels",
+      "tagline": "Curated budget stays to 5-star luxury resorts worldwide",
+      "description": "Handpicked hotels and resorts matched to your preferred neighborhood, meal plan, and comfort tier across domestic and global destinations.",
+      "highlights": ["Deluxe, 4-Star & 5-Star properties", "Honeymoon & family suite options", "Verified landmark proximity"]
+    },
+    {
+      "slug": "holiday-packages",
+      "name": "Holiday Packages",
+      "shortTitle": "Packages",
+      "tagline": "Custom & curated domestic and international tours",
+      "description": "End-to-end planned holidays covering hotels, ground transfers, guided sightseeing, and local assistance for unhurried peace of mind.",
+      "highlights": ["Domestic & International tours", "Honeymoon, family & group customization", "Transparent guide pricing"]
+    },
+    {
+      "slug": "visa-assistance",
+      "name": "Visa Assistance",
+      "shortTitle": "Visas",
+      "tagline": "E-Visa, Sticker Visa, VOA & Visa-Free documentation desk",
+      "description": "Complete form review, cover letters, financial checklists, and appointment preparation across Tourist, Business, and Transit categories.",
+      "highlights": ["Pre-submission file verification", "4 structured visa categories", "WhatsApp & direct desk tracking"]
+    },
+    {
+      "slug": "train-bookings",
+      "name": "Train Bookings",
+      "shortTitle": "Trains",
+      "tagline": "Convenient domestic & scenic rail reservations",
+      "description": "Rail ticketing coordinated seamlessly with station transfers, hotel check-ins, and multi-city domestic itineraries.",
+      "highlights": ["Route & class guidance", "Integrated station transfers", "Family & group coordination"]
+    },
+    {
+      "slug": "cruise-bookings",
+      "name": "Cruise Holidays",
+      "shortTitle": "Cruises",
+      "tagline": "Ocean & coastal sailings with port transfers & port visas",
+      "description": "Curated cruise itineraries across Asia, the Middle East, Europe, and Indian coastlines paired with flights and shore planning.",
+      "highlights": ["Cabin tier guidance", "Pre- & post-cruise hotel stays", "Multi-port visa verification"]
+    },
+    {
+      "slug": "passport-assistance",
+      "name": "Passport Assistance",
+      "shortTitle": "Passports",
+      "tagline": "Fresh applications, renewals & PSK checklist review",
+      "description": "Step-by-step documentation guidance for new passports, renewals, and updates before international travel bookings.",
+      "highlights": ["Fresh & renewal guidance", "PSK document checklist check", "Validity verification for visas"]
+    },
+    {
+      "slug": "forex-transfers",
+      "name": "Forex & Airport Transfers",
+      "shortTitle": "Forex & Transfers",
+      "tagline": "Travel currency support & private airport pick-up/drop",
+      "description": "Convenient foreign exchange guidance and verified private airport transfers so every arrival and departure feels calm.",
+      "highlights": ["Currency & travel card advisory", "Private airport pickups & drops", "24/7 trip coordination"]
+    }
+  ]
+}

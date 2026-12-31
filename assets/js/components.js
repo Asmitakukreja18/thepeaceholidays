@@ -1,0 +1,435 @@
+/* ==========================================================================
+   THE PEACE HOLIDAYS — SHARED UI COMPONENTS (NAVBAR, FOOTER, FORMS, REVIEWS)
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  const ARROW_SVG = `<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`;
+
+  function activePage() {
+    const path = window.location.pathname.split("/").pop() || "index.html";
+    return path.toLowerCase();
+  }
+
+  function renderHeader(company, destinations) {
+    const mount = document.getElementById("site-header");
+    if (!mount) return;
+
+    const current = activePage();
+    const isCurrent = (names) => (names.includes(current) ? "is-active" : "");
+
+    const intl = (destinations || []).filter((d) => d.scope === "international").slice(0, 7);
+    const dom = (destinations || []).filter((d) => d.scope === "domestic").slice(0, 7);
+
+    mount.className = "site-header";
+    mount.innerHTML = `
+      <div class="utility-bar">
+        <div class="container utility-bar-inner">
+          <span class="utility-tagline">${TPHStore.escapeHtml(company.tagline)} &middot; Mumbai &bull; Gurugram &bull; Kuşadası (Turkey)</span>
+          <div class="utility-links">
+            <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}">&#9742; ${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
+            <a href="visa.html" style="color:var(--tph-ivory); font-weight:600;">Visa Desk</a>
+            <a href="admin.html" style="color:var(--tph-gold); font-weight:600;">Admin Console</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container nav-bar">
+        <a href="index.html" class="brand-link" aria-label="${TPHStore.escapeHtml(company.brandName)} Home">
+          <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)} Logo" class="brand-badge" />
+          <div>
+            <span class="brand-name">${TPHStore.escapeHtml(company.brandName)}</span>
+            <span class="brand-sub">${TPHStore.escapeHtml(company.tagline)}</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <div class="nav-item">
+            <a href="destinations.html" class="nav-link ${isCurrent(["destinations.html", "destination.html"])}">
+              Destinations &#9662;
+            </a>
+            <div class="mega-panel">
+              <div class="mega-grid">
+                <div>
+                  <p class="mega-heading">International</p>
+                  <ul class="mega-list">
+                    ${intl.map((d) => `<li><a href="destination.html?slug=${encodeURIComponent(d.slug)}">${TPHStore.escapeHtml(d.name)}</a></li>`).join("")}
+                  </ul>
+                </div>
+                <div>
+                  <p class="mega-heading">India Domestic</p>
+                  <ul class="mega-list">
+                    ${dom.map((d) => `<li><a href="destination.html?slug=${encodeURIComponent(d.slug)}">${TPHStore.escapeHtml(d.name)}</a></li>`).join("")}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <a href="packages.html" class="nav-link ${isCurrent(["packages.html", "package.html"])}">Packages</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="visa.html" class="nav-link ${isCurrent(["visa.html", "visa-country.html"])}">
+              Visa Services &#9662;
+            </a>
+            <div class="mega-panel" style="width:360px;">
+              <p class="mega-heading">Visa Categories</p>
+              <ul class="mega-list">
+                <li><a href="visa.html?category=e-visa">E-Visa Directory</a></li>
+                <li><a href="visa.html?category=sticker-visa">Sticker Visa (Embassy / VFS)</a></li>
+                <li><a href="visa.html?category=visa-on-arrival">Visa on Arrival (VOA / e-VOA)</a></li>
+                <li><a href="visa.html?category=visa-free">Visa-Free Countries &amp; Permits</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <a href="services.html" class="nav-link ${isCurrent(["services.html"])}">Services</a>
+          </div>
+          <div class="nav-item">
+            <a href="reviews.html" class="nav-link ${isCurrent(["reviews.html"])}">Experiences</a>
+          </div>
+          <div class="nav-item">
+            <a href="about.html" class="nav-link ${isCurrent(["about.html"])}">About</a>
+          </div>
+          <div class="nav-item">
+            <a href="contact.html" class="nav-link ${isCurrent(["contact.html"])}">Contact</a>
+          </div>
+        </nav>
+
+        <div style="display:flex; align-items:center; gap:0.75rem;">
+          <a href="${current === "index.html" ? "#book-your-trip" : "contact.html#enquiry-section"}" class="btn btn-primary nav-cta-desktop">
+            Book Your Trip ${ARROW_SVG}
+          </a>
+          <button type="button" id="tph-mobile-open" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    `;
+
+    // Mobile drawer
+    let backdrop = document.getElementById("tph-mobile-backdrop");
+    let drawer = document.getElementById("tph-mobile-drawer");
+    if (!backdrop) {
+      backdrop = document.createElement("div");
+      backdrop.id = "tph-mobile-backdrop";
+      backdrop.className = "mobile-drawer-backdrop";
+      document.body.appendChild(backdrop);
+
+      drawer = document.createElement("aside");
+      drawer.id = "tph-mobile-drawer";
+      drawer.className = "mobile-drawer";
+      drawer.setAttribute("aria-label", "Mobile Navigation");
+      document.body.appendChild(drawer);
+    }
+
+    drawer.innerHTML = `
+      <div class="mobile-drawer-head">
+        <div>
+          <strong class="font-display" style="font-size:1.05rem;">${TPHStore.escapeHtml(company.brandName)}</strong>
+          <div style="font-size:0.72rem; color:var(--tph-gold);">${TPHStore.escapeHtml(company.tagline)}</div>
+        </div>
+        <button type="button" id="tph-mobile-close" class="circle-btn" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" class="${isCurrent(["index.html"])}">Home <span>&rarr;</span></a>
+        <a href="destinations.html" class="${isCurrent(["destinations.html", "destination.html"])}">Destinations <span>&rarr;</span></a>
+        <a href="packages.html" class="${isCurrent(["packages.html", "package.html"])}">Holiday Packages <span>&rarr;</span></a>
+        <a href="visa.html" class="${isCurrent(["visa.html", "visa-country.html"])}">Visa Services Portal <span>&rarr;</span></a>
+        <a href="services.html" class="${isCurrent(["services.html"])}">Travel Services <span>&rarr;</span></a>
+        <a href="reviews.html" class="${isCurrent(["reviews.html"])}">Customer Experiences <span>&rarr;</span></a>
+        <a href="about.html" class="${isCurrent(["about.html"])}">About Us <span>&rarr;</span></a>
+        <a href="contact.html" class="${isCurrent(["contact.html"])}">Contact &amp; Offices <span>&rarr;</span></a>
+        <a href="admin.html" class="${isCurrent(["admin.html"])}">Admin Studio <span>&rarr;</span></a>
+      </div>
+      <div style="padding:0 1.25rem 1.5rem; display:grid; gap:0.65rem;">
+        <a href="contact.html#enquiry-section" class="btn btn-primary" style="width:100%;">Book Your Trip ${ARROW_SVG}</a>
+        <a href="${TPHStore.buildWhatsAppUrl("Hello The Peace Holidays! I would like travel / visa assistance.", company.whatsappNumber)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal" style="width:100%;">Chat on WhatsApp</a>
+      </div>
+    `;
+
+    const openBtn = document.getElementById("tph-mobile-open");
+    const closeBtn = document.getElementById("tph-mobile-close");
+    const toggleDrawer = (open) => {
+      drawer.classList.toggle("is-open", open);
+      backdrop.classList.toggle("is-open", open);
+      document.body.style.overflow = open ? "hidden" : "";
+      if (openBtn) openBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    openBtn?.addEventListener("click", () => toggleDrawer(true));
+    closeBtn?.addEventListener("click", () => toggleDrawer(false));
+    backdrop.addEventListener("click", () => toggleDrawer(false));
+  }
+
+  function renderFooter(company) {
+    const mount = document.getElementById("site-footer");
+    if (!mount) return;
+
+    mount.className = "site-footer";
+    mount.innerHTML = `
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.9rem;">
+              <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)}" style="width:46px; height:46px; border-radius:50%; background:#fff; padding:2px; object-fit:contain;" />
+              <div>
+                <div class="font-display" style="font-size:1.15rem; font-weight:600; color:var(--tph-ivory);">${TPHStore.escapeHtml(company.brandName)}</div>
+                <div style="font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tph-gold);">${TPHStore.escapeHtml(company.tagline)}</div>
+              </div>
+            </div>
+            <p style="font-size:0.86rem; color:rgba(238,231,216,0.82); margin:0 0 1rem; max-width:34ch;">
+              End-to-end holiday planning, visa documentation, flights, hotels, cruises, and forex backed by our Mumbai, Gurugram, and Turkey teams.
+            </p>
+            <div style="font-size:0.84rem; display:grid; gap:0.35rem;">
+              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="color:var(--tph-gold);">${TPHStore.escapeHtml(company.email)}</a>
+              <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}">${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="packages.html">Holiday Packages</a></li>
+              <li><a href="services.html">Travel Services</a></li>
+              <li><a href="reviews.html">Customer Experiences</a></li>
+              <li><a href="about.html">About &amp; Founders</a></li>
+              <li><a href="contact.html">Contact &amp; Offices</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Visa Portal</h3>
+            <ul class="footer-links">
+              <li><a href="visa.html?category=e-visa">E-Visa Services</a></li>
+              <li><a href="visa.html?category=sticker-visa">Sticker Visa Assistance</a></li>
+              <li><a href="visa.html?category=visa-on-arrival">Visa on Arrival</a></li>
+              <li><a href="visa.html?category=visa-free">Visa-Free Countries</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Global Offices</h3>
+            <div style="display:grid; gap:0.75rem; font-size:0.82rem;">
+              ${company.offices
+                .map(
+                  (o) => `
+                <div>
+                  <strong style="color:var(--tph-ivory); display:block;">${TPHStore.escapeHtml(o.label)}</strong>
+                  <span style="color:rgba(238,231,216,0.75);">${TPHStore.escapeHtml(o.city)}, ${TPHStore.escapeHtml(o.country)} &middot; ${TPHStore.escapeHtml(o.phone)}</span>
+                </div>`
+                )
+                .join("")}
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; ${new Date().getFullYear()} ${TPHStore.escapeHtml(company.brandName)}. All rights reserved.</span>
+          <span>Visa processing times &amp; approvals are subject to respective Embassies &amp; Immigration Authorities.</span>
+        </div>
+      </div>
+    `;
+
+    // Floating WhatsApp button
+    if (!document.getElementById("tph-whatsapp-float")) {
+      const wa = document.createElement("a");
+      wa.id = "tph-whatsapp-float";
+      wa.className = "whatsapp-float";
+      wa.href = TPHStore.buildWhatsAppUrl("Hello The Peace Holidays! I would like to enquire about a trip or visa.", company.whatsappNumber);
+      wa.target = "_blank";
+      wa.rel = "noopener noreferrer";
+      wa.setAttribute("aria-label", "Chat on WhatsApp with The Peace Holidays");
+      wa.innerHTML = `<span>WhatsApp Desk</span>`;
+      document.body.appendChild(wa);
+    }
+  }
+
+  function mountEnquiryForm(containerId, opts) {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    const o = opts || {};
+    const isVisa = o.source === "visa-enquiry";
+
+    el.innerHTML = `
+      <div class="form-card">
+        <p class="eyebrow">${TPHStore.escapeHtml(o.eyebrow || "Instant Consultation")}</p>
+        <h3 class="font-display" style="margin:0.35rem 0 0; font-size:1.6rem; color:var(--tph-teal);">${TPHStore.escapeHtml(o.title || "Plan Your Journey")}</h3>
+        <p style="margin:0.45rem 0 1.25rem; font-size:0.88rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(o.subtitle || "Share your details and our specialists will reach out with a structured itinerary or visa checklist.")}</p>
+
+        <form class="form-grid" id="${containerId}-form" novalidate>
+          <div class="form-grid form-grid-2">
+            <div>
+              <label class="field-label" for="${containerId}-name">Full Name *</label>
+              <input class="field-control" id="${containerId}-name" name="customerName" type="text" required placeholder="e.g., Aarav Sharma" />
+            </div>
+            <div>
+              <label class="field-label" for="${containerId}-phone">Phone / WhatsApp *</label>
+              <input class="field-control" id="${containerId}-phone" name="phone" type="tel" required placeholder="+91 98XXXXXXXX" />
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div>
+              <label class="field-label" for="${containerId}-email">Email Address *</label>
+              <input class="field-control" id="${containerId}-email" name="email" type="email" required placeholder="you@example.com" />
+            </div>
+            <div>
+              <label class="field-label" for="${containerId}-dest">${isVisa ? "Destination Country" : "Preferred Destination"}</label>
+              <input class="field-control" id="${containerId}-dest" name="destination" type="text" value="${TPHStore.escapeHtml(o.defaultDestination || o.visaCountry || "")}" placeholder="e.g., Bali, Dubai, Schengen" />
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-3">
+            <div>
+              <label class="field-label" for="${containerId}-dates">Travel Dates</label>
+              <input class="field-control" id="${containerId}-dates" name="travelDates" type="text" placeholder="e.g., Oct 2026 / Flexible" />
+            </div>
+            <div>
+              <label class="field-label" for="${containerId}-adults">Travelers (Adults)</label>
+              <input class="field-control" id="${containerId}-adults" name="adults" type="number" min="1" max="50" value="2" />
+            </div>
+            <div>
+              <label class="field-label" for="${containerId}-${isVisa ? "vtype" : "budget"}">${isVisa ? "Visa Purpose" : "Budget Range"}</label>
+              ${
+                isVisa
+                  ? `<select class="field-control" id="${containerId}-vtype" name="visaType">
+                      <option value="Tourist">Tourist</option>
+                      <option value="Business">Business</option>
+                      <option value="Transit">Transit</option>
+                    </select>`
+                  : `<select class="field-control" id="${containerId}-budget" name="budgetRange">
+                      <option value="Under ₹40,000 per person">Under ₹40,000 / person</option>
+                      <option value="₹40,000 – ₹75,000 per person" selected>₹40,000 – ₹75,000 / person</option>
+                      <option value="₹75,000 – ₹1,50,000 per person">₹75,000 – ₹1,50,000 / person</option>
+                      <option value="₹1,50,000+ Luxury">₹1,50,000+ (Luxury)</option>
+                      <option value="Flexible">Flexible / Advise Best</option>
+                    </select>`
+              }
+            </div>
+          </div>
+
+          <div>
+            <label class="field-label" for="${containerId}-notes">Requirements &amp; Notes</label>
+            <textarea class="field-control" id="${containerId}-notes" name="notes" rows="3" placeholder="Hotel tier, departure city, special requests, or visa questions..."></textarea>
+          </div>
+
+          <div id="${containerId}-feedback" aria-live="polite"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+            <button type="submit" class="btn btn-primary" id="${containerId}-submit">
+              <span>${TPHStore.escapeHtml(o.submitLabel || "Submit Enquiry")}</span> ${ARROW_SVG}
+            </button>
+            <a href="${TPHStore.buildWhatsAppUrl(o.whatsappPrompt || "Hello The Peace Holidays! I would like to discuss a travel / visa enquiry.")}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Quick WhatsApp
+            </a>
+          </div>
+        </form>
+      </div>
+    `;
+
+    const form = document.getElementById(`${containerId}-form`);
+    const feedback = document.getElementById(`${containerId}-feedback`);
+    const submitBtn = document.getElementById(`${containerId}-submit`);
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      feedback.innerHTML = "";
+      submitBtn.disabled = true;
+      submitBtn.querySelector("span").textContent = "Submitting...";
+
+      const fd = new FormData(form);
+      const payload = {
+        source: o.source || "custom-trip-planner",
+        customerName: fd.get("customerName"),
+        phone: fd.get("phone"),
+        email: fd.get("email"),
+        destination: fd.get("destination"),
+        travelDates: fd.get("travelDates"),
+        adults: Number(fd.get("adults") || 2),
+        budgetRange: fd.get("budgetRange") || "",
+        visaType: fd.get("visaType") || "",
+        visaCountry: o.visaCountry || (isVisa ? fd.get("destination") : ""),
+        packageSlug: o.packageSlug || "",
+        serviceCategory: o.serviceCategory || "",
+        notes: fd.get("notes"),
+      };
+
+      try {
+        const rec = await TPHStore.submitEnquiry(payload);
+        const waText = `Hello The Peace Holidays! My enquiry reference is ${rec.referenceCode} for ${payload.destination || "a trip"} (${payload.customerName}).`;
+        feedback.innerHTML = `
+          <div class="boarding-pass-ticket">
+            <div class="boarding-pass-head">
+              <div>
+                <div style="font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--tph-gold); font-weight:700;">The Peace Holidays &middot; Boarding Pass</div>
+                <strong class="font-display" style="font-size:1.15rem;">Enquiry Confirmed</strong>
+              </div>
+              <span class="badge badge-gold">${TPHStore.escapeHtml(rec.referenceCode)}</span>
+            </div>
+            <div class="boarding-pass-body">
+              <div class="boarding-pass-meta">
+                <div><span class="visa-fee-label">Traveler</span><strong>${TPHStore.escapeHtml(payload.customerName)}</strong></div>
+                <div><span class="visa-fee-label">Destination</span><strong>${TPHStore.escapeHtml(payload.destination || "Custom Trip")}</strong></div>
+                <div><span class="visa-fee-label">Travel Dates</span><strong>${TPHStore.escapeHtml(payload.travelDates || "Flexible")}</strong></div>
+                <div><span class="visa-fee-label">Desk Status</span><strong style="color:var(--tph-teal);">Confirmed Receipt</strong></div>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
+                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">Our travel specialist will connect shortly with your tailored itinerary &amp; quotation.</span>
+                <a href="${TPHStore.buildWhatsAppUrl(waText)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Continue on WhatsApp &rarr;</a>
+              </div>
+            </div>
+          </div>
+        `;
+        form.reset();
+      } catch (err) {
+        feedback.innerHTML = `
+          <div class="notice-box form-success-card" style="background:rgba(159,45,45,0.08); border-color:#9f2d2d; color:#7f2020;">
+            <div>${TPHStore.escapeHtml(err.message || "Unable to submit right now.")}</div>
+          </div>
+        `;
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.querySelector("span").textContent = o.submitLabel || "Submit Enquiry";
+      }
+    });
+  }
+
+  async function initChrome() {
+    // Immediate render from fallback so Header & Footer appear without delay
+    if (window.TPH_FALLBACK && window.TPH_FALLBACK.company) {
+      renderHeader(window.TPH_FALLBACK.company, window.TPH_FALLBACK.destinations || []);
+      renderFooter(window.TPH_FALLBACK.company);
+    }
+
+    try {
+      const [company, destinations] = await Promise.all([
+        TPHStore.fetchStore("company"),
+        TPHStore.fetchStore("destinations"),
+      ]);
+      renderHeader(company, destinations);
+      renderFooter(company);
+      return { company, destinations };
+    } catch {
+      if (window.TPH_FALLBACK && window.TPH_FALLBACK.company) {
+        return {
+          company: window.TPH_FALLBACK.company,
+          destinations: window.TPH_FALLBACK.destinations || [],
+        };
+      }
+      return null;
+    }
+  }
+
+  window.TPHUI = {
+    ARROW_SVG,
+    initChrome,
+    mountEnquiryForm,
+  };
+})();

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "seed-review-mayur-hundani",
+    "referenceCode": "REV-SEED-01",
+    "customerName": "Mayur Hundani",
+    "destination": "Bali & International",
+    "tripType": "Curated Holiday",
+    "rating": 5,
+    "headline": "Verified Client Review",
+    "quote": "The Peace Holidays truly lives up to its name—timely execution, reliable hotel bookings and transport, and a team that genuinely understands individual traveler needs.",
+    "sourceType": "text",
+    "mp4Url": "",
+    "embedUrl": "",
+    "posterUrl": "assets/images/destinations/bali.jpg",
+    "verifiedSource": "Published on thepeaceholidays.com",
+    "status": "published",
+    "featured": true,
+    "createdAt": "2026-12-30T13:33:03.396Z"
+  },
+  {
+    "id": "seed-review-curated-coordination",
+    "referenceCode": "REV-SEED-02",
+    "customerName": "Family & Corporate Travelers",
+    "destination": "Domestic & International Tours",
+    "tripType": "End-to-End Coordination",
+    "rating": 5,
+    "headline": "Seamless Flights, Visas & Hotels",
+    "quote": "Having flights, visas, hotels, and ground transfers managed together removes the friction of coordinating across separate vendors.",
+    "sourceType": "text",
+    "mp4Url": "",
+    "embedUrl": "",
+    "posterUrl": "assets/images/destinations/kashmir.jpg",
+    "verifiedSource": "Service feedback summary from thepeaceholidays.com",
+    "status": "published",
+    "featured": true,
+    "createdAt": "2026-12-30T13:33:03.396Z"
+  }
+]

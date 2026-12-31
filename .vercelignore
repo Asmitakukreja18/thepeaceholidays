@@ -1,0 +1,9 @@
+server.py
+uploads
+assets/videos
+ANIMATION_MAP.md
+DEPLOYMENT_VERCEL.md
+data/admin-config.json
+data/enquiries.json
+*.log
+__pycache__
