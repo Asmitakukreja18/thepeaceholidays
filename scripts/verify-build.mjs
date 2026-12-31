@@ -23,7 +23,7 @@ for (const hf of htmlFiles) {
   assert(txt.includes('name="viewport"'), `Missing viewport in ${hf}`);
   assert(!txt.includes("tph-preloader-flight") && !txt.includes("PREPARING YOUR JOURNEY"), `Orphaned old preloader markup found in ${hf}`);
   for (const m of txt.matchAll(/(?:href|src)="(assets\/[^"]+)"/g)) {
-    const assetPath = path.join(ROOT, m[1]);
+    const assetPath = path.join(ROOT, m[1].split("?")[0]);
     assert(fs.existsSync(assetPath), `Missing asset ${m[1]} referenced in ${hf}`);
   }
 }
