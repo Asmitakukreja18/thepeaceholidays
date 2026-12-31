@@ -33,7 +33,7 @@
           <span class="tph-orbit-dot"></span>
         </div>
         <div class="tph-logo-emblem-wrap">
-          <img src="assets/images/brand/logo-badge.png" alt="The Peace Holidays Official Logo" />
+          <img src="assets/images/brand/The%20Peace%20Holidays%20Globe%20Emblem.png" alt="The Peace Holidays Official Logo" />
         </div>
       </div>
       <div class="tph-preloader-brand is-visible">

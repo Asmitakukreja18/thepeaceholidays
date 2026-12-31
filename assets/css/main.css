@@ -275,16 +275,15 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
+  width: 66px;
+  height: 66px;
   transition: transform 0.38s var(--ease-luxury);
 }
 
 @media (min-width: 768px) {
   .brand-logo-stage {
-    width: 78px;
-    height: 78px;
+    width: 84px;
+    height: 84px;
   }
 }
 
@@ -294,7 +293,7 @@ textarea {
 
 .brand-aura {
   position: absolute;
-  inset: 4px;
+  inset: 2px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(224, 159, 36, 0.24) 0%, rgba(75, 167, 219, 0.14) 55%, transparent 74%);
   pointer-events: none;
@@ -305,7 +304,7 @@ textarea {
   position: absolute;
   inset: -3px;
   border-radius: 50%;
-  border: 1.25px dashed rgba(224, 159, 36, 0.52);
+  border: 1.25px dashed rgba(224, 159, 36, 0.48);
   pointer-events: none;
   z-index: 1;
 }
@@ -326,8 +325,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: drop-shadow(0 6px 14px rgba(14, 61, 66, 0.16));
+  filter: drop-shadow(0 6px 14px rgba(14, 61, 66, 0.18));
   transition: transform 0.42s var(--ease-luxury), filter 0.35s ease;
 }
 
@@ -514,11 +512,10 @@ textarea {
 }
 
 .mobile-drawer-logo {
-  width: 68px;
-  height: 68px;
+  width: 70px;
+  height: 70px;
   object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: drop-shadow(0 4px 10px rgba(14, 61, 66, 0.14));
+  filter: drop-shadow(0 4px 12px rgba(14, 61, 66, 0.16));
 }
 
 .footer-logo-link {
@@ -528,11 +525,10 @@ textarea {
 }
 
 .footer-logo-img {
-  width: 118px;
-  height: 118px;
+  width: 126px;
+  height: 126px;
   object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: drop-shadow(0 10px 22px rgba(14, 61, 66, 0.14));
+  filter: drop-shadow(0 10px 22px rgba(14, 61, 66, 0.16));
   transition: transform 0.4s var(--ease-luxury), filter 0.35s ease;
 }
 
