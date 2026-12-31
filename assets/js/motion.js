@@ -333,18 +333,21 @@
     cursor.id = "tph-compass-cursor";
     cursor.className = "tph-compass-cursor";
     cursor.setAttribute("aria-hidden", "true");
+    cursor.innerHTML = `<svg class="tph-cursor-plane" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
     document.body.appendChild(cursor);
 
+    const planeEl = cursor.querySelector(".tph-cursor-plane");
     let mx = -100;
     let my = -100;
     let cx = -100;
     let cy = -100;
+    let currentAngle = 45;
     let rafId = null;
 
     const renderCursor = () => {
       cx += (mx - cx) * 0.24;
       cy += (my - cy) * 0.24;
-      const half = cursor.classList.contains("is-hovering") ? 21 : 14;
+      const half = cursor.classList.contains("is-hovering") ? 22 : 17;
       cursor.style.transform = `translate3d(${cx - half}px, ${cy - half}px, 0)`;
       if (Math.abs(mx - cx) > 0.2 || Math.abs(my - cy) > 0.2) {
         rafId = requestAnimationFrame(renderCursor);
@@ -356,6 +359,14 @@
     window.addEventListener(
       "mousemove",
       (e) => {
+        const dx = e.clientX - mx;
+        const dy = e.clientY - my;
+        if (mx > -50 && Math.hypot(dx, dy) > 2.5 && planeEl) {
+          const targetAngle = (Math.atan2(dy, dx) * 180) / Math.PI + 90;
+          const delta = ((targetAngle - currentAngle + 540) % 360) - 180;
+          currentAngle += delta;
+          planeEl.style.transform = `rotate(${currentAngle.toFixed(1)}deg)`;
+        }
         mx = e.clientX;
         my = e.clientY;
         cursor.classList.add("is-visible");

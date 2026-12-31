@@ -370,15 +370,16 @@ body.hero-ready .hero-reveal-item[data-stagger="5"] { transition-delay: 380ms; }
   filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
 }
 
-/* Desktop-Only Compass-Inspired Custom Cursor */
+/* Desktop-Only Flight & Compass Custom Cursor */
 .tph-compass-cursor {
   position: fixed;
   top: 0;
   left: 0;
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   border: 1.5px solid rgba(214, 161, 43, 0.85);
+  background: rgba(7, 63, 61, 0.14);
   pointer-events: none;
   z-index: 9995;
   opacity: 0;
@@ -387,14 +388,13 @@ body.hero-ready .hero-reveal-item[data-stagger="5"] { transition-delay: 380ms; }
   display: flex;
   align-items: center;
   justify-content: center;
+  color: var(--tph-gold);
 }
 
-.tph-compass-cursor::before {
-  content: "";
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--tph-gold);
+.tph-cursor-plane {
+  display: block;
+  filter: drop-shadow(0 1px 3px rgba(21, 48, 47, 0.35));
+  transition: transform 0.18s ease-out;
 }
 
 .tph-compass-cursor.is-visible {
@@ -402,9 +402,9 @@ body.hero-ready .hero-reveal-item[data-stagger="5"] { transition-delay: 380ms; }
 }
 
 .tph-compass-cursor.is-hovering {
-  width: 42px;
-  height: 42px;
-  background: rgba(214, 161, 43, 0.12);
+  width: 44px;
+  height: 44px;
+  background: rgba(214, 161, 43, 0.18);
   border-color: var(--tph-gold);
 }
 
