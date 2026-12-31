@@ -4,20 +4,21 @@
    subtle zoom, gold line transitions, and strict prefers-reduced-motion care.
    ========================================================================== */
 
-/* 1. GLOBAL 3D EARTH & ORBITING AIRPLANES PRELOADER (Black & Antique Metallic Gold) */
+/* 1. OFFICIAL LOGO PRELOADER (Light Ivory + Soft Sky + Royal Gold + Orbiting Airplanes) */
 .tph-preloader {
   position: fixed;
   inset: 0;
   z-index: 10000;
-  background: radial-gradient(circle at 50% 48%, #16181c 0%, #090a0d 55%, #030405 100%);
+  background: radial-gradient(circle at 50% 42%, #ffffff 0%, #fffaf0 50%, #ebf6fc 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 1.35rem;
   overflow: hidden;
   opacity: 1;
   visibility: visible;
-  transition: opacity 0.55s var(--ease-luxury), visibility 0.55s var(--ease-luxury);
+  transition: opacity 0.45s var(--ease-luxury), visibility 0.45s var(--ease-luxury);
 }
 
 .tph-preloader.is-done {
@@ -26,49 +27,131 @@
   pointer-events: none;
 }
 
-.tph-earth-stage {
-  position: absolute;
-  inset: 0;
+.tph-logo-preloader-stage {
+  position: relative;
+  width: clamp(200px, 34vw, 250px);
+  height: clamp(200px, 34vw, 250px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tph-logo-emblem-wrap {
+  position: relative;
+  z-index: 2;
+  width: 72%;
+  height: 72%;
+  border-radius: 50%;
+  background: var(--tph-white);
+  border: 2.5px solid var(--tph-gold);
+  padding: 6px;
+  box-shadow: 0 16px 40px rgba(14, 61, 66, 0.14), 0 0 0 8px rgba(224, 159, 36, 0.1);
+  animation: tph-fade-in 0.45s var(--ease-luxury) both;
+}
+
+.tph-logo-emblem-wrap img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.tph-logo-orbit {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.tph-logo-orbit--outer {
+  inset: 0;
+  border: 1.5px dashed rgba(224, 159, 36, 0.65);
+  animation: tph-globe-spin 9s linear infinite;
+}
+
+.tph-logo-orbit--inner {
+  inset: 14px;
+  border: 1px solid rgba(75, 167, 219, 0.38);
+  animation: tph-globe-spin 6.5s linear infinite reverse;
+}
+
+.tph-orbit-plane {
+  position: absolute;
+  color: var(--tph-teal);
+  filter: drop-shadow(0 2px 6px rgba(224, 159, 36, 0.45));
+}
+
+.tph-orbit-plane--1 {
+  top: -10px;
+  left: 50%;
+  margin-left: -10px;
+  transform: rotate(90deg);
+}
+
+.tph-orbit-plane--2 {
+  bottom: -8px;
+  left: 50%;
+  margin-left: -8px;
+  color: var(--tph-gold-deep);
+  transform: rotate(-90deg);
+}
+
+.tph-orbit-dot {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+  background: var(--tph-gold);
 }
 
 .tph-preloader-brand {
   position: relative;
   z-index: 2;
-  margin-top: min(44vh, 330px);
   text-align: center;
   padding-inline: 1.25rem;
-  opacity: 0;
-  transform: translate3d(0, 14px, 0);
-  transition: opacity 0.7s var(--ease-luxury), transform 0.7s var(--ease-luxury);
-  pointer-events: none;
-}
-
-.tph-preloader-brand.is-visible {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
 }
 
 .tph-preloader-brand-name {
   font-family: var(--font-display);
-  font-size: clamp(1.35rem, 3.6vw, 2.4rem);
+  font-size: clamp(1.35rem, 3.2vw, 2.05rem);
   font-weight: 700;
-  letter-spacing: 0.22em;
-  background: linear-gradient(120deg, #b8841b 0%, #f4dc96 48%, #d6a12b 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  text-shadow: 0 2px 24px rgba(214, 161, 43, 0.22);
+  letter-spacing: 0.14em;
+  color: var(--tph-teal);
 }
 
 .tph-preloader-tagline {
-  margin-top: 0.45rem;
-  font-size: clamp(0.68rem, 1.3vw, 0.85rem);
-  font-weight: 600;
-  letter-spacing: 0.34em;
+  margin-top: 0.35rem;
+  font-size: clamp(0.65rem, 1.2vw, 0.78rem);
+  font-weight: 700;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: rgba(244, 220, 150, 0.86);
+  color: var(--tph-gold-deep);
+}
+
+.tph-preloader-gold-bar {
+  width: 140px;
+  height: 2.5px;
+  margin: 0.75rem auto 0;
+  border-radius: 999px;
+  background: rgba(224, 159, 36, 0.22);
+  overflow: hidden;
+  position: relative;
+}
+
+.tph-preloader-gold-bar::after {
+  content: "";
+  display: block;
+  width: 48%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--tph-sky), var(--tph-gold));
+  animation: tph-preloader-slide 0.95s var(--ease-luxury) infinite;
+}
+
+@keyframes tph-preloader-slide {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(220%); }
 }
 
 .tph-preloader-skip {
@@ -76,20 +159,21 @@
   right: 1.25rem;
   bottom: 1.25rem;
   z-index: 3;
-  background: rgba(15, 17, 21, 0.72);
-  border: 1px solid rgba(214, 161, 43, 0.45);
-  color: #f4dc96;
-  padding: 0.45rem 0.9rem;
+  background: var(--tph-white);
+  border: 1px solid var(--tph-border-strong);
+  color: var(--tph-teal);
+  padding: 0.45rem 0.95rem;
   border-radius: 999px;
-  font-size: 0.74rem;
-  font-weight: 600;
+  font-size: 0.76rem;
+  font-weight: 700;
   cursor: pointer;
+  box-shadow: var(--tph-shadow-sm);
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .tph-preloader-skip:hover {
   border-color: var(--tph-gold);
-  background: rgba(214, 161, 43, 0.16);
+  background: var(--tph-sand);
 }
 
 /* Simple Page Fade Transition */
@@ -286,14 +370,14 @@ body.hero-ready .hero-reveal-item[data-stagger="5"] { transition-delay: 380ms; }
   color: var(--tph-gold-deep);
 }
 
-/* Global Route Map Card */
+/* Global Route Map Card (Airy Sky & Ivory matching Official Logo) */
 .tph-route-map-card {
-  background: linear-gradient(135deg, var(--tph-teal) 0%, var(--tph-teal-dark) 100%);
-  border: 1px solid rgba(214, 161, 43, 0.35);
+  background: linear-gradient(135deg, #ffffff 0%, var(--tph-ivory) 48%, var(--tph-sky-soft) 100%);
+  border: 1px solid rgba(224, 159, 36, 0.38);
   border-radius: var(--radius-lg);
   padding: clamp(1.35rem, 3vw, 2.2rem);
-  color: var(--tph-ivory);
-  box-shadow: var(--tph-shadow-md);
+  color: var(--tph-ink);
+  box-shadow: var(--tph-shadow-sm);
 }
 
 .tph-map-stage {

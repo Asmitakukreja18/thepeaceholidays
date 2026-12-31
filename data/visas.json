@@ -30,7 +30,11 @@
       "flag": "🇦🇪",
       "region": "Middle East",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business", "Transit"],
+      "visaTypes": [
+        "Tourist",
+        "Business",
+        "Transit"
+      ],
       "embassyFee": "Verify at Application",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -57,7 +61,10 @@
       "flag": "🇸🇬",
       "region": "Asia",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify at Application",
       "vfsFee": "Authorized Agent / VFS Fee",
       "serviceCharge": "Confirmed on Quote",
@@ -85,7 +92,10 @@
       "flag": "🇻🇳",
       "region": "Asia",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Official Portal Fee",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -111,7 +121,10 @@
       "flag": "🇦🇺",
       "region": "Oceania",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify DHA Subclass 600 Fee",
       "vfsFee": "Biometrics (if applicable)",
       "serviceCharge": "Confirmed on Quote",
@@ -137,7 +150,10 @@
       "flag": "🇦🇿",
       "region": "Asia",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify ASAN Visa Fee",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -162,7 +178,10 @@
       "flag": "🇺🇿",
       "region": "Asia",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Official E-Visa Fee",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -187,7 +206,10 @@
       "flag": "🇸🇦",
       "region": "Middle East",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Portal Fee + Mandatory Insurance",
       "vfsFee": "Tasheer / VFS (if sticker required)",
       "serviceCharge": "Confirmed on Quote",
@@ -213,7 +235,10 @@
       "flag": "🇳🇿",
       "region": "Oceania",
       "category": "e-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Immigration NZ Fee + IVL",
       "vfsFee": "VAC Fee (if applicable)",
       "serviceCharge": "Confirmed on Quote",
@@ -238,7 +263,10 @@
       "flag": "🇪🇺",
       "region": "Europe / Schengen",
       "category": "sticker-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Consulate EUR-to-INR Rate",
       "vfsFee": "Verify VFS Global Fee",
       "serviceCharge": "Confirmed on Quote",
@@ -266,7 +294,10 @@
       "flag": "🇬🇧",
       "region": "Europe / Schengen",
       "category": "sticker-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify UKVI Tier Fee",
       "vfsFee": "VFS Centre / Optional Priority",
       "serviceCharge": "Confirmed on Quote",
@@ -292,7 +323,10 @@
       "flag": "🇺🇸",
       "region": "Americas",
       "category": "sticker-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Official MRV Fee",
       "vfsFee": "OFC / VAC Biometrics Included in MRV Process",
       "serviceCharge": "Confirmed on Quote",
@@ -317,7 +351,10 @@
       "flag": "🇹🇷",
       "region": "Europe / Schengen",
       "category": "sticker-visa",
-      "visaTypes": ["Tourist", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
       "embassyFee": "Verify Embassy / Gateway Fee",
       "vfsFee": "Gateway / VFS Fee (if Sticker)",
       "serviceCharge": "Confirmed on Quote",
@@ -343,7 +380,11 @@
       "flag": "🇮🇩",
       "region": "Asia",
       "category": "visa-on-arrival",
-      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA",
+        "Business"
+      ],
       "embassyFee": "Verify IDR VoA / e-VOA Fee",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -369,7 +410,10 @@
       "flag": "🇯🇴",
       "region": "Middle East",
       "category": "visa-on-arrival",
-      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
       "embassyFee": "Verify JOD VoA / Jordan Pass Rule",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -394,7 +438,10 @@
       "flag": "🇲🇻",
       "region": "Asia",
       "category": "visa-on-arrival",
-      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
       "embassyFee": "Gratis on Arrival (Verify IMUGA)",
       "vfsFee": "N/A",
       "serviceCharge": "Optional IMUGA Filing Support",
@@ -419,7 +466,11 @@
       "flag": "🇹🇭",
       "region": "Asia",
       "category": "visa-free",
-      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA",
+        "Business"
+      ],
       "embassyFee": "Verify Current Exemption / TDAC Rule",
       "vfsFee": "N/A (unless long-stay E-Visa)",
       "serviceCharge": "Confirmed on Quote",
@@ -444,7 +495,11 @@
       "flag": "🇲🇾",
       "region": "Asia",
       "category": "visa-free",
-      "visaTypes": ["Tourist", "Visa-Free / VOA", "Business"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA",
+        "Business"
+      ],
       "embassyFee": "Verify Exemption + MDAC",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -469,7 +524,10 @@
       "flag": "🇧🇹",
       "region": "Asia",
       "category": "visa-free",
-      "visaTypes": ["Tourist", "Visa-Free / VOA"],
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
       "embassyFee": "Verify Current SDF Rate",
       "vfsFee": "N/A",
       "serviceCharge": "Confirmed on Quote",
@@ -485,6 +543,1477 @@
       ],
       "workflowNotes": [
         "Permit rules and SDF rates are verified with Bhutanese authorities prior to confirmation."
+      ]
+    },
+    {
+      "slug": "russia-evisa",
+      "country": "Russia (E-Visa)",
+      "isoCode": "RU",
+      "flag": "🇷🇺",
+      "region": "Europe / Schengen",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Russia (E-Visa) with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt (E-Visa)",
+      "isoCode": "EG",
+      "flag": "🇪🇬",
+      "region": "Africa / Middle East",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Egypt (E-Visa) with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "isoCode": "GE",
+      "flag": "🇬🇪",
+      "region": "Europe / Asia",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Georgia with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong (PAR)",
+      "isoCode": "HK",
+      "flag": "🇭🇰",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Hong Kong (PAR) with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "isoCode": "KH",
+      "flag": "🇰🇭",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Cambodia with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "isoCode": "LA",
+      "flag": "🇱🇦",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Laos with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "isoCode": "MA",
+      "flag": "🇲🇦",
+      "region": "Africa",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Morocco with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "kyrgyzstan",
+      "country": "Kyrgyzstan",
+      "isoCode": "KG",
+      "flag": "🇰🇬",
+      "region": "Asia",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Kyrgyzstan with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya (eTA)",
+      "isoCode": "KE",
+      "flag": "🇰🇪",
+      "region": "Africa",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Kenya (eTA) with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "ethiopia",
+      "country": "Ethiopia",
+      "isoCode": "ET",
+      "flag": "🇪🇹",
+      "region": "Africa",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Ethiopia with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "zambia",
+      "country": "Zambia",
+      "isoCode": "ZM",
+      "flag": "🇿🇲",
+      "region": "Africa",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Zambia with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "isoCode": "CO",
+      "flag": "🇨🇴",
+      "region": "Americas",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Colombia with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "oman-qatar-bahrain",
+      "country": "Oman / Bahrain / Qatar",
+      "isoCode": "GCC",
+      "flag": "🇴🇲",
+      "region": "Middle East",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business",
+        "Transit"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Electronic visa / pre-arrival authorization filing support for Oman / Bahrain / Qatar with pre-submission document checks.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "isoCode": "CA",
+      "flag": "🇨🇦",
+      "region": "Americas",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Canada.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "china",
+      "country": "China",
+      "isoCode": "CN",
+      "flag": "🇨🇳",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for China.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "isoCode": "JP",
+      "flag": "🇯🇵",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Japan.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "isoCode": "KR",
+      "flag": "🇰🇷",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for South Korea.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "isoCode": "IE",
+      "flag": "🇮🇪",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Ireland.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "france",
+      "country": "France (Schengen)",
+      "isoCode": "FR",
+      "flag": "🇫🇷",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for France (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland (Schengen)",
+      "isoCode": "CH",
+      "flag": "🇨🇭",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Switzerland (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "italy",
+      "country": "Italy (Schengen)",
+      "isoCode": "IT",
+      "flag": "🇮🇹",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Italy (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "germany",
+      "country": "Germany (Schengen)",
+      "isoCode": "DE",
+      "flag": "🇩🇪",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Germany (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands (Schengen)",
+      "isoCode": "NL",
+      "flag": "🇳🇱",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Netherlands (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "austria",
+      "country": "Austria (Schengen)",
+      "isoCode": "AT",
+      "flag": "🇦🇹",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Austria (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal (Schengen)",
+      "isoCode": "PT",
+      "flag": "🇵🇹",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Portugal (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "norway",
+      "country": "Norway (Schengen)",
+      "isoCode": "NO",
+      "flag": "🇳🇴",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Norway (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden (Schengen)",
+      "isoCode": "SE",
+      "flag": "🇸🇪",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Sweden (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark (Schengen)",
+      "isoCode": "DK",
+      "flag": "🇩🇰",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Denmark (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "finland",
+      "country": "Finland (Schengen)",
+      "isoCode": "FI",
+      "flag": "🇫🇮",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Finland (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland (Schengen)",
+      "isoCode": "IS",
+      "flag": "🇮🇸",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Iceland (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary (Schengen)",
+      "isoCode": "HU",
+      "flag": "🇭🇺",
+      "region": "Europe / Schengen",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Hungary (Schengen).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "isoCode": "BR",
+      "flag": "🇧🇷",
+      "region": "Americas",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Brazil.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "isoCode": "ZA",
+      "flag": "🇿🇦",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for South Africa.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "isoCode": "TW",
+      "flag": "🇹🇼",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Taiwan.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "bangladesh",
+      "country": "Bangladesh",
+      "isoCode": "BD",
+      "flag": "🇧🇩",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "Verify VFS / VAC Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "End-to-end sticker visa file audit, cover letter preparation, financial checklist, and VFS/Embassy guidance for Bangladesh.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "isoCode": "LK",
+      "flag": "🇱🇰",
+      "region": "Asia",
+      "category": "visa-on-arrival",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Pre-departure eTA / Visa on Arrival eligibility guidance and travel document review for Sri Lanka.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "angola",
+      "country": "Angola",
+      "isoCode": "AO",
+      "flag": "🇦🇴",
+      "region": "Africa",
+      "category": "visa-on-arrival",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Pre-departure eTA / Visa on Arrival eligibility guidance and travel document review for Angola.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "isoCode": "RW",
+      "flag": "🇷🇼",
+      "region": "Africa",
+      "category": "visa-on-arrival",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Pre-departure eTA / Visa on Arrival eligibility guidance and travel document review for Rwanda.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "isoCode": "NP",
+      "flag": "🇳🇵",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Nepal.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "isoCode": "MU",
+      "flag": "🇲🇺",
+      "region": "Africa / Indian Ocean",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Mauritius.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "seychelles",
+      "country": "Seychelles",
+      "isoCode": "SC",
+      "flag": "🇸🇨",
+      "region": "Africa / Indian Ocean",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Seychelles.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "kazakhstan",
+      "country": "Kazakhstan",
+      "isoCode": "KZ",
+      "flag": "🇰🇿",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Kazakhstan.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "isoCode": "OM",
+      "flag": "🇴🇲",
+      "region": "Middle East",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Oman.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "isoCode": "FJ",
+      "flag": "🇫🇯",
+      "region": "Oceania",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Fiji.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "isoCode": "BB",
+      "flag": "🇧🇧",
+      "region": "Americas",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Barbados.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "isoCode": "JM",
+      "flag": "🇯🇲",
+      "region": "Americas",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Jamaica.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "isoCode": "DM",
+      "flag": "🇩🇲",
+      "region": "Americas",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Dominica.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "isoCode": "GD",
+      "flag": "🇬🇩",
+      "region": "Americas",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Grenada.",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
+      ]
+    },
+    {
+      "slug": "macao",
+      "country": "Macao (SAR China)",
+      "isoCode": "MO",
+      "flag": "🇲🇴",
+      "region": "Asia",
+      "category": "visa-free",
+      "visaTypes": [
+        "Tourist",
+        "Visa-Free / VOA"
+      ],
+      "embassyFee": "Verify at Application",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Confirmed per current Embassy / Portal schedule",
+      "stayAndValidity": "Subject to Immigration / Embassy approval",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Up-to-date visa-exempt entry conditions, return-ticket rules, and arrival card checklist for Macao (SAR China).",
+      "documents": [
+        "Valid passport (minimum 6 months validity beyond travel date)",
+        "Recent passport-size photograph (white background, matte finish)",
+        "Confirmed return flight itinerary & hotel reservation",
+        "Supporting financial proof / bank statement as required"
+      ],
+      "workflowNotes": [
+        "Exact fee and processing timeline are verified prior to submission.",
+        "Approval and processing duration remain solely at the discretion of the relevant authorities."
       ]
     }
   ]

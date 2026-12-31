@@ -29,8 +29,8 @@
           <span class="utility-tagline">${TPHStore.escapeHtml(company.tagline)} &middot; Mumbai &bull; Gurugram &bull; Kuşadası (Turkey)</span>
           <div class="utility-links">
             <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}">&#9742; ${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
-            <a href="visa.html" style="color:var(--tph-ivory); font-weight:600;">Visa Desk</a>
-            <a href="admin.html" style="color:var(--tph-gold); font-weight:600;">Admin Console</a>
+            <a href="visa.html" style="color:var(--tph-teal); font-weight:700;">Visa Desk</a>
+            <a href="admin.html" style="color:var(--tph-gold-deep); font-weight:700;">Admin Console</a>
           </div>
         </div>
       </div>
@@ -175,18 +175,18 @@
         <div class="footer-grid">
           <div>
             <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.9rem;">
-              <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)}" style="width:46px; height:46px; border-radius:50%; background:#fff; padding:2px; object-fit:contain;" />
+              <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="${TPHStore.escapeHtml(company.brandName)}" style="width:52px; height:52px; border-radius:50%; background:#fff; padding:2px; object-fit:contain; border:1px solid var(--tph-gold);" />
               <div>
-                <div class="font-display" style="font-size:1.15rem; font-weight:600; color:var(--tph-ivory);">${TPHStore.escapeHtml(company.brandName)}</div>
-                <div style="font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tph-gold);">${TPHStore.escapeHtml(company.tagline)}</div>
+                <div class="font-display" style="font-size:1.15rem; font-weight:600; color:var(--tph-teal);">${TPHStore.escapeHtml(company.brandName)}</div>
+                <div style="font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tph-gold-deep);">${TPHStore.escapeHtml(company.tagline)}</div>
               </div>
             </div>
-            <p style="font-size:0.86rem; color:rgba(238,231,216,0.82); margin:0 0 1rem; max-width:34ch;">
+            <p style="font-size:0.86rem; color:var(--tph-ink-muted); margin:0 0 1rem; max-width:34ch;">
               End-to-end holiday planning, visa documentation, flights, hotels, cruises, and forex backed by our Mumbai, Gurugram, and Turkey teams.
             </p>
             <div style="font-size:0.84rem; display:grid; gap:0.35rem;">
-              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="color:var(--tph-gold);">${TPHStore.escapeHtml(company.email)}</a>
-              <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}">${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
+              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="color:var(--tph-teal); font-weight:700;">${TPHStore.escapeHtml(company.email)}</a>
+              <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}" style="color:var(--tph-ink-muted);">${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
             </div>
           </div>
 
@@ -221,8 +221,8 @@
                 .map(
                   (o) => `
                 <div>
-                  <strong style="color:var(--tph-ivory); display:block;">${TPHStore.escapeHtml(o.label)}</strong>
-                  <span style="color:rgba(238,231,216,0.75);">${TPHStore.escapeHtml(o.city)}, ${TPHStore.escapeHtml(o.country)} &middot; ${TPHStore.escapeHtml(o.phone)}</span>
+                  <strong style="color:var(--tph-teal); display:block;">${TPHStore.escapeHtml(o.label)}</strong>
+                  <span style="color:var(--tph-ink-muted);">${TPHStore.escapeHtml(o.city)}, ${TPHStore.escapeHtml(o.country)} &middot; ${TPHStore.escapeHtml(o.phone)}</span>
                 </div>`
                 )
                 .join("")}

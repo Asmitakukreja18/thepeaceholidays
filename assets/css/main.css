@@ -64,14 +64,15 @@ textarea {
 }
 
 .section-sand {
-  background: rgba(238, 231, 216, 0.58);
+  background: linear-gradient(180deg, rgba(246, 239, 224, 0.48) 0%, rgba(238, 247, 252, 0.38) 100%);
   border-top: 1px solid var(--tph-border);
   border-bottom: 1px solid var(--tph-border);
 }
 
 .section-teal {
-  background: var(--tph-teal);
-  color: var(--tph-ivory);
+  background: linear-gradient(135deg, #fffdf8 0%, var(--tph-sand) 52%, var(--tph-sky-soft) 100%);
+  color: var(--tph-ink);
+  border-bottom: 1px solid var(--tph-border);
 }
 
 /* Section Heading */
@@ -99,7 +100,7 @@ textarea {
 }
 
 .section-teal .eyebrow {
-  color: var(--tph-gold);
+  color: var(--tph-gold-deep);
 }
 
 .section-title {
@@ -113,7 +114,7 @@ textarea {
 }
 
 .section-teal .section-title {
-  color: var(--tph-ivory);
+  color: var(--tph-teal) !important;
 }
 
 .section-desc {
@@ -124,7 +125,7 @@ textarea {
 }
 
 .section-teal .section-desc {
-  color: var(--tph-sand);
+  color: var(--tph-ink-muted);
 }
 
 /* Buttons */
@@ -197,8 +198,9 @@ textarea {
 }
 
 .utility-bar {
-  background: var(--tph-teal);
-  color: var(--tph-ivory);
+  background: var(--tph-sand);
+  color: var(--tph-teal);
+  border-bottom: 1px solid var(--tph-border);
   font-size: 0.75rem;
   transition: max-height 0.3s var(--ease-smooth), opacity 0.3s var(--ease-smooth);
 }
@@ -212,7 +214,7 @@ textarea {
 }
 
 .utility-tagline {
-  color: var(--tph-sand);
+  color: var(--tph-ink-muted);
   display: none;
 }
 
@@ -507,8 +509,8 @@ textarea {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(92deg, rgba(21, 48, 47, 0.82) 0%, rgba(7, 63, 61, 0.48) 46%, rgba(7, 63, 61, 0.08) 100%),
-    linear-gradient(180deg, rgba(21, 48, 47, 0.22) 0%, transparent 45%, rgba(21, 48, 47, 0.68) 100%);
+    linear-gradient(92deg, rgba(14, 41, 46, 0.76) 0%, rgba(14, 41, 46, 0.42) 45%, rgba(14, 41, 46, 0.06) 100%),
+    linear-gradient(180deg, rgba(14, 41, 46, 0.18) 0%, transparent 45%, rgba(14, 41, 46, 0.56) 100%);
   pointer-events: none;
 }
 
@@ -1148,9 +1150,9 @@ textarea {
 
 /* Footer */
 .site-footer {
-  background: var(--tph-teal-dark);
-  color: var(--tph-sand);
-  border-top: 1px solid rgba(214, 164, 58, 0.28);
+  background: linear-gradient(180deg, var(--tph-sand) 0%, #efe4cd 100%);
+  color: var(--tph-ink);
+  border-top: 2px solid var(--tph-gold);
   padding-top: 3.5rem;
   padding-bottom: 2rem;
 }
@@ -1169,7 +1171,7 @@ textarea {
 .footer-heading {
   font-family: var(--font-display);
   font-size: 1.05rem;
-  color: var(--tph-gold);
+  color: var(--tph-teal);
   margin: 0 0 0.85rem;
 }
 
@@ -1180,22 +1182,23 @@ textarea {
   display: grid;
   gap: 0.45rem;
   font-size: 0.88rem;
+  color: var(--tph-ink-muted);
 }
 
 .footer-links a:hover {
-  color: var(--tph-gold);
+  color: var(--tph-gold-deep);
 }
 
 .footer-bottom {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(250, 248, 241, 0.14);
+  border-top: 1px solid var(--tph-border);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 1rem;
   font-size: 0.78rem;
-  color: rgba(238, 231, 216, 0.72);
+  color: var(--tph-ink-muted);
 }
 
 /* Floating WhatsApp CTA (harmonized in Official Deep Teal + Royal Gold) */

@@ -330,16 +330,16 @@
       if (discEl) discEl.textContent = visas.authorityDisclaimer;
     }
 
-    // 8. Complete Travel Services
+    // 8. Complete Travel Services (Clean White Editorial Cards, Zero Heavy Green)
     const servicesEl = document.getElementById("home-services-grid");
     if (servicesEl && company?.services) {
       servicesEl.innerHTML = company.services
         .map(
           (s) => `
-          <a href="services.html#${encodeURIComponent(s.slug)}" class="card card-lift" style="background:rgba(5,45,48,0.78); border-color:rgba(250,248,241,0.16); color:var(--tph-ivory); padding:1.35rem;" data-reveal>
+          <a href="services.html#${encodeURIComponent(s.slug)}" class="card card-lift gold-border-trace" style="padding:1.35rem;" data-reveal>
             <span class="badge badge-gold" style="align-self:flex-start;">${TPHStore.escapeHtml(s.shortTitle)}</span>
-            <h3 class="font-display" style="margin:0.85rem 0 0.4rem; font-size:1.2rem;">${TPHStore.escapeHtml(s.name)}</h3>
-            <p style="margin:0; font-size:0.84rem; color:rgba(238,231,216,0.85);">${TPHStore.escapeHtml(s.tagline)}</p>
+            <h3 class="font-display" style="margin:0.85rem 0 0.4rem; font-size:1.2rem; color:var(--tph-teal);">${TPHStore.escapeHtml(s.name)}</h3>
+            <p style="margin:0; font-size:0.84rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(s.tagline)}</p>
           </a>
         `
         )

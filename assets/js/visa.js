@@ -171,13 +171,13 @@
               <span class="badge badge-dark">${TPHStore.escapeHtml(country.region)}</span>
               <span class="badge badge-dark">${TPHStore.escapeHtml(country.isoCode)}</span>
             </div>
-            <h1 class="section-title" style="margin:0; color:var(--tph-ivory);">${TPHStore.escapeHtml(country.country)} Visa Guide</h1>
+            <h1 class="section-title" style="margin:0; color:var(--tph-teal);">${TPHStore.escapeHtml(country.country)} Visa Guide</h1>
           </div>
         </div>
         <p class="section-desc" style="margin-top:0.85rem;">${TPHStore.escapeHtml(country.summary)}</p>
         <div style="margin-top:1.35rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
           <a href="#vd-apply-col" class="btn btn-primary">Apply Now ${TPHUI.ARROW_SVG}</a>
-          <a href="${TPHStore.buildWhatsAppUrl(`Hello The Peace Holidays Visa Desk! I would like to apply for ${country.country} (${catLabel}). Please share verified fees and timelines.`)}" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Enquire on WhatsApp</a>
+          <a href="${TPHStore.buildWhatsAppUrl(`Hello The Peace Holidays Visa Desk! I would like to apply for ${country.country} (${catLabel}). Please share verified fees and timelines.`)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Enquire on WhatsApp</a>
         </div>
       `;
     }

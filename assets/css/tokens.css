@@ -1,31 +1,33 @@
 /* ==========================================================================
-   THE PEACE HOLIDAYS — OFFICIAL LOGO BRAND COLOUR TOKENS
-   Deep Teal (#073F3D) + Dark Teal (#15302F) + Royal Gold (#D6A12B) +
-   Warm Ivory (#FFF9ED) + White (#FFFFFF)
+   THE PEACE HOLIDAYS — OFFICIAL LOGO LIGHT LUXURY COLOUR TOKENS
+   Airy Cream Ivory (#FFF9ED) + Crisp White (#FFFFFF) + Royal Gold (#D6A12B) +
+   Soft Sky Accent (#EBF6FC / #4BA7DB) + Refined Dark Teal Typography (#0E3D42)
    ========================================================================== */
 
 :root {
-  /* Official Brand Palette */
-  --tph-teal: #073f3d;
-  --tph-teal-dark: #15302f;
-  --tph-teal-mid: #0c5451;
-  --tph-teal-soft: rgba(7, 63, 61, 0.08);
-  --tph-gold: #d6a12b;
-  --tph-gold-deep: #b5831c;
-  --tph-gold-soft: rgba(214, 161, 43, 0.16);
-  --tph-ivory: #fff9ed;
-  --tph-sand: #f4ebd8;
-  --tph-sand-deep: #e8dcc4;
+  /* Official Logo Brand Palette (Light & Airy, Zero Heavy Green Walls) */
+  --tph-teal: #0e3d42;
+  --tph-teal-dark: #09292d;
+  --tph-teal-mid: #16555c;
+  --tph-teal-soft: rgba(14, 61, 66, 0.06);
+  --tph-gold: #e09f24;
+  --tph-gold-deep: #be8012;
+  --tph-gold-soft: rgba(224, 159, 36, 0.14);
+  --tph-sky-soft: #eef7fc;
+  --tph-sky: #4ba7db;
+  --tph-ivory: #fffaf0;
+  --tph-sand: #f6efe0;
+  --tph-sand-deep: #eadec6;
   --tph-white: #ffffff;
-  --tph-ink: #15302f;
-  --tph-ink-muted: #425b5a;
+  --tph-ink: #173034;
+  --tph-ink-muted: #52676b;
 
   /* Borders & Shadows */
-  --tph-border: rgba(7, 63, 61, 0.13);
-  --tph-border-strong: rgba(7, 63, 61, 0.24);
-  --tph-shadow-sm: 0 4px 16px rgba(21, 48, 47, 0.06);
-  --tph-shadow-md: 0 12px 32px rgba(21, 48, 47, 0.10);
-  --tph-shadow-lg: 0 24px 60px rgba(21, 48, 47, 0.18);
+  --tph-border: rgba(14, 61, 66, 0.11);
+  --tph-border-strong: rgba(14, 61, 66, 0.22);
+  --tph-shadow-sm: 0 4px 16px rgba(14, 61, 66, 0.05);
+  --tph-shadow-md: 0 12px 32px rgba(14, 61, 66, 0.08);
+  --tph-shadow-lg: 0 24px 56px rgba(14, 61, 66, 0.13);
 
   /* Typography */
   --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
