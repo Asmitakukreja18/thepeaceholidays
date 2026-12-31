@@ -426,6 +426,7 @@ class TPHHandler(http.server.SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     mimetypes.add_type("video/mp4", ".mp4")
+    mimetypes.add_type("video/mp4", ".mov")
     mimetypes.add_type("video/webm", ".webm")
     port = int(os.environ.get("PORT", "8080"))
     with socketserver.ThreadingTCPServer(("127.0.0.1", port), TPHHandler) as httpd:

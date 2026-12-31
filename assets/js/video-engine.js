@@ -85,7 +85,9 @@
         if (mp4) {
           const s = document.createElement("source");
           s.src = mp4;
-          s.type = "video/mp4";
+          if (!/\.mov(\?|$)/i.test(mp4)) {
+            s.type = "video/mp4";
+          }
           videoEl.appendChild(s);
         }
 
@@ -218,7 +220,8 @@
     } else if (item.mp4Url || item.webmUrl) {
       const poster = item.posterUrl ? `poster="${escapeHtml(item.posterUrl)}"` : "";
       const webmSrc = item.webmUrl ? `<source src="${escapeHtml(item.webmUrl)}" type="video/webm">` : "";
-      const mp4Src = item.mp4Url ? `<source src="${escapeHtml(item.mp4Url)}" type="video/mp4">` : "";
+      const mp4Type = item.mp4Url && !/\.mov(\?|$)/i.test(item.mp4Url) ? ' type="video/mp4"' : "";
+      const mp4Src = item.mp4Url ? `<source src="${escapeHtml(item.mp4Url)}"${mp4Type}>` : "";
       stage.innerHTML = `<video controls autoplay playsinline ${poster}>${webmSrc}${mp4Src}</video>`;
     } else {
       stage.innerHTML = `
