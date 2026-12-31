@@ -130,70 +130,9 @@
       });
     }
 
-    // Modal submit
-    const modal = document.getElementById("review-submit-modal");
-    const toggleModal = (open) => {
-      modal.classList.toggle("is-open", open);
-      modal.setAttribute("aria-hidden", open ? "false" : "true");
-      document.body.style.overflow = open ? "hidden" : "";
-    };
-    document.getElementById("open-review-submit")?.addEventListener("click", () => toggleModal(true));
-    document.getElementById("close-review-submit")?.addEventListener("click", () => toggleModal(false));
-    modal?.addEventListener("click", (e) => {
-      if (e.target === modal) toggleModal(false);
-    });
-
-    const form = document.getElementById("review-submit-form");
-    form?.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const btn = document.getElementById("rev-submit-btn");
-      const fb = document.getElementById("rev-submit-feedback");
-      btn.disabled = true;
-      btn.textContent = "Submitting...";
-      fb.innerHTML = "";
-
-      try {
-        let mp4Url = "";
-        let webmUrl = "";
-        const videoFile = document.getElementById("rev-video-file").files[0];
-        if (videoFile) {
-          const uploadedUrl = await TPHStore.uploadMediaFile(videoFile, {
-            purpose: "review",
-            resourceType: "video",
-          });
-          if (uploadedUrl && uploadedUrl.toLowerCase().includes(".webm")) {
-            webmUrl = uploadedUrl;
-          } else if (uploadedUrl) {
-            mp4Url = uploadedUrl;
-          }
-        }
-
-        const embedUrl = document.getElementById("rev-embed-url").value.trim();
-        const res = await fetch("/api/reviews", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            customerName: document.getElementById("rev-name").value,
-            destination: document.getElementById("rev-dest").value,
-            rating: Number(document.getElementById("rev-rating").value),
-            headline: document.getElementById("rev-headline").value,
-            quote: document.getElementById("rev-quote").value,
-            sourceType: mp4Url || webmUrl ? "upload" : embedUrl ? "embed" : "text",
-            mp4Url,
-            webmUrl,
-            embedUrl,
-          }),
-        });
-        const data = await res.json();
-        if (!res.ok) throw new Error(data.error || "Could not submit review.");
-        fb.innerHTML = `<div class="notice-box">Thank you! Your review (${TPHStore.escapeHtml(data.review.referenceCode)}) has been submitted for admin approval.</div>`;
-        form.reset();
-      } catch (err) {
-        fb.innerHTML = `<div class="notice-box" style="border-color:#9f2d2d; color:#7f2020;">${TPHStore.escapeHtml(err.message)}</div>`;
-      } finally {
-        btn.disabled = false;
-        btn.textContent = "Submit Review for Approval";
-      }
+    // Open shared Review Submission Modal
+    document.getElementById("open-review-submit")?.addEventListener("click", () => {
+      TPHUI.openReviewModal();
     });
 
     renderFilters();

@@ -347,6 +347,9 @@
     }
 
     // 9. Customer Video Testimonials & Reviews
+    document.getElementById("home-open-review-btn")?.addEventListener("click", () => {
+      TPHUI.openReviewModal();
+    });
     const reviewsEl = document.getElementById("home-reviews-grid");
     if (reviewsEl) {
       reviewsEl.innerHTML = (reviews || [])

@@ -333,7 +333,7 @@
     cursor.id = "tph-compass-cursor";
     cursor.className = "tph-compass-cursor";
     cursor.setAttribute("aria-hidden", "true");
-    cursor.innerHTML = `<svg class="tph-cursor-plane" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
+    cursor.innerHTML = `<svg class="tph-cursor-plane" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
     document.body.appendChild(cursor);
 
     const planeEl = cursor.querySelector(".tph-cursor-plane");
@@ -347,7 +347,7 @@
     const renderCursor = () => {
       cx += (mx - cx) * 0.24;
       cy += (my - cy) * 0.24;
-      const half = cursor.classList.contains("is-hovering") ? 22 : 17;
+      const half = cursor.classList.contains("is-hovering") ? 23 : 18;
       cursor.style.transform = `translate3d(${cx - half}px, ${cy - half}px, 0)`;
       if (Math.abs(mx - cx) > 0.2 || Math.abs(my - cy) > 0.2) {
         rafId = requestAnimationFrame(renderCursor);

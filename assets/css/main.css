@@ -290,7 +290,7 @@ textarea {
   gap: 0.15rem;
 }
 
-@media (min-width: 1140px) {
+@media (min-width: 1200px) {
   .desktop-nav {
     display: flex;
   }
@@ -386,7 +386,7 @@ textarea {
   flex-shrink: 0;
 }
 
-@media (min-width: 1140px) {
+@media (min-width: 1200px) {
   .nav-cta-desktop {
     display: inline-flex;
   }
@@ -405,7 +405,7 @@ textarea {
   cursor: pointer;
 }
 
-@media (min-width: 1140px) {
+@media (min-width: 1200px) {
   .mobile-menu-btn {
     display: none;
   }

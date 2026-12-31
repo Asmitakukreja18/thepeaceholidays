@@ -427,9 +427,201 @@
     }
   }
 
+  function ensureReviewModal() {
+    let modal = document.getElementById("tph-global-review-modal");
+    if (modal) return modal;
+
+    modal = document.createElement("div");
+    modal.id = "tph-global-review-modal";
+    modal.className = "modal-backdrop";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-hidden", "true");
+    modal.innerHTML = `
+      <div class="modal-dialog" style="max-width:640px; padding:1.75rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1rem;">
+          <div>
+            <p class="eyebrow">Share Your Experience</p>
+            <h2 class="font-display" style="margin:0.2rem 0 0; font-size:1.5rem; color:var(--tph-teal);">Write or Upload a Client Review</h2>
+          </div>
+          <button type="button" id="tph-rev-modal-close" class="circle-btn" aria-label="Close review modal">&times;</button>
+        </div>
+
+        <form id="tph-global-review-form" class="form-grid">
+          <div class="form-grid form-grid-2">
+            <div>
+              <label class="field-label" for="g-rev-name">Your Name *</label>
+              <input class="field-control" id="g-rev-name" required type="text" placeholder="e.g., Priya Nair" />
+            </div>
+            <div>
+              <label class="field-label" for="g-rev-dest">Destination / Visa *</label>
+              <input class="field-control" id="g-rev-dest" required type="text" placeholder="e.g., Bali, Dubai, Schengen Visa" />
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div>
+              <span class="field-label">Your Star Rating *</span>
+              <div id="g-rev-stars" style="display:flex; gap:0.35rem; align-items:center; padding-top:0.2rem;">
+                ${[1, 2, 3, 4, 5]
+                  .map(
+                    (n) =>
+                      `<button type="button" class="pill-btn" data-star="${n}" aria-label="${n} star" style="padding:0.38rem 0.65rem; font-size:1rem; color:var(--tph-gold-deep);">&#9733;</button>`
+                  )
+                  .join("")}
+              </div>
+              <input type="hidden" id="g-rev-rating" value="5" />
+            </div>
+            <div>
+              <label class="field-label" for="g-rev-type">Trip / Service Type</label>
+              <select class="field-control" id="g-rev-type">
+                <option value="Family Holiday">Family Holiday</option>
+                <option value="Honeymoon">Honeymoon</option>
+                <option value="Luxury Escape">Luxury Escape</option>
+                <option value="Visa Assistance">Visa Assistance</option>
+                <option value="Group / Corporate">Group / Corporate</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="field-label" for="g-rev-headline">Review Headline</label>
+            <input class="field-control" id="g-rev-headline" type="text" placeholder="e.g., Smooth Bali itinerary &amp; punctual transfers!" />
+          </div>
+
+          <div>
+            <label class="field-label" for="g-rev-quote">Your Experience *</label>
+            <textarea class="field-control" id="g-rev-quote" rows="3" required minlength="10" placeholder="Share how The Peace Holidays helped plan your trip or visa..."></textarea>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div>
+              <label class="field-label" for="g-rev-video">Upload Video Testimonial (Optional)</label>
+              <input class="field-control" id="g-rev-video" type="file" accept="video/mp4,video/webm,video/quicktime" />
+            </div>
+            <div>
+              <label class="field-label" for="g-rev-poster">Upload Trip Photo (Optional)</label>
+              <input class="field-control" id="g-rev-poster" type="file" accept="image/jpeg,image/png,image/webp" />
+            </div>
+          </div>
+
+          <div>
+            <label class="field-label" for="g-rev-embed">Or YouTube / Vimeo Video Link (Optional)</label>
+            <input class="field-control" id="g-rev-embed" type="url" placeholder="https://youtube.com/watch?v=..." />
+          </div>
+
+          <div id="g-rev-feedback" aria-live="polite"></div>
+
+          <button type="submit" class="btn btn-primary" id="g-rev-submit">
+            <span>Submit Review</span> ${ARROW_SVG}
+          </button>
+        </form>
+      </div>
+    `;
+    document.body.appendChild(modal);
+
+    const closeModal = () => {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    };
+    modal.querySelector("#tph-rev-modal-close").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+    });
+
+    const starBtns = modal.querySelectorAll("[data-star]");
+    const ratingInput = modal.querySelector("#g-rev-rating");
+    const paintStars = (val) => {
+      ratingInput.value = String(val);
+      starBtns.forEach((b) => {
+        const s = Number(b.dataset.star);
+        b.classList.toggle("is-active", s <= val);
+      });
+    };
+    paintStars(5);
+    starBtns.forEach((b) => b.addEventListener("click", () => paintStars(Number(b.dataset.star))));
+
+    const form = modal.querySelector("#tph-global-review-form");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = modal.querySelector("#g-rev-submit");
+      const fb = modal.querySelector("#g-rev-feedback");
+      btn.disabled = true;
+      btn.querySelector("span").textContent = "Submitting...";
+      fb.innerHTML = "";
+
+      try {
+        let mp4Url = "";
+        let webmUrl = "";
+        let posterUrl = "";
+        const videoFile = modal.querySelector("#g-rev-video").files[0];
+        const posterFile = modal.querySelector("#g-rev-poster").files[0];
+
+        if (videoFile) {
+          const uploadedUrl = await TPHStore.uploadMediaFile(videoFile, { purpose: "review", resourceType: "video" });
+          if (uploadedUrl && uploadedUrl.toLowerCase().includes(".webm")) webmUrl = uploadedUrl;
+          else if (uploadedUrl) mp4Url = uploadedUrl;
+        }
+        if (posterFile) {
+          posterUrl = (await TPHStore.uploadMediaFile(posterFile, { purpose: "review", resourceType: "image" })) || "";
+        }
+
+        const embedUrl = modal.querySelector("#g-rev-embed").value.trim();
+        const res = await fetch("/api/reviews", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            customerName: modal.querySelector("#g-rev-name").value,
+            destination: modal.querySelector("#g-rev-dest").value,
+            tripType: modal.querySelector("#g-rev-type").value,
+            rating: Number(ratingInput.value),
+            headline: modal.querySelector("#g-rev-headline").value,
+            quote: modal.querySelector("#g-rev-quote").value,
+            sourceType: mp4Url || webmUrl ? "upload" : embedUrl ? "embed" : "text",
+            mp4Url,
+            webmUrl,
+            posterUrl: posterUrl || undefined,
+            embedUrl,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || "Unable to submit review.");
+        fb.innerHTML = `
+          <div class="notice-box form-success-card" style="background:rgba(7,63,61,0.08); border-color:var(--tph-teal);">
+            <div>
+              <strong style="display:block; color:var(--tph-teal);">Thank you! Review Received (${TPHStore.escapeHtml(data.review?.referenceCode || "REV")})</strong>
+              <span style="font-size:0.83rem;">Your review has been submitted for approval and will appear once published by our team.</span>
+            </div>
+          </div>
+        `;
+        form.reset();
+        paintStars(5);
+      } catch (err) {
+        fb.innerHTML = `<div class="notice-box" style="border-color:#9f2d2d; color:#7f2020;">${TPHStore.escapeHtml(err.message)}</div>`;
+      } finally {
+        btn.disabled = false;
+        btn.querySelector("span").textContent = "Submit Review";
+      }
+    });
+
+    return modal;
+  }
+
+  function openReviewModal() {
+    const modal = ensureReviewModal();
+    document.body.style.overflow = "hidden";
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+  }
+
   window.TPHUI = {
     ARROW_SVG,
     initChrome,
     mountEnquiryForm,
+    openReviewModal,
   };
 })();
