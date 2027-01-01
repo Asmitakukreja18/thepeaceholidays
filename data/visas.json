@@ -2015,6 +2015,546 @@
         "Exact fee and processing timeline are verified prior to submission.",
         "Approval and processing duration remain solely at the discretion of the relevant authorities."
       ]
+    },
+    {
+      "slug": "guinea",
+      "country": "Guinea",
+      "isoCode": "GN",
+      "flag": "🇬🇳",
+      "region": "Africa",
+      "category": "e-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify at Official Portal",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Guinea E-Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "algeria",
+      "country": "Algeria",
+      "isoCode": "DZ",
+      "flag": "🇩🇿",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Algeria Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "brunei",
+      "country": "Brunei",
+      "isoCode": "BN",
+      "flag": "🇧🇳",
+      "region": "Asia",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Brunei Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "botswana",
+      "country": "Botswana",
+      "isoCode": "BW",
+      "flag": "🇧🇼",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Botswana Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "isoCode": "EE",
+      "flag": "🇪🇪",
+      "region": "Europe (Schengen)",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Schengen Fee",
+      "vfsFee": "VFS Appointment",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Estonia Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "isoCode": "LT",
+      "flag": "🇱🇹",
+      "region": "Europe (Schengen)",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Schengen Fee",
+      "vfsFee": "VFS Service Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Lithuania Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "isoCode": "MT",
+      "flag": "🇲🇹",
+      "region": "Europe (Schengen)",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Schengen Fee",
+      "vfsFee": "VFS Service Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Malta Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "nigeria",
+      "country": "Nigeria",
+      "isoCode": "NG",
+      "flag": "🇳🇬",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify High Commission Fee",
+      "vfsFee": "Biometrics / Agent Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Nigeria Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "country": "Madagascar",
+      "isoCode": "MG",
+      "flag": "🇲🇬",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Madagascar Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "tunisia",
+      "country": "Tunisia",
+      "isoCode": "TN",
+      "flag": "🇹🇳",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Tunisia Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "isoCode": "NA",
+      "flag": "🇳🇦",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify High Commission Fee",
+      "vfsFee": "Service Centre Fee",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Namibia Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "congo",
+      "country": "Republic of the Congo",
+      "isoCode": "CG",
+      "flag": "🇨🇩",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Republic of the Congo Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "mozambique",
+      "country": "Mozambique",
+      "isoCode": "MZ",
+      "flag": "🇲🇿",
+      "region": "Africa",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy / Portal Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Mozambique Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "isoCode": "PE",
+      "flag": "🇵🇪",
+      "region": "South America",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Peru Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "isoCode": "PY",
+      "flag": "🇵🇾",
+      "region": "South America",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Paraguay Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "isoCode": "CR",
+      "flag": "🇨🇷",
+      "region": "Central America",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Costa Rica Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "macedonia",
+      "country": "North Macedonia",
+      "isoCode": "MK",
+      "flag": "🇲🇰",
+      "region": "Europe",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify Embassy Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured North Macedonia Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
+    },
+    {
+      "slug": "guyana",
+      "country": "Guyana",
+      "isoCode": "GY",
+      "flag": "🇬🇾",
+      "region": "South America",
+      "category": "sticker-visa",
+      "visaTypes": [
+        "Tourist",
+        "Business"
+      ],
+      "embassyFee": "Verify High Commission Fee",
+      "vfsFee": "N/A",
+      "serviceCharge": "Confirmed on Quote",
+      "sellingPrice": "Quote on Request",
+      "processingTime": "Subject to Embassy / Authorities",
+      "stayAndValidity": "As granted by Consulate / Immigration",
+      "lastVerified": "Admin-configurable — verify before filing",
+      "summary": "Structured Guyana Sticker Visa documentation support, application review, and itinerary coordination.",
+      "documents": [
+        "Original passport valid for at least 6 months with minimum 2 blank pages",
+        "Completed visa application form and recent passport photographs",
+        "Confirmed round-trip flight itinerary and hotel booking",
+        "Updated 6-month bank statement, ITR / employment proof, and cover letter"
+      ],
+      "workflowNotes": [
+        "Current embassy/VFS fee and processing duration are confirmed prior to submission.",
+        "Visa decision and processing timelines remain strictly at the discretion of the respective authorities."
+      ]
     }
   ]
 }

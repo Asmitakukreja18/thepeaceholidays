@@ -59,7 +59,7 @@
       "experience": "8+ Years in Travel & Tourism",
       "initials": "RR",
       "photo": "assets/images/rhul.png",
-      "bio": "With over eight years of hands-on experience in the travel and tourism industry, Rahul founded The Peace Holidays after experiencing first-hand the planning friction, coordination breakdowns, and last-minute issues travelers face—building an agency dedicated to simple, structured, and stress-free journeys."
+      "bio": "I’m Rahul, proprietor of The Peace Holidays, with over eight years of experience in the travel and tourism industry. Having traveled extensively, I saw how travelers often struggle with planning, coordination, and last-minute issues—and built The Peace Holidays to make every journey simple and stress-free."
     },
     {
       "name": "Payal",
@@ -67,8 +67,14 @@
       "experience": "Experience & Brand Architecture",
       "initials": "P",
       "photo": "assets/images/pyal.png",
-      "bio": "Payal leads the creative vision and itinerary design at The Peace Holidays, structuring traveler-friendly holiday and visa solutions so every journey feels calm, transparent, and thoughtfully organized from first enquiry to safe return."
+      "bio": "I’m Payal, co-founder and creative head of The Peace Holidays. My role is to structure and design thoughtful holiday packages and customer solutions so every traveler finds everything in one place—turning planning from overwhelming into calm, well-organized execution."
     }
+  ],
+  "ourPromise": [
+    "No hidden charges — clear written quotations",
+    "Clear, thoughtfully paced itineraries",
+    "Dedicated human support before, during, and after the trip",
+    "Smooth, transparent, and stress-free holidays"
   ],
   "whyChooseUs": [
     {
@@ -147,11 +153,11 @@
     },
     {
       "slug": "forex-transfers",
-      "name": "Forex & Airport Transfers",
+      "name": "Forex, Airport Transfers & Trade Support",
       "shortTitle": "Forex & Transfers",
-      "tagline": "Travel currency support & private airport pick-up/drop",
-      "description": "Convenient foreign exchange guidance and verified private airport transfers so every arrival and departure feels calm.",
-      "highlights": ["Currency & travel card advisory", "Private airport pickups & drops", "24/7 trip coordination"]
+      "tagline": "Currency exchange, private transfers & business travel logistics",
+      "description": "Convenient foreign exchange guidance, private airport pick-up & drop coordination, and corporate/import-export travel support under one roof.",
+      "highlights": ["Currency & travel card advisory", "Private airport pickups & drops", "24/7 trip & business coordination"]
     }
   ]
 }

@@ -1,7 +1,7 @@
 [
   {
     "slug": "bali-island-escape",
-    "name": "Bali Island Escape — Kuta, Nusa Penida & Ubud",
+    "name": "Bali Complete Tour Package — Kuta, Ubud & Nusa Penida",
     "destinationSlug": "bali",
     "destinationLabel": "Bali, Indonesia",
     "country": "Indonesia",
@@ -11,256 +11,108 @@
     "startingPriceInr": 34866,
     "originalPriceInr": 44640,
     "priceRangeLabel": "₹34,866 – ₹43,636",
-    "priceBasis": "per adult (Deluxe / Premium stay options)",
-    "priceNote": "Observed guide range on thepeaceholidays.com; final quote depends on travel dates, flight sector & room tier.",
+    "priceBasis": "per adult (Deluxe / 4★ Premium stay options)",
+    "priceNote": "Starting from ₹34,866 (Option 1 Deluxe) or ₹43,636 (Option 2 Premium); price may vary by travel date & availability.",
     "image": "assets/images/destinations/bali.jpg",
-    "hotelInfo": "Deluxe or Premium hotel options across Kuta & Ubud",
-    "summary": "Seven days covering South Bali beaches, Uluwatu Kecak Dance, Nusa Penida cliff islands, Bedugul lake temples, Ayung rafting, and Ubud's rice terraces.",
+    "hotelInfo": "Option 1: Kuta Deluxe Hotel + Ubud 4★ Resort | Option 2: 4★ Beach Resort + Ubud Pool Villa",
+    "summary": "Beaches, temples, adventure & romance — Kuta & Ubud stay combo, Nusa Penida cliff islands, watersports, river rafting, ATV ride, Kintamani views & Kecak Dance.",
     "isFeatured": true,
     "itinerary": [
-      { "day": 1, "title": "Arrival in Bali (Kuta)", "description": "Airport pickup, hotel check-in, and sunset visit at Finns Beach Club." },
-      { "day": 2, "title": "South Bali & Uluwatu Tour", "description": "Watersports, Padang Padang Beach, and Uluwatu Temple with traditional Kecak Dance." },
-      { "day": 3, "title": "Nusa Penida Island Tour", "description": "Full-day island excursion covering Kelingking Cliff, Broken Beach, Angel's Billabong, and Crystal Bay." },
+      { "day": 1, "title": "Arrival in Bali (Kuta)", "description": "Airport pickup with welcome garland & water bottles, hotel check-in, and sunset at Finns Beach Club." },
+      { "day": 2, "title": "South Bali & Uluwatu Tour", "description": "Watersports & snorkeling, Padang Padang Beach, and Uluwatu Temple with traditional Kecak Dance." },
+      { "day": 3, "title": "Nusa Penida Island Tour", "description": "Full-day island tour covering Kelingking Cliff, Broken Beach, Angel's Billabong, and Crystal Bay." },
       { "day": 4, "title": "Bedugul & Tanah Lot Tour", "description": "Visit Handara Gate, Ulun Danu Beratan Lake Temple, and Tanah Lot sunset temple." },
       { "day": 5, "title": "Bali Adventure Day", "description": "Ayung River rafting, ATV ride experience, and Tegenungan Waterfall." },
-      { "day": 6, "title": "Kintamani & Ubud Highlands", "description": "Ubud Swing, scenic rice terraces, coffee plantation tasting, and local market." },
-      { "day": 7, "title": "Departure", "description": "Check-out and private transfer to Ngurah Rai International Airport." }
+      { "day": 6, "title": "Kintamani & Ubud Highlands", "description": "Ubud swing activities, scenic rice terraces, coffee plantation tasting, and local market." },
+      { "day": 7, "title": "Departure", "description": "Airport drop-off with unforgettable Bali memories." }
     ],
     "inclusions": [
-      "6 nights accommodation (Deluxe or Premium tier)",
-      "Airport pickup and drop-off transfers",
-      "Guided sightseeing & day tours per itinerary"
+      "6 nights accommodation (Deluxe / Premium options) with daily breakfast",
+      "Private car with driver/guide, entry tickets & parking",
+      "Airport & hotel transfers, 2 local lunches, welcome garland & water bottles"
     ],
     "exclusions": [
-      "International airfare unless explicitly bundled",
-      "Indonesia e-VOA / arrival fees & travel insurance",
-      "Personal expenses & optional upgrades"
+      "International airfare & Indonesia arrival/visa fees",
+      "Meals not mentioned in the itinerary",
+      "Personal expenses & travel insurance"
     ],
-    "optionalActivities": ["Candlelight beachfront dinner", "Balinese spa session", "Private pool villa upgrade"]
+    "optionalActivities": ["Candlelight beachfront dinner", "Balinese spa session", "Private Ubud pool villa upgrade"]
   },
   {
     "slug": "dubai-signature-tour",
-    "name": "Dubai Signature Tour with Ferrari World",
+    "name": "Dubai Tour Package with Ferrari World & Burj Khalifa",
     "destinationSlug": "dubai",
     "destinationLabel": "Dubai, UAE",
     "country": "United Arab Emirates",
     "scope": "international",
     "categories": ["international", "family", "luxury", "group"],
     "duration": "6 Days / 5 Nights",
-    "startingPriceInr": 113631,
+    "startingPriceInr": 89999,
     "originalPriceInr": 144631,
-    "priceRangeLabel": "₹1,13,631 – ₹1,44,631",
-    "priceBasis": "approx. package range (varies by season & dates)",
-    "priceNote": "Observed guide range on thepeaceholidays.com; subject to season, hotel tier, and departure dates.",
+    "priceRangeLabel": "₹89,999 – ₹1,13,631",
+    "priceBasis": "per package tier (4★ Omega Hotel, Bur Dubai)",
+    "priceNote": "Observed guide range on thepeaceholidays.com (seasonal promotional tier ₹89,999 / standard ₹1,13,631); subject to dates & availability.",
     "image": "assets/images/destinations/dubai.jpg",
-    "hotelInfo": "4-Star Premium Hotel in Bur Dubai (configurable)",
-    "summary": "A curated Dubai & Abu Dhabi experience combining Burj Khalifa 124th Floor, Desert Safari, Ferrari World, Miracle Garden, and Global Village.",
+    "hotelInfo": "4★ Omega Hotel, Bur Dubai (or equivalent) with daily breakfast",
+    "summary": "Luxury, adventure & world-famous attractions — Burj Khalifa 124th floor, Gold & Spice Souk, Desert Safari, Ferrari World, Miracle Garden & Global Village.",
     "isFeatured": true,
     "itinerary": [
-      { "day": 1, "title": "Arrival in Dubai", "description": "Airport pickup, check-in at a 4-star premium hotel in Bur Dubai, and evening at leisure." },
-      { "day": 2, "title": "Dubai City Tour & Burj Khalifa", "description": "Jumeirah Mosque, Burj Al Arab & Atlantis photo stops, Dubai Frame, Burj Khalifa (124th floor), and Fountain Show." },
-      { "day": 3, "title": "Desert Safari Experience", "description": "Afternoon dune bashing in 4x4 vehicles followed by a traditional entertainment evening." },
-      { "day": 4, "title": "Ferrari World Excursion", "description": "Full-day excursion to Ferrari World theme park on Yas Island, Abu Dhabi." },
-      { "day": 5, "title": "Miracle Garden & Global Village", "description": "Explore seasonal floral displays at Miracle Garden and evening cultural pavilions at Global Village." },
+      { "day": 1, "title": "Arrival in Dubai", "description": "Airport pickup & hotel transfer to 4★ Omega Hotel, Bur Dubai. Evening at leisure." },
+      { "day": 2, "title": "Dubai City Tour & Burj Khalifa", "description": "Jumeirah Mosque, Gold & Spice Souk, Burj Al Arab photo stop, Atlantis, Dubai Frame, Burj Khalifa 124th floor & Fountain Show." },
+      { "day": 3, "title": "Desert Safari Experience", "description": "Afternoon desert adventure with dune bashing & live camp entertainment (SIC)." },
+      { "day": 4, "title": "Ferrari World Excursion", "description": "Full-day admission and excursion to Ferrari World theme park, Abu Dhabi." },
+      { "day": 5, "title": "Miracle Garden & Global Village", "description": "Flower garden visit followed by evening pavilions at Global Village." },
       { "day": 6, "title": "Departure", "description": "Hotel check-out and transfer to Dubai International Airport." }
     ],
     "inclusions": [
-      "4-Star Bur Dubai hotel accommodation",
-      "Airport transfers and sightseeing transport",
-      "City Tour, Burj Khalifa 124th Floor, Desert Safari, Ferrari World, Miracle Garden & Global Village"
+      "5 nights 4★ hotel stay in Bur Dubai with daily breakfast",
+      "Airport transfers, City Tour & sightseeing",
+      "Desert Safari (SIC), Ferrari World ticket, Miracle Garden & Global Village visit"
     ],
     "exclusions": [
       "UAE Tourist Visa charges (assisted by our Visa Desk)",
-      "Tourism Dirham fee & personal expenses",
-      "Optional meals or upgrades not listed in quote"
+      "Lunch, dinner & Tourism Dirham fee",
+      "Activities not mentioned & personal expenses"
     ],
     "optionalActivities": ["Marina Dhow Dinner Cruise", "Museum of the Future entry", "Palm Jumeirah 5-Star upgrade"]
   },
   {
     "slug": "singapore-city-sentosa",
-    "name": "Singapore City, Sentosa & Universal Studios",
+    "name": "Singapore International Trip — City, Sentosa & Universal Studios",
     "destinationSlug": "singapore",
     "destinationLabel": "Singapore",
     "country": "Singapore",
     "scope": "international",
     "categories": ["international", "family", "luxury", "group"],
     "duration": "6 Days / 5 Nights",
-    "startingPriceInr": 155781,
+    "startingPriceInr": 46000,
     "originalPriceInr": 165781,
-    "priceRangeLabel": "₹1,55,781 – ₹1,65,781",
-    "priceBasis": "approx. range (Ibis Styles / Novotel choice)",
-    "priceNote": "Observed guide range on thepeaceholidays.com depending on hotel property and travel window.",
+    "priceRangeLabel": "₹46,000 – ₹1,55,781",
+    "priceBasis": "depending on Ibis Styles / Novotel / Hotel Boss tier",
+    "priceNote": "Observed range on thepeaceholidays.com across 3★/4★ hotel options (Ibis Styles Albert, Novotel Kitchener, Hotel Boss) & flight bundling.",
     "image": "assets/images/destinations/singapore.jpg",
-    "hotelInfo": "Choice of Ibis Styles or Novotel (or equivalent category)",
-    "summary": "Six days featuring Mandai Wildlife Reserve, Sentosa Island, Marina Bay Sands SkyPark, Gardens by the Bay, Universal Studios, and Museum of Ice Cream.",
+    "hotelInfo": "Choice of Ibis Styles Albert, Novotel Singapore on Kitchener (4★) or Hotel Boss (4★) with daily breakfast",
+    "summary": "Clean city, world-class attractions & family fun — Mandai wildlife, Sentosa Island, MBS SkyPark (Non-Peak), Gardens by the Bay, Universal Studios & Ice Cream Museum.",
     "isFeatured": true,
     "itinerary": [
-      { "day": 1, "title": "Arrival & Mandai Wildlife", "description": "Airport transfer, hotel check-in, and evening Mandai wildlife experience." },
-      { "day": 2, "title": "City Orientation & Sentosa Island", "description": "Guided Singapore city orientation drive followed by Sentosa Island attractions." },
-      { "day": 3, "title": "Marina Bay & Gardens by the Bay", "description": "Visit Marina Bay Sands SkyPark (Non-Peak) and the domes of Gardens by the Bay." },
-      { "day": 4, "title": "Universal Studios Singapore", "description": "Full-day access pass to Universal Studios theme park on Sentosa." },
-      { "day": 5, "title": "Museum of Ice Cream & Leisure", "description": "Interactive Museum of Ice Cream visit with afternoon free for Orchard Road shopping." },
-      { "day": 6, "title": "Departure", "description": "Transfer to Changi Airport for onward flight." }
+      { "day": 1, "title": "Arrival in Singapore", "description": "Private airport pickup → hotel check-in → evening Mandai Wildlife visit." },
+      { "day": 2, "title": "City Tour + Sentosa Island", "description": "City orientation drive followed by Sentosa Island attractions." },
+      { "day": 3, "title": "Marina Bay Experience", "description": "Marina Bay Sands SkyPark (Non-Peak) and Gardens by the Bay domes." },
+      { "day": 4, "title": "Universal Studios Singapore", "description": "Full-day access and fun at Universal Studios Singapore on Sentosa." },
+      { "day": 5, "title": "Ice Cream Museum & Leisure", "description": "Colorful Ice Cream Museum visit; evening free for Orchard shopping." },
+      { "day": 6, "title": "Departure", "description": "Private hotel to Changi Airport transfer." }
     ],
     "inclusions": [
-      "5 nights hotel stay (Ibis Styles / Novotel options)",
-      "Changi Airport transfers",
-      "Mandai Wildlife, Sentosa, SkyPark, Gardens by the Bay & Universal Studios"
+      "5 nights hotel accommodation with daily breakfast (3 hotel tier options)",
+      "Private airport pickup & drop-off + all SIC/private transfers per itinerary",
+      "City orientation, Sentosa Island, Universal Studios, Gardens by the Bay & MBS SkyPark"
     ],
     "exclusions": [
       "Singapore Visa fees (available via our Visa Desk)",
-      "International airfare unless bundled in quote",
-      "Meals & personal shopping expenses"
+      "Dinner & hotel security deposit",
+      "Personal expenses & optional upgrades"
     ],
     "optionalActivities": ["Singapore Flyer or River Cruise", "Night Safari Tram Upgrade", "S.E.A. Aquarium Sentosa"]
-  },
-  {
-    "slug": "bhutan-himalayan-trail",
-    "name": "Bhutan Himalayan Trail — Thimphu & Paro",
-    "destinationSlug": "bhutan",
-    "destinationLabel": "Bhutan",
-    "country": "Bhutan",
-    "scope": "international",
-    "categories": ["international", "family", "group"],
-    "duration": "6 Days / 5 Nights",
-    "startingPriceInr": 33640,
-    "originalPriceInr": 44640,
-    "priceRangeLabel": "₹33,640 – ₹37,700",
-    "priceBasis": "per adult (Budget / Deluxe options)",
-    "priceNote": "Observed guide range on thepeaceholidays.com; Sustainable Development Fee (SDF) & permits confirmed in final quotation.",
-    "image": "assets/images/destinations/bhutan.jpg",
-    "hotelInfo": "Budget or Deluxe hotel options in Phuentsholing, Thimphu & Paro",
-    "summary": "Overland Himalayan journey from Bagdogra/NJP through Phuentsholing to Thimphu and Paro across scenic Dochula Pass.",
-    "isFeatured": true,
-    "itinerary": [
-      { "day": 1, "title": "Bagdogra / NJP to Phuentsholing", "description": "Border arrival, hotel check-in, and relaxed evening walk in Phuentsholing." },
-      { "day": 2, "title": "Phuentsholing to Thimphu", "description": "Scenic Himalayan ascent through misty valleys into Bhutan's capital." },
-      { "day": 3, "title": "Thimphu Sightseeing", "description": "Visit Memorial Chorten, local Dzongs, cultural museums, and craft markets." },
-      { "day": 4, "title": "Thimphu to Paro via Dochula Pass", "description": "Cross Dochula Pass with panoramic mountain views and prayer flags, continuing to Paro." },
-      { "day": 5, "title": "Paro to Phuentsholing", "description": "Return drive past waterfalls, river confluences, and Bhutanese countryside." },
-      { "day": 6, "title": "Phuentsholing to NJP / Bagdogra", "description": "Morning transfer back to NJP Railway Station or Bagdogra Airport." }
-    ],
-    "inclusions": [
-      "Accommodation across Phuentsholing, Thimphu & Paro",
-      "Point-to-point surface transport from Bagdogra / NJP",
-      "Sightseeing per itinerary"
-    ],
-    "exclusions": [
-      "Flight / train fare to Bagdogra / NJP",
-      "Bhutan SDF & monument entry fees unless specified in quote",
-      "Personal expenses & travel insurance"
-    ],
-    "optionalActivities": ["Paro Taktsang (Tiger's Nest) guided day hike", "Traditional Bhutanese hot-stone bath"]
-  },
-  {
-    "slug": "manali-himalayan-getaway",
-    "name": "Manali, Solang Valley & Kullu Escape",
-    "destinationSlug": "manali",
-    "destinationLabel": "Manali, Himachal Pradesh",
-    "country": "India",
-    "scope": "domestic",
-    "categories": ["domestic", "honeymoon", "family", "group"],
-    "duration": "5 Days / 4 Nights",
-    "startingPriceInr": 28514,
-    "originalPriceInr": 38514,
-    "priceRangeLabel": "₹28,514",
-    "priceBasis": "per adult (promotional guide rate)",
-    "priceNote": "Observed promotional rate on thepeaceholidays.com; subject to travel season and group size.",
-    "image": "assets/images/destinations/manali.jpg",
-    "hotelInfo": "Curated Manali mountain resort / hotel stay",
-    "summary": "Five-day mountain holiday ex-Chandigarh covering Hadimba Temple, Solang Valley snow vistas, Kullu Valley, and Naggar Castle.",
-    "isFeatured": true,
-    "itinerary": [
-      { "day": 1, "title": "Chandigarh to Manali", "description": "Pickup from Chandigarh and scenic mountain drive to Manali." },
-      { "day": 2, "title": "Manali Local Sightseeing", "description": "Visit Hadimba Devi Temple, Ghatotkacha Temple, and Club House." },
-      { "day": 3, "title": "Solang Valley Excursion", "description": "Full-day excursion for snow views and optional adventure sports." },
-      { "day": 4, "title": "Kullu & Naggar Tour", "description": "Explore Naggar Castle, Roerich Art Gallery, and Kullu Valley." },
-      { "day": 5, "title": "Departure to Chandigarh", "description": "Return scenic drive to Chandigarh for onward journey." }
-    ],
-    "inclusions": [
-      "4 nights hotel accommodation in Manali",
-      "Chandigarh–Manali–Chandigarh private surface transfers",
-      "Sightseeing across Manali, Solang, Kullu & Naggar"
-    ],
-    "exclusions": [
-      "Optional adventure activities at Solang Valley",
-      "Rohtang / Atal Tunnel permits if added separately",
-      "Personal expenses & meals not in quote"
-    ],
-    "optionalActivities": ["Paragliding, zorbing & ATV rides", "Atal Tunnel & Sissu excursion", "Honeymoon room decor"]
-  },
-  {
-    "slug": "andaman-island-retreat",
-    "name": "Andaman Island Coastal Retreat",
-    "destinationSlug": "andaman",
-    "destinationLabel": "Port Blair • Havelock • Neil Island",
-    "country": "India",
-    "scope": "domestic",
-    "categories": ["domestic", "honeymoon", "family"],
-    "duration": "6 Days / 5 Nights",
-    "startingPriceInr": 29580,
-    "originalPriceInr": 39580,
-    "priceRangeLabel": "₹29,580",
-    "priceBasis": "per adult (promotional guide rate)",
-    "priceNote": "Observed starting promotional price on thepeaceholidays.com; includes Port Blair, Havelock & Neil Island private ferry transfers.",
-    "image": "assets/images/destinations/andaman.jpg",
-    "hotelInfo": "Deluxe / Premium Hotels with daily breakfast",
-    "summary": "Crystal-clear beaches, island hopping, complimentary snorkeling at Elephant Beach, Radhanagar & Laxmanpur beaches, and Cellular Jail Light & Sound Show.",
-    "isFeatured": true,
-    "itinerary": [
-      { "day": 1, "title": "Port Blair Arrival & Heritage", "description": "Arrival transfer, hotel check-in, and Cellular Jail Light & Sound Show." },
-      { "day": 2, "title": "Havelock Island & Radhanagar Beach", "description": "Inter-island ferry transfer and sunset at Radhanagar Beach." },
-      { "day": 3, "title": "Water Sports & Island Leisure", "description": "Optional snorkeling/scuba at Elephant Beach or leisure resort time." },
-      { "day": 4, "title": "Neil Island / Return to Port Blair", "description": "Ferry crossing and island sightseeing before Port Blair stay." }
-    ],
-    "inclusions": [
-      "Island hotel accommodation (customizable tier)",
-      "Airport transfers, ferries & sightseeing per quotation"
-    ],
-    "exclusions": [
-      "Domestic airfare to Port Blair unless bundled",
-      "Optional scuba diving, sea walk & water sports",
-      "Personal expenses & travel insurance"
-    ],
-    "optionalActivities": ["Neil Island overnight stay", "Scuba diving & sea walk", "Beachfront candlelight dinner"]
-  },
-  {
-    "slug": "kanyakumari-rameshwaram-tour",
-    "name": "Kanyakumari – Rameshwaram & Kodaikanal Spiritual Tour",
-    "destinationSlug": "kanyakumari-rameshwaram",
-    "destinationLabel": "South India Circuit",
-    "country": "India",
-    "scope": "domestic",
-    "categories": ["domestic", "family", "group"],
-    "duration": "7 Days / 6 Nights",
-    "startingPriceInr": 27898,
-    "originalPriceInr": 40899,
-    "priceRangeLabel": "₹27,898",
-    "priceBasis": "per adult (Deluxe hotel & AC vehicle)",
-    "priceNote": "Observed promotional price on thepeaceholidays.com; ideal for families, senior citizens & spiritual travelers.",
-    "image": "assets/images/destinations/kerala.jpg",
-    "hotelInfo": "Deluxe Hotels across Trivandrum, Kanyakumari, Rameshwaram, Kodaikanal & Madurai",
-    "summary": "A blend of South India's sacred coastal temples, Pamban Bridge vistas, cool Kodaikanal hills, and Madurai heritage with daily meals.",
-    "isFeatured": true,
-    "itinerary": [
-      { "day": 1, "title": "Trivandrum Arrival", "description": "Temple visit, museum & Kovalam Beach." },
-      { "day": 2, "title": "Kanyakumari", "description": "Amman Temple, Vivekananda Rock Memorial, Thiruvalluvar Statue & coastal sunset." },
-      { "day": 3, "title": "Rameshwaram", "description": "Ramanathaswamy Temple, Pamban Bridge, Dhanushkodi & APJ Abdul Kalam Memorial." },
-      { "day": 4, "title": "Drive to Kodaikanal", "description": "Scenic ascent to the hill station and evening at leisure." },
-      { "day": 5, "title": "Kodaikanal Sightseeing", "description": "Coaker's Walk, Pine Forest, Kodai Lake & waterfalls." },
-      { "day": 6, "title": "Madurai", "description": "Meenakshi Amman Temple, Thirumalai Nayakkar Palace & museum." },
-      { "day": 7, "title": "Madurai Drop", "description": "Departure drop with peaceful memories." }
-    ],
-    "inclusions": [
-      "6 nights Deluxe hotel accommodation across all 5 hubs",
-      "Daily breakfast / buffet per itinerary",
-      "Comfortable AC vehicle for the entire tour"
-    ],
-    "exclusions": [
-      "Airfare / train fare to Trivandrum and from Madurai",
-      "Monument entry tickets & personal expenses"
-    ],
-    "optionalActivities": ["Boating on Kodai Lake", "Special temple darshan assistance"]
   },
   {
     "slug": "thailand-bangkok-pattaya",
@@ -274,26 +126,189 @@
     "startingPriceInr": 47770,
     "originalPriceInr": 57770,
     "priceRangeLabel": "₹47,770 – ₹55,632",
-    "priceBasis": "per adult (4★ Premium Hotels)",
-    "priceNote": "Observed guide range on thepeaceholidays.com; Phuket (3N) → Pattaya (2N) → Bangkok (3N) with Phi Phi Island, Safari World & Chao Phraya Dinner Cruise.",
+    "priceBasis": "per adult (Option 2 ₹47,770 / Option 1 ₹55,632)",
+    "priceNote": "Observed guide range on thepeaceholidays.com; covers Phuket (3N) → Pattaya (2N) → Bangkok (3N) with 4★ Hotels & Breakfast.",
     "image": "assets/images/destinations/thailand.jpg",
-    "hotelInfo": "4-Star Premium Hotels across Phuket, Pattaya & Bangkok with breakfast",
-    "summary": "Islands, nightlife, family fun & shopping — Phi Phi speedboat tour, Tiger Park, Coral Island with lunch, Chao Phraya Dinner Cruise, and Safari World & Marine Park.",
+    "hotelInfo": "4★ Hotels / Resorts in Phuket (3N), Pattaya (2N) & Bangkok (3N) with daily breakfast",
+    "summary": "Islands, nightlife, family fun & shopping — Phi Phi speedboat tour, Tiger Park, Coral Island with Indian buffet lunch, Chao Phraya Dinner Cruise & Safari World.",
+    "isFeatured": true,
+    "itinerary": [
+      { "day": 1, "title": "Phuket Arrival", "description": "Airport pickup and hotel check-in. Free time for coastal relaxation." },
+      { "day": 2, "title": "Phi Phi Island Tour", "description": "Speed boat ride covering Maya Bay, Monkey Beach & included lunch." },
+      { "day": 3, "title": "Phuket City Tour + Tiger Park", "description": "City highlights, temples & Tiger Park visit, then fly to Bangkok and transfer to Pattaya." },
+      { "day": 4, "title": "Coral Island (Pattaya)", "description": "Speed boat Coral Island excursion with Indian buffet lunch. Evening free." },
+      { "day": 5, "title": "Pattaya to Bangkok & Dinner Cruise", "description": "Private hotel transfer to Bangkok followed by evening Chao Phraya Dinner Cruise." },
+      { "day": 6, "title": "Safari World & Marine Park", "description": "Full-day family entertainment with live wildlife shows & included lunch." },
+      { "day": 7, "title": "Bangkok Free Day", "description": "Leisure day for shopping malls, local markets, or wellness exploration." },
+      { "day": 8, "title": "Departure", "description": "Hotel check-out and transfer to Bangkok Airport." }
+    ],
+    "inclusions": [
+      "4★ hotel accommodation with daily breakfast",
+      "All private airport & inter-city transfers",
+      "Phi Phi & Coral Island tours, Safari World & Marine Park, Chao Phraya Dinner Cruise & select lunches"
+    ],
+    "exclusions": [
+      "Dinner (except Chao Phraya Dinner Cruise)",
+      "National park fees or activities not mentioned",
+      "Personal expenses & travel insurance"
+    ],
+    "optionalActivities": ["Alcazar / Tiffany Cabaret Show", "Phuket Fantasea Evening", "Traditional Thai Spa"]
+  },
+  {
+    "slug": "bhutan-himalayan-trail",
+    "name": "Bhutan Tour Package — Phuentsholing, Thimphu & Paro",
+    "destinationSlug": "bhutan",
+    "destinationLabel": "Phuentsholing • Thimphu • Paro",
+    "country": "Bhutan",
+    "scope": "international",
+    "categories": ["international", "family", "group"],
+    "duration": "6 Days / 5 Nights",
+    "startingPriceInr": 33640,
+    "originalPriceInr": 44640,
+    "priceRangeLabel": "₹33,640 – ₹37,700",
+    "priceBasis": "per adult (₹33,640 Budget 3★ / ₹37,700 Deluxe)",
+    "priceNote": "Observed guide range on thepeaceholidays.com; stress-free international trip via Bagdogra/NJP with Bhutan permits & SDF included.",
+    "image": "assets/images/destinations/bhutan.jpg",
+    "hotelInfo": "Option 1: 3★ Budget Hotels with Meals | Option 2: Deluxe Hotels & Resort Stay",
+    "summary": "Peaceful mountains, monasteries & pure Himalayan vibes across Phuentsholing (2N), Thimphu (2N) & Paro (1N) with daily breakfast & dinner.",
+    "isFeatured": true,
+    "itinerary": [
+      { "day": 1, "title": "Bagdogra / NJP → Phuentsholing", "description": "Arrival pick-up, border town sightseeing & relaxed evening walk." },
+      { "day": 2, "title": "Phuentsholing → Thimphu", "description": "Scenic Himalayan ascent into Bhutan's capital city." },
+      { "day": 3, "title": "Thimphu Sightseeing", "description": "Visit Memorial Chorten, Dzongs, museums & craft markets." },
+      { "day": 4, "title": "Thimphu → Dochula Pass → Paro", "description": "Panoramic snow peak views at Dochula Pass, prayer flags & serene mountain roads into Paro." },
+      { "day": 5, "title": "Paro → Phuentsholing", "description": "Return drive past river confluences, waterfalls & Bhutanese countryside." },
+      { "day": 6, "title": "Phuentsholing → NJP / Bagdogra", "description": "Morning drop to NJP Railway Station or Bagdogra Airport." }
+    ],
+    "inclusions": [
+      "5 nights hotel stay with daily breakfast & dinner",
+      "Private cab with driver including Bagdogra / NJP pick-up & drop",
+      "Bhutan entry permits & Sustainable Development Fee (SDF) included"
+    ],
+    "exclusions": [
+      "Lunch & extra meals",
+      "Monastery / museum entry tickets",
+      "Travel insurance & personal expenses"
+    ],
+    "optionalActivities": ["Paro Taktsang (Tiger's Nest) guided day hike", "Traditional Bhutanese hot-stone bath"]
+  },
+  {
+    "slug": "manali-himalayan-getaway",
+    "name": "Manali Holiday Package — Solang Valley, Kullu & Naggar",
+    "destinationSlug": "manali",
+    "destinationLabel": "Manali, Himachal Pradesh",
+    "country": "India",
+    "scope": "domestic",
+    "categories": ["domestic", "honeymoon", "family", "group"],
+    "duration": "5 Days / 4 Nights",
+    "startingPriceInr": 28514,
+    "originalPriceInr": 38514,
+    "priceRangeLabel": "₹28,514",
+    "priceBasis": "per adult (Deluxe Hotel + Breakfast & Dinner)",
+    "priceNote": "Observed starting price on thepeaceholidays.com; subject to season & availability.",
+    "image": "assets/images/destinations/manali.jpg",
+    "hotelInfo": "Hotel Suvidha Cottage (Deluxe Room) with Breakfast & Dinner",
+    "summary": "Snowy mountains, fresh air & peaceful hill vibes ex-Chandigarh covering Hadimba Temple, Solang Valley snow views, Kullu & Naggar Castle.",
+    "isFeatured": true,
+    "itinerary": [
+      { "day": 1, "title": "Chandigarh → Manali", "description": "Pickup from Chandigarh, scenic mountain drive, hotel check-in & rest." },
+      { "day": 2, "title": "Manali Local Sightseeing", "description": "Hadimba Devi Temple, Ghatotkacha Temple & Club House activities." },
+      { "day": 3, "title": "Solang Valley Excursion", "description": "Snow views & optional adventure activities like paragliding, ATV & zorbing." },
+      { "day": 4, "title": "Kullu & Naggar Tour", "description": "Visit Naggar Castle, Nicholas Roerich Art Gallery & Kullu Valley." },
+      { "day": 5, "title": "Departure to Chandigarh", "description": "Breakfast and scenic return drive to Chandigarh." }
+    ],
+    "inclusions": [
+      "4 nights Deluxe Room stay (Hotel Suvidha Cottage or equivalent)",
+      "Daily breakfast & dinner",
+      "Comfortable hill transfers & all sightseeing per itinerary"
+    ],
+    "exclusions": [
+      "Optional adventure sports (paragliding, ATV, zorbing)",
+      "Atal Tunnel / Rohtang permits if added separately",
+      "Personal expenses"
+    ],
+    "optionalActivities": ["Paragliding, zorbing & ATV rides", "Atal Tunnel & Sissu excursion", "Honeymoon room decor"]
+  },
+  {
+    "slug": "andaman-island-retreat",
+    "name": "Andaman Holiday Package — Port Blair, Havelock & Neil",
+    "destinationSlug": "andaman",
+    "destinationLabel": "Port Blair • Havelock • Neil Island",
+    "country": "India",
+    "scope": "domestic",
+    "categories": ["domestic", "honeymoon", "family"],
+    "duration": "6 Days / 5 Nights",
+    "startingPriceInr": 29580,
+    "originalPriceInr": 39580,
+    "priceRangeLabel": "₹29,580",
+    "priceBasis": "per adult (Deluxe / Premium Hotels + Ferry Transfers)",
+    "priceNote": "Observed starting price on thepeaceholidays.com; covers Port Blair, Havelock & Neil Island with complimentary snorkeling.",
+    "image": "assets/images/destinations/andaman.jpg",
+    "hotelInfo": "Deluxe / Beach Resort / Premium Stays across Port Blair, Havelock & Neil Island with breakfast",
+    "summary": "Crystal-clear beaches, private island ferries, complimentary snorkeling at Elephant Beach, Radhanagar, Bharatpur & Laxmanpur beaches & 24×7 support.",
     "isFeatured": false,
     "itinerary": [
-      { "day": 1, "title": "Arrival & Coastal Transfer", "description": "Bangkok arrival and transfer to Pattaya or onward flight to Phuket." },
-      { "day": 2, "title": "Island Excursion", "description": "Speedboat Coral Island or Phi Phi Island excursion." },
-      { "day": 3, "title": "City Sightseeing & Leisure", "description": "Local city landmarks, viewpoints, and evening markets." },
-      { "day": 4, "title": "Bangkok City & Temples", "description": "Transfer to Bangkok for cultural temple visits and shopping districts." },
-      { "day": 5, "title": "Departure", "description": "Transfer to Bangkok airport for return flight." }
+      { "day": 1, "title": "Port Blair Arrival", "description": "Airport pickup, Corbyn's Cove Beach, Cellular Jail Museum & Light & Sound Show." },
+      { "day": 2, "title": "Port Blair → Havelock Island", "description": "Private ferry crossing to Havelock Island followed by sunset at Radhanagar Beach." },
+      { "day": 3, "title": "Elephant Beach Excursion", "description": "Speed boat excursion to Elephant Beach with complimentary snorkeling session." },
+      { "day": 4, "title": "Havelock → Neil Island", "description": "Island ferry to Neil Island covering Bharatpur Beach, Laxmanpur Beach & Natural Coral Bridge." },
+      { "day": 5, "title": "Neil → Port Blair", "description": "Return ferry to Port Blair and local handicraft shopping at Sagarika Emporium." },
+      { "day": 6, "title": "Departure", "description": "Private transfer to Port Blair Airport with island memories." }
     ],
-    "inclusions": ["Hotel accommodation in selected hubs", "Airport & inter-city transfers per quotation"],
-    "exclusions": ["International airfare unless bundled", "National park island fees & optional shows"],
-    "optionalActivities": ["Chao Phraya Dinner Cruise", "Safari World & Marine Park", "Phuket Fantasea show"]
+    "inclusions": [
+      "5 nights hotel & beach resort accommodation with daily breakfast",
+      "Private AC cab, private inter-island ferries & entry permits",
+      "Complimentary snorkeling at Elephant Beach + 24×7 on-call assistance"
+    ],
+    "exclusions": [
+      "Airfare to/from Port Blair unless bundled",
+      "Camera & extra water-sport charges",
+      "Gala dinner (if applicable) & travel insurance"
+    ],
+    "optionalActivities": ["Scuba diving & sea walk", "Glass-bottom coral ride", "Beachfront candlelight dinner"]
+  },
+  {
+    "slug": "kanyakumari-rameshwaram-tour",
+    "name": "Kanyakumari – Rameshwaram & Kodaikanal Spiritual Tour",
+    "destinationSlug": "kanyakumari-rameshwaram",
+    "destinationLabel": "Trivandrum • Kanyakumari • Rameshwaram • Kodaikanal • Madurai",
+    "country": "India",
+    "scope": "domestic",
+    "categories": ["domestic", "family", "group"],
+    "duration": "7 Days / 6 Nights",
+    "startingPriceInr": 27898,
+    "originalPriceInr": 40899,
+    "priceRangeLabel": "₹27,898",
+    "priceBasis": "per adult (Deluxe hotel & AC vehicle)",
+    "priceNote": "Observed promotional price on thepeaceholidays.com; ideal for families, senior citizens & spiritual travelers.",
+    "image": "assets/images/destinations/kerala.jpg",
+    "hotelInfo": "Deluxe Hotels across Trivandrum, Kanyakumari, Rameshwaram, Kodaikanal & Madurai",
+    "summary": "A blend of South India's sacred coastal temples, Pamban Bridge vistas, cool Kodaikanal hills, and Madurai heritage with daily meals.",
+    "isFeatured": false,
+    "itinerary": [
+      { "day": 1, "title": "Trivandrum Arrival", "description": "Temple visit, museum & Kovalam Beach." },
+      { "day": 2, "title": "Kanyakumari", "description": "Amman Temple, Vivekananda Rock Memorial, Thiruvalluvar Statue & coastal sunset." },
+      { "day": 3, "title": "Rameshwaram", "description": "Ramanathaswamy Temple, Pamban Bridge, Dhanushkodi & APJ Abdul Kalam Memorial." },
+      { "day": 4, "title": "Drive to Kodaikanal", "description": "Scenic ascent to the hill station and evening at leisure." },
+      { "day": 5, "title": "Kodaikanal Sightseeing", "description": "Coaker's Walk, Pine Forest, Kodai Lake & waterfalls." },
+      { "day": 6, "title": "Madurai", "description": "Meenakshi Amman Temple, Thirumalai Nayakkar Palace & museum." },
+      { "day": 7, "title": "Madurai Drop", "description": "Departure drop with peaceful memories." }
+    ],
+    "inclusions": [
+      "6 nights Deluxe hotel accommodation across all 5 hubs",
+      "Daily breakfast / buffet per plan",
+      "Comfortable AC vehicle with toll, parking & driver charges"
+    ],
+    "exclusions": [
+      "Flight / train tickets",
+      "Monument entry fees & personal expenses",
+      "GST & travel insurance"
+    ],
+    "optionalActivities": ["Boating on Kodai Lake", "Special temple darshan assistance"]
   },
   {
     "slug": "vietnam-heritage-highlights",
-    "name": "Vietnam Heritage — Hanoi, Halong Bay & Ho Chi Minh",
+    "name": "Vietnam Holiday Package — Hanoi, Halong Bay & Ho Chi Minh",
     "destinationSlug": "vietnam",
     "destinationLabel": "Hanoi • Halong Bay • Ho Chi Minh",
     "country": "Vietnam",
@@ -303,21 +318,30 @@
     "startingPriceInr": 58046,
     "originalPriceInr": 88046,
     "priceRangeLabel": "₹58,046",
-    "priceBasis": "promotional starting price (down from ₹88,046)",
-    "priceNote": "Observed promotional price on thepeaceholidays.com; Hanoi (2N) • Halong Bay Cruise (2N) • Ho Chi Minh (1N) with daily breakfast & cruise meals.",
+    "priceBasis": "starting per adult (based on 4 adults)",
+    "priceNote": "Observed promotional price on thepeaceholidays.com; Hanoi (2N) • Halong Bay Cruise (2N) • Ho Chi Minh (1N).",
     "image": "assets/images/destinations/vietnam.jpg",
-    "hotelInfo": "Premium Hotels + Overnight Luxury Halong Bay Cruise",
-    "summary": "Explore Vietnam without stress — Hanoi old streets, UNESCO Halong Bay cruise & kayaking, Cu Chi Tunnels, and vibrant Ho Chi Minh City.",
+    "hotelInfo": "Muong Thanh Hanoi Centre • LeJourney Premium Cruise • Sky Gem Ben Thanh (Ho Chi Minh)",
+    "summary": "Explore Vietnam without stress — Hanoi Old Quarter & Train Street, overnight Halong Bay luxury cruise with kayaking, Cu Chi Tunnels & Ho Chi Minh City.",
     "isFeatured": false,
     "itinerary": [
-      { "day": 1, "title": "Arrival in Hanoi", "description": "Airport pickup and Old Quarter orientation walk." },
-      { "day": 2, "title": "Ha Long Bay Excursion", "description": "Scenic bay cruise amidst limestone karsts and caves." },
-      { "day": 3, "title": "Da Nang & Hoi An", "description": "Flight to Da Nang and evening visit to Hoi An Ancient Town." },
-      { "day": 4, "title": "Ba Na Hills & Golden Bridge", "description": "Cable car ride to Ba Na Hills and Golden Hand Bridge." },
-      { "day": 5, "title": "Ho Chi Minh / Departure", "description": "Optional Saigon & Mekong extension or departure transfer." }
+      { "day": 1, "title": "Hanoi Arrival", "description": "Transfer to Muong Thanh Hanoi Centre; relax or explore cafes & local streets." },
+      { "day": 2, "title": "Hanoi City Tour", "description": "Visit Ho Chi Minh Mausoleum, Temple of Literature, Old Quarter & iconic Train Street." },
+      { "day": 3, "title": "Hanoi → Halong Bay Cruise", "description": "Scenic drive to Halong Bay; board LeJourney Premium Cruise with lunch, kayaking & sunset views." },
+      { "day": 4, "title": "Halong Bay → Ho Chi Minh City", "description": "Morning bay sunrise views, flight to Ho Chi Minh, and evening city market walk." },
+      { "day": 5, "title": "Cu Chi Tunnels & City Landmarks", "description": "Explore historic Cu Chi Tunnels, city architecture & Ben Thanh Market." },
+      { "day": 6, "title": "Departure", "description": "Breakfast and airport transfer with beautiful Vietnam memories." }
     ],
-    "inclusions": ["Accommodation in selected Vietnam cities", "Ground transfers and sightseeing per quotation"],
-    "exclusions": ["Vietnam E-Visa fee (assisted by our Visa Desk)", "International & domestic flights unless bundled"],
-    "optionalActivities": ["Overnight Ha Long Bay cruise", "Cu Chi Tunnels & Mekong Delta", "Hoi An Coconut Boat"]
+    "inclusions": [
+      "Deluxe hotels in Hanoi & Ho Chi Minh + overnight Halong Bay luxury cruise",
+      "Daily breakfast + all meals on Halong Bay cruise",
+      "Sightseeing, airport/city transfers & English-speaking local guide"
+    ],
+    "exclusions": [
+      "International & domestic flights + Vietnam E-Visa fee",
+      "Lunch & dinner (except cruise)",
+      "Personal expenses, tips & travel insurance"
+    ],
+    "optionalActivities": ["Da Nang & Golden Bridge extension", "Mekong Delta boat day trip"]
   }
 ]

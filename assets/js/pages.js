@@ -58,8 +58,16 @@
       </div>
 
       <div>
-        <p class="eyebrow">Why Choose Us</p>
-        <h2 class="section-title">Our Promise</h2>
+        <p class="eyebrow">Why Choose Us &amp; Our Promise</p>
+        <h2 class="section-title">Where Luxury Meets Peace</h2>
+        ${
+          Array.isArray(company.ourPromise) && company.ourPromise.length
+            ? `<div class="notice-box" style="margin-top:1.1rem; flex-wrap:wrap; align-items:center;">
+                <strong>Our Promise:</strong>
+                <span>${company.ourPromise.map((p) => TPHStore.escapeHtml(p)).join(" &middot; ")}</span>
+              </div>`
+            : ""
+        }
         <div class="grid-2" style="margin-top:1.25rem;">
           ${company.whyChooseUs
             .map(
