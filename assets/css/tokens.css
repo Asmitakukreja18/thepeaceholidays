@@ -1,33 +1,38 @@
 /* ==========================================================================
    THE PEACE HOLIDAYS — OFFICIAL LOGO LIGHT LUXURY COLOUR TOKENS
-   Warm Ivory (#FFFAF0) + Crisp White (#FFFFFF) + Royal Gold (#E09F24) +
-   Sky Blue (#4BA7DB / #EEF7FC) + Deep Ocean Navy (#0B304D) — Zero Green Cast
+   Matched directly to The Peace Holidays Globe Emblem:
+   Pearlescent Cream Ivory (#FFFCF4) + Luminous Ocean Azure (#158AC8 / #3AB4E8)
+   + Sunlit Royal Gold (#EAA323) + Crisp Midnight Marine Ink (#0B2C42)
    ========================================================================== */
 
 :root {
-  /* Official Logo Brand Palette (Ocean Navy + Royal Gold + Sky Blue + Warm Ivory) */
-  --tph-teal: #0b304d;
-  --tph-teal-dark: #072036;
-  --tph-teal-mid: #164b75;
-  --tph-teal-soft: rgba(11, 48, 77, 0.06);
-  --tph-gold: #e09f24;
-  --tph-gold-deep: #be8012;
-  --tph-gold-soft: rgba(224, 159, 36, 0.14);
-  --tph-sky-soft: #eef7fc;
-  --tph-sky: #4ba7db;
-  --tph-ivory: #fffaf0;
-  --tph-sand: #f6efe0;
-  --tph-sand-deep: #eadec6;
+  /* Official Logo Brand Palette */
+  --tph-teal: #0b2c42;
+  --tph-teal-dark: #071f30;
+  --tph-teal-mid: #145075;
+  --tph-teal-soft: rgba(21, 138, 200, 0.08);
+  --tph-azure: #158ac8;
+  --tph-azure-bright: #3ab4e8;
+  --tph-azure-deep: #0d6a9c;
+  --tph-azure-soft: rgba(21, 138, 200, 0.12);
+  --tph-gold: #eaa323;
+  --tph-gold-deep: #c77f0c;
+  --tph-gold-soft: rgba(234, 163, 35, 0.15);
+  --tph-sky-soft: #eaf6fd;
+  --tph-sky: #3ab4e8;
+  --tph-ivory: #fffcf4;
+  --tph-sand: #faf2df;
+  --tph-sand-deep: #eeddbb;
   --tph-white: #ffffff;
-  --tph-ink: #0f253a;
-  --tph-ink-muted: #4b6175;
+  --tph-ink: #0f293d;
+  --tph-ink-muted: #4c6477;
 
   /* Borders & Shadows */
-  --tph-border: rgba(11, 48, 77, 0.11);
-  --tph-border-strong: rgba(11, 48, 77, 0.22);
-  --tph-shadow-sm: 0 4px 16px rgba(11, 48, 77, 0.06);
-  --tph-shadow-md: 0 12px 32px rgba(11, 48, 77, 0.09);
-  --tph-shadow-lg: 0 24px 56px rgba(11, 48, 77, 0.14);
+  --tph-border: rgba(11, 44, 66, 0.1);
+  --tph-border-strong: rgba(21, 138, 200, 0.28);
+  --tph-shadow-sm: 0 4px 16px rgba(11, 44, 66, 0.06);
+  --tph-shadow-md: 0 12px 32px rgba(11, 44, 66, 0.09);
+  --tph-shadow-lg: 0 24px 56px rgba(11, 44, 66, 0.13);
 
   /* Typography */
   --font-display: "Playfair Display", Georgia, "Times New Roman", serif;

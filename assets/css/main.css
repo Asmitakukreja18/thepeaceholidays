@@ -76,13 +76,13 @@ textarea {
 }
 
 .section-sand {
-  background: linear-gradient(180deg, rgba(246, 239, 224, 0.48) 0%, rgba(238, 247, 252, 0.38) 100%);
+  background: linear-gradient(180deg, rgba(250, 242, 223, 0.45) 0%, rgba(234, 246, 253, 0.54) 100%);
   border-top: 1px solid var(--tph-border);
   border-bottom: 1px solid var(--tph-border);
 }
 
 .section-teal {
-  background: linear-gradient(135deg, #fffdf8 0%, var(--tph-sand) 52%, var(--tph-sky-soft) 100%);
+  background: linear-gradient(135deg, #fffdf9 0%, #faf2df 48%, #e4f4fc 100%);
   color: var(--tph-ink);
   border-bottom: 1px solid var(--tph-border);
 }
@@ -142,40 +142,42 @@ textarea {
 
 /* Buttons */
 .btn-primary {
-  background: var(--tph-gold);
+  background: linear-gradient(135deg, #f3b233 0%, #e09614 100%);
   color: var(--tph-teal-dark);
   padding: 0.85rem 1.45rem;
   font-size: 0.9rem;
-  box-shadow: 0 8px 24px rgba(214, 164, 58, 0.24);
+  box-shadow: 0 10px 26px rgba(234, 163, 35, 0.32);
 }
 
 .btn-primary:hover {
-  background: var(--tph-gold-deep);
+  background: linear-gradient(135deg, #e7a11f 0%, #c77f0c 100%);
 }
 
 .btn-teal {
-  background: var(--tph-teal);
-  color: var(--tph-ivory);
+  background: linear-gradient(135deg, #1790cf 0%, #0d6a9c 100%);
+  color: #ffffff;
   padding: 0.82rem 1.4rem;
   font-size: 0.88rem;
+  box-shadow: 0 8px 22px rgba(21, 138, 200, 0.25);
 }
 
 .btn-teal:hover {
-  background: var(--tph-teal-dark);
+  background: linear-gradient(135deg, #117bb4 0%, #09537c 100%);
 }
 
 .btn-glass {
-  background: rgba(7, 32, 54, 0.72);
-  color: var(--tph-ivory);
-  border-color: rgba(224, 159, 36, 0.42);
-  backdrop-filter: blur(8px);
+  background: rgba(11, 44, 66, 0.48);
+  color: #ffffff;
+  border-color: rgba(255, 250, 240, 0.48);
+  backdrop-filter: blur(10px);
   padding: 0.85rem 1.4rem;
   font-size: 0.9rem;
 }
 
 .btn-glass:hover {
+  background: rgba(21, 138, 200, 0.72);
   border-color: var(--tph-gold);
-  color: var(--tph-gold);
+  color: #ffffff;
 }
 
 .btn-outline {
@@ -198,19 +200,19 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(250, 248, 241, 0.94);
+  background: rgba(255, 252, 244, 0.95);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--tph-border);
   transition: box-shadow 0.3s var(--ease-smooth), background-color 0.3s var(--ease-smooth);
 }
 
 .site-header.is-scrolled {
-  box-shadow: 0 8px 28px rgba(11, 48, 77, 0.1);
-  background: rgba(250, 248, 241, 0.98);
+  box-shadow: 0 8px 28px rgba(11, 44, 66, 0.09);
+  background: rgba(255, 252, 244, 0.99);
 }
 
 .utility-bar {
-  background: var(--tph-sand);
+  background: linear-gradient(90deg, var(--tph-sand) 0%, var(--tph-sky-soft) 100%);
   color: var(--tph-teal);
   border-bottom: 1px solid var(--tph-border);
   font-size: 0.75rem;
@@ -379,8 +381,8 @@ textarea {
 
 .nav-link:hover,
 .nav-link.is-active {
-  background: var(--tph-sand);
-  color: var(--tph-teal);
+  background: linear-gradient(135deg, var(--tph-sand) 0%, var(--tph-sky-soft) 100%);
+  color: var(--tph-azure-deep);
 }
 
 .mega-panel {
@@ -611,8 +613,8 @@ textarea {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(92deg, rgba(7, 32, 54, 0.78) 0%, rgba(11, 48, 77, 0.44) 46%, rgba(11, 48, 77, 0.08) 100%),
-    linear-gradient(180deg, rgba(7, 32, 54, 0.22) 0%, transparent 45%, rgba(7, 32, 54, 0.56) 100%);
+    linear-gradient(92deg, rgba(7, 31, 48, 0.68) 0%, rgba(13, 106, 156, 0.28) 48%, rgba(21, 138, 200, 0.04) 100%),
+    linear-gradient(180deg, rgba(7, 31, 48, 0.16) 0%, transparent 45%, rgba(7, 31, 48, 0.5) 100%);
   pointer-events: none;
 }
 
@@ -629,14 +631,14 @@ textarea {
   gap: 0.5rem;
   padding: 0.42rem 0.95rem;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(224, 159, 36, 0.5);
-  background: rgba(7, 32, 54, 0.72);
-  color: var(--tph-gold);
+  border: 1px solid rgba(234, 163, 35, 0.65);
+  background: rgba(11, 44, 66, 0.58);
+  color: #ffd06b;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  backdrop-filter: blur(6px);
+  backdrop-filter: blur(8px);
   max-width: 100%;
 }
 
@@ -1160,9 +1162,9 @@ textarea {
 }
 
 .pill-btn.is-active {
-  background: var(--tph-teal);
-  border-color: var(--tph-teal);
-  color: var(--tph-ivory);
+  background: linear-gradient(135deg, var(--tph-azure) 0%, var(--tph-azure-deep) 100%);
+  border-color: var(--tph-azure);
+  color: #ffffff;
 }
 
 .pill-btn.is-gold.is-active {
@@ -1316,7 +1318,7 @@ textarea {
 
 /* Footer */
 .site-footer {
-  background: linear-gradient(180deg, var(--tph-sand) 0%, #efe4cd 100%);
+  background: linear-gradient(180deg, var(--tph-sand) 0%, #e7f4fc 100%);
   color: var(--tph-ink);
   border-top: 2px solid var(--tph-gold);
   padding-top: 3.5rem;
@@ -1379,7 +1381,7 @@ textarea {
   color: var(--tph-ink-muted);
 }
 
-/* Floating WhatsApp CTA (harmonized in Official Ocean Navy + Royal Gold) */
+/* Floating WhatsApp CTA (harmonized in Official Ocean Azure + Sunlit Gold) */
 .whatsapp-float {
   position: fixed;
   right: 1.25rem;
@@ -1390,18 +1392,18 @@ textarea {
   gap: 0.55rem;
   padding: 0.78rem 1.2rem;
   border-radius: var(--radius-pill);
-  background: var(--tph-teal);
-  color: var(--tph-ivory);
+  background: linear-gradient(135deg, var(--tph-azure) 0%, var(--tph-azure-deep) 100%);
+  color: #ffffff;
   border: 1.5px solid var(--tph-gold);
   font-size: 0.84rem;
   font-weight: 700;
-  box-shadow: 0 12px 28px rgba(7, 32, 54, 0.28);
-  transition: transform 0.25s var(--ease-luxury), background-color 0.2s ease, color 0.2s ease;
+  box-shadow: 0 12px 28px rgba(13, 106, 156, 0.34);
+  transition: transform 0.25s var(--ease-luxury), background 0.2s ease, color 0.2s ease;
 }
 
 .whatsapp-float:hover {
-  background: var(--tph-teal-dark);
-  color: var(--tph-gold);
+  background: linear-gradient(135deg, var(--tph-azure-deep) 0%, var(--tph-teal) 100%);
+  color: #ffd06b;
   transform: translateY(-2px);
 }
 
