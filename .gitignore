@@ -12,15 +12,11 @@ node_modules/
 data/admin-config.json
 data/enquiries.json
 
-# Large video binaries must NOT be committed to Git (host on Cloudinary / CDN)
+# Large raw video binaries must NOT be committed to Git (optimized MP4s <= 16 MB are tracked cleanly)
 uploads/
-assets/videos/*.mp4
-!assets/videos/hero-peace-holidays.mp4
 assets/videos/*.webm
 assets/videos/*.mov
 assets/videos/*.m4v
-*.mp4
-!assets/videos/hero-peace-holidays.mp4
 *.webm
 *.mov
 

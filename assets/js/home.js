@@ -69,7 +69,7 @@
       });
 
     if (destCarousel) {
-      const list = (destinations || []).slice(0, 10);
+      const list = destinations || [];
       const counterEl = document.getElementById("home-dest-counter");
       const totalStr = String(list.length).padStart(2, "0");
       if (counterEl) counterEl.textContent = `01 / ${totalStr}`;

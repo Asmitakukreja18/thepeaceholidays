@@ -118,7 +118,6 @@
 
       function playVideo() {
         if (userPaused) return;
-        if (reducedMotion() && !priority) return;
         const v = attachVideo();
         const p = v.play();
         if (p && typeof p.catch === "function") {
