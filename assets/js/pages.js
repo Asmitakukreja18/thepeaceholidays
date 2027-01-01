@@ -36,15 +36,20 @@
           ${company.founders
             .map(
               (f) => `
-            <div class="card" style="padding:1.5rem;" data-reveal>
-              <div style="display:flex; align-items:center; gap:0.9rem;">
-                <div style="width:52px; height:52px; border-radius:50%; background:var(--tph-teal); color:var(--tph-gold); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-size:1.3rem; font-weight:700;">${TPHStore.escapeHtml(f.initials)}</div>
+            <div class="card card-lift" style="padding:1.5rem;" data-reveal>
+              <div style="display:flex; align-items:center; gap:1rem;">
+                ${
+                  f.photo
+                    ? `<img src="${TPHStore.escapeHtml(f.photo)}" alt="${TPHStore.escapeHtml(f.name)}" loading="lazy" style="width:84px; height:84px; flex-shrink:0; border-radius:50%; object-fit:cover; object-position:center 15%; border:2.5px solid var(--tph-gold); box-shadow:var(--tph-shadow-sm);" />`
+                    : `<div style="width:64px; height:64px; flex-shrink:0; border-radius:50%; background:var(--tph-azure); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-size:1.3rem; font-weight:700;">${TPHStore.escapeHtml(f.initials)}</div>`
+                }
                 <div>
                   <h3 class="font-display" style="margin:0; color:var(--tph-teal);">${TPHStore.escapeHtml(f.name)}</h3>
-                  <span style="font-size:0.78rem; color:var(--tph-gold-deep); font-weight:700;">${TPHStore.escapeHtml(f.role)}</span>
+                  <span style="font-size:0.78rem; color:var(--tph-gold-deep); font-weight:700; display:block; margin-top:0.15rem;">${TPHStore.escapeHtml(f.role)}</span>
+                  ${f.experience ? `<span style="font-size:0.74rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.experience)}</span>` : ""}
                 </div>
               </div>
-              <p style="margin:0.9rem 0 0; font-size:0.9rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
+              <p style="margin:0.95rem 0 0; font-size:0.9rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
             </div>
           `
             )

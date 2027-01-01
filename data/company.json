@@ -58,6 +58,7 @@
       "role": "Owner & Proprietor",
       "experience": "8+ Years in Travel & Tourism",
       "initials": "RR",
+      "photo": "assets/images/rhul.png",
       "bio": "With over eight years of hands-on experience in the travel and tourism industry, Rahul founded The Peace Holidays after experiencing first-hand the planning friction, coordination breakdowns, and last-minute issues travelers face—building an agency dedicated to simple, structured, and stress-free journeys."
     },
     {
@@ -65,6 +66,7 @@
       "role": "Co-Founder & Creative Head",
       "experience": "Experience & Brand Architecture",
       "initials": "P",
+      "photo": "assets/images/pyal.png",
       "bio": "Payal leads the creative vision and itinerary design at The Peace Holidays, structuring traveler-friendly holiday and visa solutions so every journey feels calm, transparent, and thoughtfully organized from first enquiry to safe return."
     }
   ],

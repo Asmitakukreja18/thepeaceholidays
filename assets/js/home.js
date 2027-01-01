@@ -412,15 +412,19 @@
       foundersEl.innerHTML = company.founders
         .map(
           (f) => `
-          <div class="card" style="padding:1.15rem;">
-            <div style="display:flex; align-items:center; gap:0.75rem;">
-              <div style="width:42px; height:42px; border-radius:50%; background:var(--tph-teal); color:var(--tph-gold); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-weight:700;">${TPHStore.escapeHtml(f.initials)}</div>
+          <div class="card card-lift" style="padding:1.15rem;">
+            <div style="display:flex; align-items:center; gap:0.85rem;">
+              ${
+                f.photo
+                  ? `<img src="${TPHStore.escapeHtml(f.photo)}" alt="${TPHStore.escapeHtml(f.name)}" loading="lazy" style="width:68px; height:68px; flex-shrink:0; border-radius:50%; object-fit:cover; object-position:center 15%; border:2px solid var(--tph-gold); box-shadow:var(--tph-shadow-sm);" />`
+                  : `<div style="width:52px; height:52px; flex-shrink:0; border-radius:50%; background:var(--tph-azure); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-weight:700;">${TPHStore.escapeHtml(f.initials)}</div>`
+              }
               <div>
-                <strong style="color:var(--tph-teal); display:block;">${TPHStore.escapeHtml(f.name)}</strong>
+                <strong style="color:var(--tph-teal); font-size:1rem; display:block;">${TPHStore.escapeHtml(f.name)}</strong>
                 <span style="font-size:0.74rem; color:var(--tph-gold-deep); font-weight:700;">${TPHStore.escapeHtml(f.role)}</span>
               </div>
             </div>
-            <p style="margin:0.7rem 0 0; font-size:0.82rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
+            <p style="margin:0.75rem 0 0; font-size:0.82rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
           </div>
         `
         )
