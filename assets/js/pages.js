@@ -24,8 +24,8 @@
             <a href="visa.html" class="btn btn-outline">Visa Services Portal</a>
           </div>
         </div>
-        <div class="card" style="padding:1.75rem;" data-reveal="fade-right">
-          <img src="${TPHStore.escapeHtml(company.logos.wordmark)}" alt="The Peace Holidays Brand" style="max-height:220px; width:100%; object-fit:contain;" />
+        <div class="card" style="padding:1.75rem; background:linear-gradient(135deg, #fffcf4 0%, #eaf6fd 100%);" data-reveal="fade-right">
+          <img src="${TPHStore.escapeHtml(company.logos.badge)}" alt="The Peace Holidays Emblem" style="max-height:230px; width:100%; object-fit:contain; filter:drop-shadow(0 12px 24px rgba(11,44,66,0.16));" />
         </div>
       </div>
 
@@ -36,20 +36,22 @@
           ${company.founders
             .map(
               (f) => `
-            <div class="card card-lift" style="padding:1.5rem;" data-reveal>
-              <div style="display:flex; align-items:center; gap:1rem;">
-                ${
-                  f.photo
-                    ? `<img src="${TPHStore.escapeHtml(f.photo)}" alt="${TPHStore.escapeHtml(f.name)}" loading="lazy" style="width:84px; height:84px; flex-shrink:0; border-radius:50%; object-fit:cover; object-position:center 15%; border:2.5px solid var(--tph-gold); box-shadow:var(--tph-shadow-sm);" />`
-                    : `<div style="width:64px; height:64px; flex-shrink:0; border-radius:50%; background:var(--tph-azure); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-size:1.3rem; font-weight:700;">${TPHStore.escapeHtml(f.initials)}</div>`
-                }
-                <div>
-                  <h3 class="font-display" style="margin:0; color:var(--tph-teal);">${TPHStore.escapeHtml(f.name)}</h3>
-                  <span style="font-size:0.78rem; color:var(--tph-gold-deep); font-weight:700; display:block; margin-top:0.15rem;">${TPHStore.escapeHtml(f.role)}</span>
-                  ${f.experience ? `<span style="font-size:0.74rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.experience)}</span>` : ""}
+            <div class="card card-lift founder-card" style="padding:1.5rem;" data-reveal>
+              <div class="founder-layout">
+                <div class="founder-portrait-frame founder-portrait-frame--lg">
+                  ${
+                    f.photo
+                      ? `<img src="${TPHStore.escapeHtml(f.photo)}" alt="${TPHStore.escapeHtml(f.name)}" loading="lazy" class="founder-portrait-img" />`
+                      : `<div class="founder-fallback-badge">${TPHStore.escapeHtml(f.initials)}</div>`
+                  }
+                </div>
+                <div style="flex:1; min-width:0;">
+                  <h3 class="font-display" style="margin:0; font-size:1.35rem; color:var(--tph-teal);">${TPHStore.escapeHtml(f.name)}</h3>
+                  <span style="font-size:0.78rem; color:var(--tph-gold-deep); font-weight:700; display:block; margin-top:0.2rem;">${TPHStore.escapeHtml(f.role)}</span>
+                  ${f.experience ? `<span style="font-size:0.74rem; color:var(--tph-ink-muted); display:block; margin-top:0.15rem;">${TPHStore.escapeHtml(f.experience)}</span>` : ""}
+                  <p style="margin:0.85rem 0 0; font-size:0.9rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
                 </div>
               </div>
-              <p style="margin:0.95rem 0 0; font-size:0.9rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(f.bio)}</p>
             </div>
           `
             )
