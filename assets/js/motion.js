@@ -35,17 +35,17 @@
     }
 
     if (window.gsap) {
+      document.body.classList.add("hero-ready");
       window.gsap.fromTo(
         items,
-        { y: 14, opacity: 0 },
+        { y: 12, opacity: 0.01 },
         {
           y: 0,
           opacity: 1,
-          duration: 0.68,
-          stagger: 0.08,
+          duration: 0.58,
+          stagger: 0.07,
           ease: "power2.out",
-          clearProps: "transform,opacity",
-          onComplete: () => document.body.classList.add("hero-ready"),
+          clearProps: "transform",
         }
       );
     } else {
