@@ -13,7 +13,7 @@
   ],
   "stats": {
     "travelersAssisted": 2000,
-    "yearsExperience": 8,
+    "yearsExperience": 9,
     "officesCount": 3,
     "visaCategoriesCount": 4
   },
@@ -57,10 +57,10 @@
     {
       "name": "Rahul Rokade",
       "role": "Owner & Proprietor",
-      "experience": "8+ Years in Travel & Tourism",
+      "experience": "9+ Years in Travel & Tourism",
       "initials": "RR",
       "photo": "assets/images/rhul.png",
-      "bio": "I’m Rahul, proprietor of The Peace Holidays, with over eight years of experience in the travel and tourism industry. Having traveled extensively, I saw how travelers often struggle with planning, coordination, and last-minute issues—and built The Peace Holidays to make every journey simple and stress-free."
+      "bio": "I’m Rahul, proprietor of The Peace Holidays, with over nine years of experience in the travel and tourism industry. Having traveled extensively, I saw how travelers often struggle with planning, coordination, and last-minute issues—and built The Peace Holidays to make every journey simple and stress-free."
     },
     {
       "name": "Payal",
@@ -92,7 +92,7 @@
     },
     {
       "title": "2,000+ Happy Travelers Assisted",
-      "description": "Four+ years of reliable service and 8+ years of industry expertise delivering calm, well-paced domestic and international journeys."
+      "description": "Four+ years of reliable service and 9+ years of industry expertise delivering calm, well-paced domestic and international journeys."
     }
   ],
   "services": [

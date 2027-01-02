@@ -608,13 +608,17 @@ textarea {
   z-index: 0;
 }
 
+.hero-media .ambient-video-box video {
+  filter: contrast(1.04) saturate(1.06);
+}
+
 .hero-scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(92deg, rgba(7, 31, 48, 0.68) 0%, rgba(13, 106, 156, 0.28) 48%, rgba(21, 138, 200, 0.04) 100%),
-    linear-gradient(180deg, rgba(7, 31, 48, 0.16) 0%, transparent 45%, rgba(7, 31, 48, 0.5) 100%);
+    linear-gradient(95deg, rgba(7, 26, 42, 0.48) 0%, rgba(11, 44, 66, 0.16) 44%, transparent 74%),
+    linear-gradient(180deg, transparent 58%, rgba(7, 26, 42, 0.34) 100%);
   pointer-events: none;
 }
 
@@ -649,6 +653,7 @@ textarea {
   font-weight: 600;
   line-height: 1.08;
   letter-spacing: -0.02em;
+  text-shadow: 0 3px 18px rgba(4, 18, 30, 0.55);
 }
 
 .hero-title .gold {
@@ -659,7 +664,8 @@ textarea {
   margin: 1rem 0 0;
   max-width: 60ch;
   font-size: clamp(0.95rem, 1.5vw, 1.15rem);
-  color: var(--tph-sand);
+  color: #fffcf4;
+  text-shadow: 0 2px 12px rgba(4, 18, 30, 0.6);
 }
 
 .hero-actions {
