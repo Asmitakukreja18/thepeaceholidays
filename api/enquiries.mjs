@@ -63,6 +63,7 @@ export default async function handler(req, res) {
         updatedAt: now,
         status: "new",
         source: cleanStr(body.source || "custom-trip-planner", 40),
+        pageUrl: cleanStr(body.pageUrl, 240),
         customerName,
         phone,
         email,

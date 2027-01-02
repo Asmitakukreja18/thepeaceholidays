@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
-import { deleteReview, insertReview, listReviews, updateReview } from "./_lib/db.mjs";
+import { deleteReview, insertReview, isDatabaseConfigured, listReviews, updateReview } from "./_lib/db.mjs";
+import { sendLeadNotification } from "./_lib/notify.mjs";
 import {
   checkRateLimit,
   cleanInt,
@@ -79,8 +80,13 @@ export default async function handler(req, res) {
         updatedAt: now,
       };
 
-      await insertReview(record);
-      return sendJson(res, 201, { review: record });
+      let savedToDb = false;
+      if (isDatabaseConfigured() || process.env.VERCEL !== "1") {
+        await insertReview(record);
+        savedToDb = true;
+      }
+      const notifications = await sendLeadNotification({ kind: "review", record });
+      return sendJson(res, 201, { review: record, savedToDb, notifications });
     }
 
     if (!isAdminAuthenticated(req)) {

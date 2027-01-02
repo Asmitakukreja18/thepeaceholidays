@@ -329,12 +329,17 @@
 
           <div id="${containerId}-feedback" aria-live="polite"></div>
 
+          <label style="display:flex; align-items:center; gap:0.55rem; font-size:0.82rem; color:var(--tph-ink-muted); cursor:pointer;">
+            <input type="checkbox" id="${containerId}-open-wa" checked style="accent-color:var(--tph-azure); width:16px; height:16px;" />
+            <span>Also forward complete query on WhatsApp (+91 81694 73039) &amp; Email (info@thepeaceholidays.com)</span>
+          </label>
+
           <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
             <button type="submit" class="btn btn-primary" id="${containerId}-submit">
               <span>${TPHStore.escapeHtml(o.submitLabel || "Submit Enquiry")}</span> ${ARROW_SVG}
             </button>
             <a href="${TPHStore.buildWhatsAppUrl(o.whatsappPrompt || "Hello The Peace Holidays! I would like to discuss a travel / visa enquiry.")}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-              Quick WhatsApp
+              Direct WhatsApp Chat
             </a>
           </div>
         </form>
@@ -352,15 +357,20 @@
       submitBtn.querySelector("span").textContent = "Submitting...";
 
       const fd = new FormData(form);
+      const openWaOnSubmit = Boolean(document.getElementById(`${containerId}-open-wa`)?.checked);
       const payload = {
         source: o.source || "custom-trip-planner",
+        pageUrl: window.location.href,
         customerName: fd.get("customerName"),
         phone: fd.get("phone"),
         email: fd.get("email"),
         destination: fd.get("destination"),
         travelDates: fd.get("travelDates"),
         adults: Number(fd.get("adults") || 2),
+        children: Number(fd.get("children") || 0),
+        rooms: Number(fd.get("rooms") || 1),
         budgetRange: fd.get("budgetRange") || "",
+        travelType: fd.get("travelType") || "",
         visaType: fd.get("visaType") || "",
         visaCountry: o.visaCountry || (isVisa ? fd.get("destination") : ""),
         packageSlug: o.packageSlug || "",
@@ -372,28 +382,46 @@
         const rec = await TPHStore.submitEnquiry(payload);
         const meta = rec._meta || {};
         const notif = meta.notifications || {};
-        const statusText = notif.emailSent && meta.savedToDb
-          ? "Sent to info@thepeaceholidays.com & Saved"
-          : notif.emailSent
-            ? "Sent to info@thepeaceholidays.com"
-            : meta.savedToDb
-              ? "Saved to Admin Console"
-              : "Received — Tap WhatsApp to Notify Immediately";
+        const deliveredParts = [];
+        if (notif.emailSent) deliveredParts.push("Email Sent");
+        if (notif.whatsappSent) deliveredParts.push("WhatsApp Sent");
+        if (notif.webhookSent) deliveredParts.push("Webhook Sent");
+        if (meta.savedToDb) deliveredParts.push("Saved in Admin");
+        const statusText = deliveredParts.length
+          ? deliveredParts.join(" · ")
+          : "Confirmed — Forwarding to WhatsApp & Email Desk";
+
         const waLines = [
-          `Hello The Peace Holidays! New Enquiry:`,
+          "*New Query — The Peace Holidays*",
           `Ref: ${rec.referenceCode}`,
+          `Source: ${payload.source}`,
           `Name: ${payload.customerName}`,
           `Phone: ${payload.phone}`,
           `Email: ${payload.email}`,
           payload.destination ? `Destination: ${payload.destination}` : "",
-          payload.travelDates ? `Travel Dates: ${payload.travelDates}` : "",
-          `Travelers: ${payload.adults} Adult(s)`,
-          payload.budgetRange ? `Budget: ${payload.budgetRange}` : "",
+          payload.packageSlug ? `Package: ${payload.packageSlug}` : "",
+          payload.visaCountry ? `Visa Country: ${payload.visaCountry}` : "",
           payload.visaType ? `Visa Purpose: ${payload.visaType}` : "",
+          payload.serviceCategory ? `Service: ${payload.serviceCategory}` : "",
+          payload.travelDates ? `Travel Dates: ${payload.travelDates}` : "",
+          `Adults: ${payload.adults}`,
+          payload.children ? `Children: ${payload.children}` : "",
+          payload.rooms > 1 ? `Rooms: ${payload.rooms}` : "",
+          payload.budgetRange ? `Budget: ${payload.budgetRange}` : "",
           payload.notes ? `Message: ${payload.notes}` : "",
+          `Page: ${payload.pageUrl}`,
         ].filter(Boolean).join("\n");
+        const waUrl = TPHStore.buildWhatsAppUrl(waLines);
         const mailSubject = `Travel Enquiry ${rec.referenceCode} - ${payload.customerName}`;
         const mailHref = `mailto:info@thepeaceholidays.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(waLines)}`;
+
+        if (openWaOnSubmit && !notif.whatsappSent) {
+          try {
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+          } catch {
+            // fallback button remains visible inside confirmation ticket
+          }
+        }
 
         feedback.innerHTML = `
           <div class="boarding-pass-ticket">
@@ -409,13 +437,13 @@
                 <div><span class="visa-fee-label">Traveler</span><strong>${TPHStore.escapeHtml(payload.customerName)}</strong></div>
                 <div><span class="visa-fee-label">Destination</span><strong>${TPHStore.escapeHtml(payload.destination || "Custom Trip")}</strong></div>
                 <div><span class="visa-fee-label">Travel Dates</span><strong>${TPHStore.escapeHtml(payload.travelDates || "Flexible")}</strong></div>
-                <div><span class="visa-fee-label">Desk Status</span><strong style="color:var(--tph-azure-deep);">${TPHStore.escapeHtml(statusText)}</strong></div>
+                <div><span class="visa-fee-label">Delivery Status</span><strong style="color:var(--tph-azure-deep);">${TPHStore.escapeHtml(statusText)}</strong></div>
               </div>
               <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
-                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">Send an instant copy directly to Rahul on WhatsApp (+91 81694 73039) or email desk.</span>
+                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">All details packaged for Email (info@thepeaceholidays.com) &amp; WhatsApp (+91 81694 73039).</span>
                 <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-                  <a href="${TPHStore.buildWhatsAppUrl(waLines)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Send on WhatsApp &rarr;</a>
-                  <a href="${mailHref}" class="btn btn-outline btn-sm">Email Copy</a>
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Send on WhatsApp &rarr;</a>
+                  <a href="${mailHref}" class="btn btn-outline btn-sm">Open Email Copy</a>
                 </div>
               </div>
             </div>
@@ -624,12 +652,23 @@
         });
         const data = await res.json().catch(() => ({}));
         if (!res.ok) throw new Error(data.error || "Unable to submit review.");
+        const revWaText = [
+          "*New Client Review — The Peace Holidays*",
+          `Ref: ${data.review?.referenceCode || "REV"}`,
+          `Customer: ${modal.querySelector("#g-rev-name").value}`,
+          `Destination / Visa: ${modal.querySelector("#g-rev-dest").value}`,
+          `Trip Type: ${modal.querySelector("#g-rev-type").value}`,
+          `Rating: ${ratingInput.value}/5`,
+          `Headline: ${modal.querySelector("#g-rev-headline").value || "-"}`,
+          `Quote: ${modal.querySelector("#g-rev-quote").value}`,
+        ].join("\n");
         fb.innerHTML = `
-          <div class="notice-box form-success-card" style="background:rgba(7,63,61,0.08); border-color:var(--tph-teal);">
+          <div class="notice-box form-success-card" style="background:rgba(21,138,200,0.08); border-color:var(--tph-azure); flex-wrap:wrap; justify-content:space-between; align-items:center;">
             <div>
               <strong style="display:block; color:var(--tph-teal);">Thank you! Review Received (${TPHStore.escapeHtml(data.review?.referenceCode || "REV")})</strong>
-              <span style="font-size:0.83rem;">Your review has been submitted for approval and will appear once published by our team.</span>
+              <span style="font-size:0.83rem;">Submitted for approval &amp; forwarded to our team.</span>
             </div>
+            <a href="${TPHStore.buildWhatsAppUrl(revWaText)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Share on WhatsApp &rarr;</a>
           </div>
         `;
         form.reset();
