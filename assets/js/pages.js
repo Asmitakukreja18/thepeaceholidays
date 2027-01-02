@@ -92,9 +92,40 @@
     const company = chrome ? chrome.company : await TPHStore.fetchStore("company");
     const officesEl = document.getElementById("contact-offices-grid");
     if (officesEl && company?.offices) {
-      officesEl.innerHTML = company.offices
-        .map(
-          (o) => `
+      const quickBar = `
+        <div class="card" style="grid-column:1 / -1; padding:1.35rem 1.5rem; background:linear-gradient(135deg, var(--tph-ivory) 0%, var(--tph-sky-soft) 100%); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem;">
+          <div>
+            <span class="eyebrow">Direct Call, Email &amp; WhatsApp</span>
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem 1.15rem; margin-top:0.45rem; align-items:center;">
+              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="font-weight:700; color:var(--tph-azure-deep);">${TPHStore.escapeHtml(company.email)}</a>
+              ${(company.primaryPhones || [])
+                .map(
+                  (p) =>
+                    `<a href="${TPHStore.escapeHtml(p.href)}" style="font-weight:700; color:var(--tph-teal); white-space:nowrap;">&#9742; ${TPHStore.escapeHtml(p.display)}</a>`
+                )
+                .join("")}
+            </div>
+          </div>
+          <a href="${TPHStore.buildWhatsAppUrl("Hello The Peace Holidays! I would like to connect for a trip or visa enquiry.", company.whatsappNumber)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Chat on WhatsApp &rarr;</a>
+        </div>
+      `;
+
+      const renderPhoneLinks = (phoneText) =>
+        String(phoneText || "")
+          .split("/")
+          .map((part) => part.trim())
+          .filter(Boolean)
+          .map((num) => {
+            const digits = num.replace(/[^0-9+]/g, "");
+            return `<a href="tel:${TPHStore.escapeHtml(digits)}" style="font-weight:700; color:var(--tph-teal);">${TPHStore.escapeHtml(num)}</a>`;
+          })
+          .join(' <span style="color:var(--tph-gold-deep);">/</span> ');
+
+      officesEl.innerHTML =
+        quickBar +
+        company.offices
+          .map(
+            (o) => `
           <div class="card" style="padding:1.5rem; justify-content:space-between;" data-reveal>
             <div>
               <span class="badge badge-teal">${TPHStore.escapeHtml(o.country)}</span>
@@ -102,13 +133,13 @@
               <p style="margin:0; font-size:0.88rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(o.address)}</p>
             </div>
             <div style="margin-top:1.1rem; padding-top:0.85rem; border-top:1px solid var(--tph-border);">
-              <a href="${TPHStore.escapeHtml(o.phoneHref)}" style="font-weight:700; color:var(--tph-teal); display:block;">${TPHStore.escapeHtml(o.phone)}</a>
-              <span style="font-size:0.78rem; color:var(--tph-ink-muted);">${TPHStore.escapeHtml(o.hours)}</span>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center;">${renderPhoneLinks(o.phone)}</div>
+              <span style="font-size:0.78rem; color:var(--tph-ink-muted); display:block; margin-top:0.25rem;">${TPHStore.escapeHtml(o.hours)}</span>
             </div>
           </div>
         `
-        )
-        .join("");
+          )
+          .join("");
     }
 
     TPHUI.mountEnquiryForm("enquiry-section", {
@@ -122,8 +153,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const page = window.location.pathname.split("/").pop().toLowerCase();
-    if (page === "about.html") initAbout();
-    else if (page === "contact.html") initContact();
+    const seg = (window.location.pathname.split("/").filter(Boolean).pop() || "").toLowerCase().replace(/\.html$/, "");
+    if (seg === "about") initAbout();
+    else if (seg === "contact") initContact();
   });
 })();

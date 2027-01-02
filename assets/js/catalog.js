@@ -438,11 +438,11 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const page = window.location.pathname.split("/").pop().toLowerCase();
-    if (page === "destinations.html") initDestinationsList();
-    else if (page === "destination.html") initDestinationDetail();
-    else if (page === "packages.html") initPackagesList();
-    else if (page === "package.html") initPackageDetail();
-    else if (page === "services.html") initServicesPage();
+    const page = (window.location.pathname.split("/").filter(Boolean).pop() || "").toLowerCase().replace(/\.html$/, "");
+    if (page === "destinations") initDestinationsList();
+    else if (page === "destination") initDestinationDetail();
+    else if (page === "packages") initPackagesList();
+    else if (page === "package") initPackageDetail();
+    else if (page === "services") initServicesPage();
   });
 })();

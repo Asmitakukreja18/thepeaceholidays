@@ -239,8 +239,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const page = window.location.pathname.split("/").pop().toLowerCase();
-    if (page === "visa-country.html") {
+    const page = (window.location.pathname.split("/").filter(Boolean).pop() || "").toLowerCase().replace(/\.html$/, "");
+    if (page === "visa-country") {
       initVisaDetail();
     } else {
       initVisaPortal();

@@ -304,7 +304,7 @@
   }
 
   function initScrollProgress() {
-    if (window.location.pathname.toLowerCase().endsWith("admin.html")) return;
+    if (/\/admin(?:\.html)?$/i.test(window.location.pathname)) return;
     if (document.getElementById("tph-scroll-progress")) return;
     const bar = document.createElement("div");
     bar.id = "tph-scroll-progress";
@@ -326,7 +326,7 @@
   function initDesktopCompassCursor() {
     if (prefersReducedMotion()) return;
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    if (window.location.pathname.toLowerCase().endsWith("admin.html")) return;
+    if (/\/admin(?:\.html)?$/i.test(window.location.pathname)) return;
     if (document.getElementById("tph-compass-cursor")) return;
 
     const cursor = document.createElement("div");

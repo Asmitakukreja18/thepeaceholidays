@@ -8,8 +8,9 @@
   const ARROW_SVG = `<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`;
 
   function activePage() {
-    const path = window.location.pathname.split("/").pop() || "index.html";
-    return path.toLowerCase();
+    const seg = window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
+    const low = seg.toLowerCase();
+    return low.endsWith(".html") ? low : `${low}.html`;
   }
 
   function renderHeader(company, destinations) {
@@ -29,6 +30,7 @@
           <span class="utility-tagline">${TPHStore.escapeHtml(company.tagline)} &middot; Mumbai &bull; Gurugram &bull; Kuşadası (Turkey)</span>
           <div class="utility-links">
             <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}">&#9742; ${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
+            <a href="mailto:${TPHStore.escapeHtml(company.email)}">&#9993; ${TPHStore.escapeHtml(company.email)}</a>
             <a href="visa.html" style="color:var(--tph-teal); font-weight:700;">Visa Desk</a>
             <a href="admin.html" style="color:var(--tph-gold-deep); font-weight:700;">Admin Console</a>
           </div>
@@ -358,12 +360,27 @@
 
       const fd = new FormData(form);
       const openWaOnSubmit = Boolean(document.getElementById(`${containerId}-open-wa`)?.checked);
+      const cName = String(fd.get("customerName") || "").trim();
+      const cPhone = String(fd.get("phone") || "").trim();
+      const cEmail = String(fd.get("email") || "").trim();
+
+      if (cName.length < 2 || cPhone.replace(/[^0-9+]/g, "").length < 7 || !cEmail.includes("@")) {
+        feedback.innerHTML = `
+          <div class="notice-box form-success-card" style="background:rgba(159,45,45,0.08); border-color:#9f2d2d; color:#7f2020;">
+            <div>Please enter a valid full name, phone / WhatsApp number, and email address.</div>
+          </div>
+        `;
+        submitBtn.disabled = false;
+        submitBtn.querySelector("span").textContent = o.submitLabel || "Submit Enquiry";
+        return;
+      }
+
       const payload = {
         source: o.source || "custom-trip-planner",
         pageUrl: window.location.href,
-        customerName: fd.get("customerName"),
-        phone: fd.get("phone"),
-        email: fd.get("email"),
+        customerName: cName,
+        phone: cPhone,
+        email: cEmail,
         destination: fd.get("destination"),
         travelDates: fd.get("travelDates"),
         adults: Number(fd.get("adults") || 2),
@@ -377,6 +394,20 @@
         serviceCategory: o.serviceCategory || "",
         notes: fd.get("notes"),
       };
+
+      // Reserve tab synchronously on click so browser popup blockers don't block WhatsApp handoff
+      let waTab = null;
+      if (openWaOnSubmit) {
+        try {
+          waTab = window.open("", "tph_wa_desk");
+          if (waTab && waTab.document) {
+            waTab.document.title = "Opening WhatsApp — The Peace Holidays";
+            waTab.document.body.innerHTML = "<p style='font-family:sans-serif;padding:24px;color:#0b2c42;'>Preparing your enquiry for WhatsApp...</p>";
+          }
+        } catch {
+          waTab = null;
+        }
+      }
 
       try {
         const rec = await TPHStore.submitEnquiry(payload);
@@ -415,11 +446,11 @@
         const mailSubject = `Travel Enquiry ${rec.referenceCode} - ${payload.customerName}`;
         const mailHref = `mailto:info@thepeaceholidays.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(waLines)}`;
 
-        if (openWaOnSubmit && !notif.whatsappSent) {
-          try {
-            window.open(waUrl, "_blank", "noopener,noreferrer");
-          } catch {
-            // fallback button remains visible inside confirmation ticket
+        if (waTab) {
+          if (notif.whatsappSent) {
+            try { waTab.close(); } catch {}
+          } else {
+            try { waTab.location.replace(waUrl); } catch {}
           }
         }
 
@@ -451,6 +482,9 @@
         `;
         form.reset();
       } catch (err) {
+        if (waTab) {
+          try { waTab.close(); } catch {}
+        }
         feedback.innerHTML = `
           <div class="notice-box form-success-card" style="background:rgba(159,45,45,0.08); border-color:#9f2d2d; color:#7f2020;">
             <div>${TPHStore.escapeHtml(err.message || "Unable to submit right now.")}</div>
