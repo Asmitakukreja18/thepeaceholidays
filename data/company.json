@@ -12,8 +12,8 @@
     { "display": "+91 95941 41969", "href": "tel:+919594141969" }
   ],
   "stats": {
-    "travelersAssisted": 2000,
-    "yearsExperience": 9,
+    "travelersAssisted": 4000,
+    "yearsExperience": 7,
     "officesCount": 3,
     "visaCategoriesCount": 4
   },
@@ -57,10 +57,10 @@
     {
       "name": "Rahul Rokade",
       "role": "Owner & Proprietor",
-      "experience": "9+ Years in Travel & Tourism",
+      "experience": "7+ Years in Travel & Tourism",
       "initials": "RR",
       "photo": "assets/images/rhul.png",
-      "bio": "I’m Rahul, proprietor of The Peace Holidays, with over nine years of experience in the travel and tourism industry. Having traveled extensively, I saw how travelers often struggle with planning, coordination, and last-minute issues—and built The Peace Holidays to make every journey simple and stress-free."
+      "bio": "I’m Rahul, proprietor of The Peace Holidays, with over seven years of experience in the travel and tourism industry. Having traveled extensively, I saw how travelers often struggle with planning, coordination, and last-minute issues—and built The Peace Holidays to make every journey simple and stress-free."
     },
     {
       "name": "Payal",
@@ -91,8 +91,8 @@
       "description": "On-ground support before, during, and after your trip backed by offices in Mumbai (Ballard Estate, Fort), Gurugram (Sector 32), and Kuşadası, Turkey."
     },
     {
-      "title": "2,000+ Happy Travelers Assisted",
-      "description": "Four+ years of reliable service and 9+ years of industry expertise delivering calm, well-paced domestic and international journeys."
+      "title": "4,000+ Happy Travelers Assisted",
+      "description": "Four+ years of reliable service and 7+ years of industry expertise delivering calm, well-paced domestic and international journeys."
     }
   ],
   "services": [

@@ -17,7 +17,7 @@
           <p class="eyebrow">Our Philosophy</p>
           <h2 class="section-title">Luxury Lies in Effortless Planning</h2>
           <p style="color:var(--tph-ink-muted); margin-top:0.85rem;">
-            The Peace Holidays is a Mumbai-based travel company dedicated to crafting seamless, stress-free journeys across India and worldwide. Having assisted 2,000+ travelers, we manage flights, hotels, visas, trains, cruises, passport support, and forex under one roof.
+            The Peace Holidays is a Mumbai-based travel company dedicated to crafting seamless, stress-free journeys across India and worldwide. Having assisted 4,000+ travelers, we manage flights, hotels, visas, trains, cruises, passport support, and forex under one roof.
           </p>
           <div style="margin-top:1.25rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
             <a href="packages.html" class="btn btn-teal">Explore Packages</a>
