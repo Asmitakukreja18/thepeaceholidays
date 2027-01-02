@@ -35,6 +35,6 @@ assert(!apiFiles.some((f) => f.endsWith(".php")), "Remove .php files from api/ b
 for (const jsFile of fs.readdirSync(path.join(ROOT, "assets", "js"))) {
   if (!jsFile.endsWith(".js")) continue;
   const jsTxt = fs.readFileSync(path.join(ROOT, "assets", "js", jsFile), "utf8");
-  assert(!/MONGODB_URI|CLOUDINARY_API_SECRET|ADMIN_PASSWORD/.test(jsTxt), `Secret reference leaked in ${jsFile}`);
+  assert(!/MONGODB_URI|CLOUDINARY_API_SECRET|ADMIN_PASSWORD|SMTP_PASS|RESEND_API_KEY/.test(jsTxt), `Secret reference leaked in ${jsFile}`);
 }
 console.log("OK: Serverless api/ structure & frontend secret hygiene verified");

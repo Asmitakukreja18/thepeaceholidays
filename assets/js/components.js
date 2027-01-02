@@ -184,9 +184,16 @@
             <p style="font-size:0.86rem; color:var(--tph-ink-muted); margin:0 0 1rem; max-width:34ch;">
               End-to-end holiday planning, visa documentation, flights, hotels, cruises, and forex backed by our Mumbai, Gurugram, and Turkey teams.
             </p>
-            <div style="font-size:0.84rem; display:grid; gap:0.35rem;">
-              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="color:var(--tph-teal); font-weight:700;">${TPHStore.escapeHtml(company.email)}</a>
-              <a href="${TPHStore.escapeHtml(company.primaryPhones[0].href)}" style="color:var(--tph-ink-muted);">${TPHStore.escapeHtml(company.primaryPhones[0].display)}</a>
+            <div style="font-size:0.84rem; display:grid; gap:0.4rem;">
+              <a href="mailto:${TPHStore.escapeHtml(company.email)}" style="color:var(--tph-azure-deep); font-weight:700;">${TPHStore.escapeHtml(company.email)}</a>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem 0.65rem;">
+                ${(company.primaryPhones || [])
+                  .map(
+                    (p) =>
+                      `<a href="${TPHStore.escapeHtml(p.href)}" style="color:var(--tph-teal); font-weight:600; white-space:nowrap;">${TPHStore.escapeHtml(p.display)}</a>`
+                  )
+                  .join('<span style="color:var(--tph-gold-deep);" aria-hidden="true">&middot;</span>')}
+              </div>
             </div>
           </div>
 
@@ -363,7 +370,31 @@
 
       try {
         const rec = await TPHStore.submitEnquiry(payload);
-        const waText = `Hello The Peace Holidays! My enquiry reference is ${rec.referenceCode} for ${payload.destination || "a trip"} (${payload.customerName}).`;
+        const meta = rec._meta || {};
+        const notif = meta.notifications || {};
+        const statusText = notif.emailSent && meta.savedToDb
+          ? "Sent to info@thepeaceholidays.com & Saved"
+          : notif.emailSent
+            ? "Sent to info@thepeaceholidays.com"
+            : meta.savedToDb
+              ? "Saved to Admin Console"
+              : "Received — Tap WhatsApp to Notify Immediately";
+        const waLines = [
+          `Hello The Peace Holidays! New Enquiry:`,
+          `Ref: ${rec.referenceCode}`,
+          `Name: ${payload.customerName}`,
+          `Phone: ${payload.phone}`,
+          `Email: ${payload.email}`,
+          payload.destination ? `Destination: ${payload.destination}` : "",
+          payload.travelDates ? `Travel Dates: ${payload.travelDates}` : "",
+          `Travelers: ${payload.adults} Adult(s)`,
+          payload.budgetRange ? `Budget: ${payload.budgetRange}` : "",
+          payload.visaType ? `Visa Purpose: ${payload.visaType}` : "",
+          payload.notes ? `Message: ${payload.notes}` : "",
+        ].filter(Boolean).join("\n");
+        const mailSubject = `Travel Enquiry ${rec.referenceCode} - ${payload.customerName}`;
+        const mailHref = `mailto:info@thepeaceholidays.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(waLines)}`;
+
         feedback.innerHTML = `
           <div class="boarding-pass-ticket">
             <div class="boarding-pass-head">
@@ -378,11 +409,14 @@
                 <div><span class="visa-fee-label">Traveler</span><strong>${TPHStore.escapeHtml(payload.customerName)}</strong></div>
                 <div><span class="visa-fee-label">Destination</span><strong>${TPHStore.escapeHtml(payload.destination || "Custom Trip")}</strong></div>
                 <div><span class="visa-fee-label">Travel Dates</span><strong>${TPHStore.escapeHtml(payload.travelDates || "Flexible")}</strong></div>
-                <div><span class="visa-fee-label">Desk Status</span><strong style="color:var(--tph-teal);">Confirmed Receipt</strong></div>
+                <div><span class="visa-fee-label">Desk Status</span><strong style="color:var(--tph-azure-deep);">${TPHStore.escapeHtml(statusText)}</strong></div>
               </div>
               <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
-                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">Our travel specialist will connect shortly with your tailored itinerary &amp; quotation.</span>
-                <a href="${TPHStore.buildWhatsAppUrl(waText)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Continue on WhatsApp &rarr;</a>
+                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">Send an instant copy directly to Rahul on WhatsApp (+91 81694 73039) or email desk.</span>
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+                  <a href="${TPHStore.buildWhatsAppUrl(waLines)}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Send on WhatsApp &rarr;</a>
+                  <a href="${mailHref}" class="btn btn-outline btn-sm">Email Copy</a>
+                </div>
               </div>
             </div>
           </div>

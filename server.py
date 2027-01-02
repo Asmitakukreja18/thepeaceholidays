@@ -274,7 +274,11 @@ class TPHHandler(http.server.SimpleHTTPRequestHandler):
             items = read_store("enquiries", [])
             items.insert(0, rec)
             write_store("enquiries", items)
-            self.send_json({"enquiry": rec}, 201)
+            self.send_json({
+                "enquiry": rec,
+                "savedToDb": True,
+                "notifications": {"emailSent": False, "webhookSent": False, "configured": False},
+            }, 201)
             return
 
         if parsed.path == "/api/reviews":

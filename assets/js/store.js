@@ -102,7 +102,13 @@
     if (!res.ok) {
       throw new Error(data.error || "Unable to submit enquiry. Please verify your details.");
     }
-    return data.enquiry;
+    const enquiry = Object.assign({}, data.enquiry || {}, {
+      _meta: {
+        savedToDb: Boolean(data.savedToDb),
+        notifications: data.notifications || { emailSent: false, webhookSent: false, configured: false },
+      },
+    });
+    return enquiry;
   }
 
   async function uploadMediaFile(file, opts) {

@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
-import { deleteEnquiry, insertEnquiry, listEnquiries, updateEnquiryStatus } from "./_lib/db.mjs";
+import { deleteEnquiry, insertEnquiry, isDatabaseConfigured, listEnquiries, updateEnquiryStatus } from "./_lib/db.mjs";
+import { sendEnquiryNotifications } from "./_lib/notify.mjs";
 import {
   checkRateLimit,
   cleanInt,
@@ -79,8 +80,14 @@ export default async function handler(req, res) {
         notes: cleanStr(body.notes, 2000),
       };
 
-      await insertEnquiry(record);
-      return sendJson(res, 201, { enquiry: record });
+      let savedToDb = false;
+      if (isDatabaseConfigured() || process.env.VERCEL !== "1") {
+        await insertEnquiry(record);
+        savedToDb = true;
+      }
+
+      const notifications = await sendEnquiryNotifications(record);
+      return sendJson(res, 201, { enquiry: record, savedToDb, notifications });
     }
 
     if (!isAdminAuthenticated(req)) {
