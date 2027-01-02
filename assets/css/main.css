@@ -890,6 +890,10 @@ textarea {
   scroll-snap-type: none;
 }
 
+.h-scroll-track.is-auto-scrolling {
+  scroll-snap-type: none;
+}
+
 .dest-video-card {
   position: relative;
   flex: 0 0 min(82vw, 330px);

@@ -127,43 +127,46 @@
       const totalStr = String(list.length).padStart(2, "0");
       if (counterEl) counterEl.textContent = `01 / ${totalStr}`;
 
-      destCarousel.innerHTML = list
-        .map((d, idx) => {
-          const vid = destVideoMap.get(d.slug);
-          const numStr = String(idx + 1).padStart(2, "0");
-          return `
-            <a href="destination.html?slug=${encodeURIComponent(d.slug)}" class="dest-video-card card-lift gold-border-trace" data-tilt data-clip-reveal data-boarding-label="${TPHStore.escapeHtml(d.name)}">
-              ${TPHVideo.createAmbientVideoHTML({
-                mp4Url: vid?.mp4Url,
-                webmUrl: vid?.webmUrl,
-                posterUrl: vid?.posterUrl || d.image,
-                alt: `${d.name}, ${d.country}`,
-              })}
-              <div class="dest-video-overlay">
-                <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-                  <div style="display:grid; gap:0.4rem;">
-                    <span class="badge badge-gold tph-pin-drop">${window.TPHMotifs ? window.TPHMotifs.locationPinSvg(13) : ""} ${d.scope === "domestic" ? "India Domestic" : TPHStore.escapeHtml(d.country)}</span>
-                    <span class="tph-stamp-seal">${numStr} &middot; PASSPORT READY</span>
-                  </div>
-                  <span class="badge badge-dark">${TPHStore.escapeHtml(d.bestTimeToVisit)}</span>
+      const renderCard = (d, idx) => {
+        const vid = destVideoMap.get(d.slug);
+        const numStr = String(idx + 1).padStart(2, "0");
+        return `
+          <a href="destination.html?slug=${encodeURIComponent(d.slug)}" class="dest-video-card card-lift gold-border-trace" data-tilt data-clip-reveal data-boarding-label="${TPHStore.escapeHtml(d.name)}">
+            ${TPHVideo.createAmbientVideoHTML({
+              mp4Url: vid?.mp4Url,
+              webmUrl: vid?.webmUrl,
+              posterUrl: vid?.posterUrl || d.image,
+              alt: `${d.name}, ${d.country}`,
+            })}
+            <div class="dest-video-overlay">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
+                <div style="display:grid; gap:0.4rem;">
+                  <span class="badge badge-gold tph-pin-drop">${window.TPHMotifs ? window.TPHMotifs.locationPinSvg(13) : ""} ${d.scope === "domestic" ? "India Domestic" : TPHStore.escapeHtml(d.country)}</span>
+                  <span class="tph-stamp-seal">${numStr} &middot; PASSPORT READY</span>
                 </div>
-                <div>
-                  <h3 class="font-display" style="margin:0; font-size:1.55rem; color:var(--tph-ivory);">${TPHStore.escapeHtml(d.name)}</h3>
-                  <p style="margin:0.35rem 0 0.75rem; font-size:0.84rem; color:rgba(238,231,216,0.9);">${TPHStore.escapeHtml(d.tagline)}</p>
-                  <span class="dest-video-cta">Explore Destination &rarr;</span>
-                </div>
+                <span class="badge badge-dark">${TPHStore.escapeHtml(d.bestTimeToVisit)}</span>
               </div>
-            </a>
-          `;
-        })
-        .join("");
+              <div>
+                <h3 class="font-display" style="margin:0; font-size:1.55rem; color:var(--tph-ivory);">${TPHStore.escapeHtml(d.name)}</h3>
+                <p style="margin:0.35rem 0 0.75rem; font-size:0.84rem; color:rgba(238,231,216,0.9);">${TPHStore.escapeHtml(d.tagline)}</p>
+                <span class="dest-video-cta">Explore Destination &rarr;</span>
+              </div>
+            </div>
+          </a>
+        `;
+      };
+
+      // Render twice for a seamless infinite loop during auto-scroll
+      destCarousel.innerHTML = [...list.map(renderCard), ...list.map(renderCard)].join("");
 
       destCarousel.addEventListener(
         "scroll",
         () => {
-          if (!counterEl) return;
-          const cardWidth = Math.max(260, destCarousel.scrollWidth / Math.max(1, list.length));
-          const idx = Math.min(list.length, Math.max(1, Math.round(destCarousel.scrollLeft / cardWidth) + 1));
+          if (!counterEl || !list.length) return;
+          const halfWidth = destCarousel.scrollWidth / 2;
+          const cardWidth = Math.max(260, halfWidth / list.length);
+          const wrappedScroll = halfWidth > 0 ? destCarousel.scrollLeft % halfWidth : destCarousel.scrollLeft;
+          const idx = ((Math.round(wrappedScroll / cardWidth)) % list.length) + 1;
           counterEl.textContent = `${String(idx).padStart(2, "0")} / ${totalStr}`;
         },
         { passive: true }
@@ -172,7 +175,8 @@
       TPHMotion.bindHorizontalTrack(
         destCarousel,
         document.getElementById("dest-prev-btn"),
-        document.getElementById("dest-next-btn")
+        document.getElementById("dest-next-btn"),
+        { autoScroll: true, loopHalf: true, speedPxPerSec: 46 }
       );
     }
 

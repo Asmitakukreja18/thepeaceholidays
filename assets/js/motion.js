@@ -191,14 +191,32 @@
     }
   }
 
-  function bindHorizontalTrack(trackEl, prevBtn, nextBtn) {
+  function bindHorizontalTrack(trackEl, prevBtn, nextBtn, opts) {
     if (!trackEl || trackEl.dataset.dragBound === "1") return;
     trackEl.dataset.dragBound = "1";
+    const options = opts || {};
 
     let isDown = false;
     let startX = 0;
     let scrollLeft = 0;
     let dragged = false;
+    let isHovered = false;
+    let pauseUntil = 0;
+    let isInView = true;
+
+    const pauseBriefly = (ms = 2200) => {
+      pauseUntil = Math.max(pauseUntil, performance.now() + ms);
+    };
+
+    trackEl.addEventListener("mouseenter", () => {
+      isHovered = true;
+    });
+    trackEl.addEventListener("mouseleave", () => {
+      isHovered = false;
+    });
+    trackEl.addEventListener("focusin", () => pauseBriefly(3000));
+    trackEl.addEventListener("touchstart", () => pauseBriefly(3500), { passive: true });
+    trackEl.addEventListener("wheel", () => pauseBriefly(2200), { passive: true });
 
     trackEl.addEventListener("pointerdown", (e) => {
       if (e.pointerType === "touch") return;
@@ -207,12 +225,14 @@
       startX = e.pageX - trackEl.offsetLeft;
       scrollLeft = trackEl.scrollLeft;
       trackEl.classList.add("is-dragging");
+      pauseBriefly(2800);
     });
 
     window.addEventListener("pointerup", () => {
       if (!isDown) return;
       isDown = false;
       trackEl.classList.remove("is-dragging");
+      pauseBriefly(1600);
       setTimeout(() => {
         dragged = false;
       }, 60);
@@ -239,12 +259,62 @@
     );
 
     const stepScroll = (dir) => {
+      pauseBriefly(3200);
       const amount = Math.max(300, Math.round(trackEl.clientWidth * 0.78));
+      if (options.loopHalf && dir < 0 && trackEl.scrollLeft < amount) {
+        const half = trackEl.scrollWidth / 2;
+        if (half > 100) trackEl.scrollLeft += half;
+      }
       trackEl.scrollBy({ left: dir * amount, behavior: prefersReducedMotion() ? "auto" : "smooth" });
     };
 
     if (prevBtn) prevBtn.addEventListener("click", () => stepScroll(-1));
     if (nextBtn) nextBtn.addEventListener("click", () => stepScroll(1));
+
+    // Smooth continuous auto-scroll when enabled and user allows motion
+    if (options.autoScroll && !prefersReducedMotion()) {
+      trackEl.classList.add("is-auto-scrolling");
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            isInView = entries[0]?.isIntersecting ?? true;
+          },
+          { threshold: 0.08 }
+        );
+        io.observe(trackEl);
+      }
+
+      const speedPxPerSec = Number(options.speedPxPerSec || 46);
+      let lastTs = performance.now();
+      let subPx = 0;
+
+      const tick = (now) => {
+        const dt = Math.min(0.05, Math.max(0, (now - lastTs) / 1000));
+        lastTs = now;
+
+        if (isInView && !isDown && !isHovered && now >= pauseUntil && !document.hidden) {
+          const maxScroll = trackEl.scrollWidth - trackEl.clientWidth;
+          if (maxScroll > 20) {
+            subPx += speedPxPerSec * dt;
+            if (subPx >= 1) {
+              const step = Math.floor(subPx);
+              subPx -= step;
+              trackEl.scrollLeft += step;
+            }
+            if (options.loopHalf) {
+              const half = trackEl.scrollWidth / 2;
+              if (half > 100 && trackEl.scrollLeft >= half) {
+                trackEl.scrollLeft -= half;
+              }
+            } else if (trackEl.scrollLeft >= maxScroll - 2) {
+              trackEl.scrollLeft = 0;
+            }
+          }
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
   }
 
   function initPageTransitions() {
