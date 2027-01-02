@@ -106,13 +106,54 @@
               </div>
 
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; padding-top:0.5rem; border-top:1px solid var(--tph-border);">
-                <a href="visa-country.html?country=${encodeURIComponent(c.slug)}" class="btn btn-teal btn-sm" style="flex:1;">Checklist &amp; Apply Now</a>
+                <button type="button" class="btn btn-primary btn-sm" data-quick-visa="${TPHStore.escapeHtml(c.slug)}" style="flex:1;">Apply Now</button>
+                <a href="visa-country.html?country=${encodeURIComponent(c.slug)}" class="btn btn-teal btn-sm" style="flex:1;">Checklist</a>
                 <a href="${TPHStore.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">WhatsApp</a>
               </div>
             </article>
           `;
         })
         .join("");
+
+      grid.querySelectorAll("[data-quick-visa]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = countries.find((x) => x.slug === btn.dataset.quickVisa);
+          if (item) openQuickVisaModal(item);
+        });
+      });
+    }
+
+    function openQuickVisaModal(countryItem) {
+      let backdrop = document.getElementById("tph-quick-visa-modal");
+      if (!backdrop) {
+        backdrop = document.createElement("div");
+        backdrop.id = "tph-quick-visa-modal";
+        backdrop.className = "modal-backdrop";
+        backdrop.innerHTML = `
+          <div class="modal-dialog" style="max-width:560px; padding:1.5rem;" role="dialog" aria-modal="true" aria-label="Quick Visa Application">
+            <button type="button" class="circle-btn" data-close-qv aria-label="Close application form" style="position:absolute; top:0.85rem; right:0.85rem; z-index:4;">&times;</button>
+            <div id="qv-form-mount"></div>
+          </div>
+        `;
+        document.body.appendChild(backdrop);
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop || e.target.closest("[data-close-qv]")) {
+            backdrop.classList.remove("is-open");
+          }
+        });
+      }
+      const catLabel = CATEGORY_LABELS[countryItem.category] || countryItem.category;
+      TPHUI.mountEnquiryForm("qv-form-mount", {
+        source: "visa-enquiry",
+        eyebrow: `${catLabel} Desk`,
+        title: `Apply for ${countryItem.country} Visa`,
+        subtitle: `Processing: ${countryItem.processingTime} · ${countryItem.sellingPrice}`,
+        visaCountry: countryItem.country,
+        defaultDestination: `${countryItem.country} (${catLabel})`,
+        submitLabel: "Submit & Notify Visa Desk",
+        whatsappPrompt: `Hello The Peace Holidays Visa Desk! I want to apply for ${countryItem.country} (${catLabel}) visa.`,
+      });
+      backdrop.classList.add("is-open");
     }
 
     syncActiveButtons();

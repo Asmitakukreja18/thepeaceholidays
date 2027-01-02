@@ -6,6 +6,15 @@
   "email": "info@thepeaceholidays.com",
   "whatsappNumber": "918169473039",
   "whatsappDisplay": "+91 81694 73039",
+  "notificationPhones": ["918169473039", "917718020703", "919594141969"],
+  "earlyBirdOffer": {
+    "badge": "Limited-Time Offer",
+    "headline": "Early Bird Holiday Offer — Save up to ₹9,000",
+    "subcopy": "Lock in special seasonal fares on signature international & honeymoon packages before the offer timer resets.",
+    "ctaLabel": "Claim Offer Now",
+    "ctaHref": "#book-your-trip",
+    "cycleHours": 72
+  },
   "primaryPhones": [
     { "display": "+91 81694 73039", "href": "tel:+918169473039" },
     { "display": "+91 77180 20703", "href": "tel:+917718020703" },

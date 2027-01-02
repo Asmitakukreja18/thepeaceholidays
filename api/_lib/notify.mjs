@@ -136,7 +136,10 @@ export async function sendLeadNotification({ kind = "enquiry", record }) {
         },
         body: JSON.stringify({
           from: process.env.RESEND_FROM || "The Peace Holidays <onboarding@resend.dev>",
-          to: [mail.toEmail],
+          to: String(mail.toEmail || "info@thepeaceholidays.com")
+            .split(",")
+            .map((s) => s.trim())
+            .filter(Boolean),
           reply_to: record.email || undefined,
           subject: mail.subject,
           text: mail.text,
@@ -154,74 +157,113 @@ export async function sendLeadNotification({ kind = "enquiry", record }) {
     }
   }
 
-  // 3A. Silent WhatsApp via CallMeBot API (1-minute free setup for +91 81694 73039)
+  // 3A. Silent WhatsApp broadcast via CallMeBot API (all configured team phones simultaneously)
+  const callMeBotTargets = [];
+  if (process.env.CALLMEBOT_RECIPIENTS) {
+    for (const pair of String(process.env.CALLMEBOT_RECIPIENTS).split(/[;,]/)) {
+      const [rawPhone, rawKey] = pair.split(":").map((s) => (s || "").trim());
+      const cleanPhone = rawPhone.replace(/[^0-9]/g, "");
+      if (cleanPhone && rawKey) callMeBotTargets.push({ phone: cleanPhone, apikey: rawKey });
+    }
+  }
   if (process.env.CALLMEBOT_PHONE && process.env.CALLMEBOT_APIKEY) {
-    result.configured = true;
-    try {
-      const phone = String(process.env.CALLMEBOT_PHONE).replace(/[^0-9]/g, "");
-      const cbUrl = `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&text=${encodeURIComponent(mail.whatsappText)}&apikey=${encodeURIComponent(process.env.CALLMEBOT_APIKEY)}`;
-      const cbResp = await fetch(cbUrl);
-      if (cbResp.ok) {
-        result.whatsappSent = true;
-        result.channels.push("callmebot-whatsapp");
+    const cleanPhone = String(process.env.CALLMEBOT_PHONE).replace(/[^0-9]/g, "");
+    if (cleanPhone && !callMeBotTargets.some((t) => t.phone === cleanPhone)) {
+      callMeBotTargets.push({ phone: cleanPhone, apikey: process.env.CALLMEBOT_APIKEY.trim() });
+    }
+  }
+  for (let i = 1; i <= 4; i++) {
+    const p = process.env[`CALLMEBOT_PHONE_${i}`];
+    const k = process.env[`CALLMEBOT_APIKEY_${i}`];
+    if (p && k) {
+      const cleanPhone = String(p).replace(/[^0-9]/g, "");
+      if (cleanPhone && !callMeBotTargets.some((t) => t.phone === cleanPhone)) {
+        callMeBotTargets.push({ phone: cleanPhone, apikey: k.trim() });
       }
-    } catch {
-      // keep non-fatal
     }
   }
 
-  // 3B. Silent WhatsApp via Meta WhatsApp Cloud API
+  if (callMeBotTargets.length) {
+    result.configured = true;
+    const deliveries = await Promise.allSettled(
+      callMeBotTargets.map(async ({ phone, apikey }) => {
+        const cbUrl = `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&text=${encodeURIComponent(mail.whatsappText)}&apikey=${encodeURIComponent(apikey)}`;
+        const cbResp = await fetch(cbUrl);
+        if (!cbResp.ok) throw new Error(`CallMeBot ${phone}: HTTP ${cbResp.status}`);
+        return phone;
+      })
+    );
+    const okCount = deliveries.filter((d) => d.status === "fulfilled").length;
+    if (okCount > 0) {
+      result.whatsappSent = true;
+      result.whatsappCount = (result.whatsappCount || 0) + okCount;
+      result.channels.push(`callmebot-whatsapp(${okCount})`);
+    }
+  }
+
+  // 3B. Silent WhatsApp broadcast via Meta WhatsApp Cloud API (comma-separated numbers)
   if (!result.whatsappSent && process.env.WHATSAPP_CLOUD_TOKEN && process.env.WHATSAPP_PHONE_ID && process.env.WHATSAPP_NOTIFY_TO) {
     result.configured = true;
-    try {
-      const recipient = String(process.env.WHATSAPP_NOTIFY_TO).replace(/[^0-9]/g, "");
-      const waResp = await fetch(
-        `https://graph.facebook.com/v21.0/${encodeURIComponent(process.env.WHATSAPP_PHONE_ID)}/messages`,
-        {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${process.env.WHATSAPP_CLOUD_TOKEN}`,
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            messaging_product: "whatsapp",
-            to: recipient,
-            type: "text",
-            text: { body: mail.whatsappText },
-          }),
-        }
-      );
-      if (waResp.ok) {
-        result.whatsappSent = true;
-        result.channels.push("meta-whatsapp-cloud");
-      }
-    } catch {
-      // keep non-fatal
+    const recipients = String(process.env.WHATSAPP_NOTIFY_TO)
+      .split(",")
+      .map((s) => s.replace(/[^0-9]/g, ""))
+      .filter(Boolean);
+    const deliveries = await Promise.allSettled(
+      recipients.map(async (recipient) => {
+        const waResp = await fetch(
+          `https://graph.facebook.com/v21.0/${encodeURIComponent(process.env.WHATSAPP_PHONE_ID)}/messages`,
+          {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${process.env.WHATSAPP_CLOUD_TOKEN}`,
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              messaging_product: "whatsapp",
+              to: recipient,
+              type: "text",
+              text: { body: mail.whatsappText },
+            }),
+          }
+        );
+        if (!waResp.ok) throw new Error(`MetaWA ${recipient}: HTTP ${waResp.status}`);
+        return recipient;
+      })
+    );
+    const okCount = deliveries.filter((d) => d.status === "fulfilled").length;
+    if (okCount > 0) {
+      result.whatsappSent = true;
+      result.whatsappCount = (result.whatsappCount || 0) + okCount;
+      result.channels.push(`meta-whatsapp-cloud(${okCount})`);
     }
   }
 
   // 4. Generic Webhook (Make / Zapier / Pabbly / Interakt / AiSensy / Twilio)
   if (process.env.ENQUIRY_WEBHOOK_URL) {
     result.configured = true;
-    try {
-      const whResp = await fetch(process.env.ENQUIRY_WEBHOOK_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          event: kind === "review" ? "review.created" : "enquiry.created",
-          record,
-          whatsappText: mail.whatsappText,
-          emailSubject: mail.subject,
-          targetEmail: mail.toEmail,
-        }),
-      });
-      if (whResp.ok) {
-        result.webhookSent = true;
-        result.channels.push("webhook");
-      }
-    } catch {
-      result.webhookSent = false;
-    }
+    const urls = String(process.env.ENQUIRY_WEBHOOK_URL).split(",").map((u) => u.trim()).filter(Boolean);
+    await Promise.allSettled(
+      urls.map(async (hookUrl) => {
+        const whResp = await fetch(hookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            event: kind === "review" ? "review.created" : "enquiry.created",
+            record,
+            whatsappText: mail.whatsappText,
+            emailSubject: mail.subject,
+            targetEmail: mail.toEmail,
+            notifyNumbers: ["918169473039", "917718020703", "919594141969"],
+          }),
+        });
+        if (whResp.ok) {
+          result.webhookSent = true;
+          if (!result.channels.includes("webhook")) {
+            result.channels.push("webhook");
+          }
+        }
+      })
+    );
   }
 
   return result;

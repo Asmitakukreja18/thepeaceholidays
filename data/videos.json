@@ -197,6 +197,20 @@
     "published": true
   },
   {
+    "id": "seed-dest-mauritius",
+    "title": "Mauritius Island & Lagoon",
+    "description": "Le Morne turquoise reef & romantic beach retreats",
+    "placement": "destination",
+    "destinationSlug": "mauritius",
+    "category": "honeymoon",
+    "sourceType": "upload",
+    "mp4Url": "assets/videos/mauritius-lagoon.mp4",
+    "posterUrl": "assets/images/destinations/mauritius.jpg",
+    "durationLabel": "0:04",
+    "sortOrder": 15,
+    "published": true
+  },
+  {
     "id": "seed-reel-bali",
     "title": "Bali Resort & Ubud Sanctuary Aerials",
     "description": "Private villa mornings, tropical canopies, and cliffside serenity.",
@@ -267,15 +281,15 @@
     "published": true
   },
   {
-    "id": "seed-reel-andaman",
-    "title": "Radhanagar Turquoise Lagoon Descent",
-    "description": "Coral-rimmed beaches and barefoot island escapes across Havelock Island.",
+    "id": "seed-reel-mauritius",
+    "title": "Mauritius Turquoise Lagoon & Reefs",
+    "description": "Coral-rimmed honeymoon coves, Le Morne aerial views, and tranquil island stays.",
     "placement": "reel",
-    "destinationSlug": "andaman",
+    "destinationSlug": "mauritius",
     "category": "honeymoon",
     "sourceType": "upload",
-    "mp4Url": "assets/videos/andaman-lagoon.mp4",
-    "posterUrl": "assets/images/destinations/andaman.jpg",
+    "mp4Url": "assets/videos/mauritius-lagoon.mp4",
+    "posterUrl": "assets/images/destinations/mauritius.jpg",
     "durationLabel": "0:04",
     "sortOrder": 35,
     "published": true

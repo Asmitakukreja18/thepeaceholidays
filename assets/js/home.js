@@ -43,6 +43,59 @@
       }
     }
 
+    // 2B. Limited-Time Early Bird Offer Countdown Strip
+    const offerSlot = document.getElementById("home-offer-strip");
+    if (offerSlot) {
+      const offer = company?.earlyBirdOffer || {
+        badge: "Limited-Time Offer",
+        headline: "Early Bird Holiday Offer — Save up to ₹9,000",
+        subcopy: "Lock in special seasonal fares on signature international & honeymoon packages before the offer timer resets.",
+        ctaLabel: "Claim Offer Now",
+        ctaHref: "#book-your-trip",
+        cycleHours: 72,
+      };
+      const cycleMs = Math.max(1, Number(offer.cycleHours || 72)) * 3600 * 1000;
+      const calcRemaining = () => Math.max(1000, cycleMs - (Date.now() % cycleMs));
+      offerSlot.innerHTML = `
+        <div class="offer-banner-card">
+          <div>
+            <span class="badge badge-gold">&#9200; ${TPHStore.escapeHtml(offer.badge || "Limited-Time Offer")}</span>
+            <h2 class="font-display" style="margin:0.55rem 0 0.25rem; font-size:clamp(1.25rem, 2.5vw, 1.65rem); color:#fffcf4;">
+              ${TPHStore.escapeHtml(offer.headline)}
+            </h2>
+            <p style="margin:0; font-size:0.86rem; color:rgba(255,252,244,0.84); max-width:56ch;">
+              ${TPHStore.escapeHtml(offer.subcopy)}
+            </p>
+          </div>
+          <div class="offer-timer-grid" aria-label="Offer countdown timer">
+            <div class="offer-timer-cell"><span class="offer-timer-val" id="tph-cd-days">00</span><span class="offer-timer-lbl">Days</span></div>
+            <div class="offer-timer-cell"><span class="offer-timer-val" id="tph-cd-hrs">00</span><span class="offer-timer-lbl">Hrs</span></div>
+            <div class="offer-timer-cell"><span class="offer-timer-val" id="tph-cd-min">00</span><span class="offer-timer-lbl">Min</span></div>
+            <div class="offer-timer-cell"><span class="offer-timer-val" id="tph-cd-sec">00</span><span class="offer-timer-lbl">Sec</span></div>
+          </div>
+          <div>
+            <a href="${TPHStore.escapeHtml(offer.ctaHref || "#book-your-trip")}" class="btn btn-primary">
+              <span>${TPHStore.escapeHtml(offer.ctaLabel || "Claim Offer Now")}</span> ${TPHUI.ARROW_SVG}
+            </a>
+          </div>
+        </div>
+      `;
+      const dEl = document.getElementById("tph-cd-days");
+      const hEl = document.getElementById("tph-cd-hrs");
+      const mEl = document.getElementById("tph-cd-min");
+      const sEl = document.getElementById("tph-cd-sec");
+      const paintCountdown = () => {
+        const totalSec = Math.floor(calcRemaining() / 1000);
+        const pad = (n) => String(n).padStart(2, "0");
+        if (dEl) dEl.textContent = pad(Math.floor(totalSec / 86400));
+        if (hEl) hEl.textContent = pad(Math.floor((totalSec % 86400) / 3600));
+        if (mEl) mEl.textContent = pad(Math.floor((totalSec % 3600) / 60));
+        if (sEl) sEl.textContent = pad(totalSec % 60);
+      };
+      paintCountdown();
+      setInterval(paintCountdown, 1000);
+    }
+
     // 2. Discovery Search Bar
     const discForm = document.getElementById("home-discovery-form");
     if (discForm) {

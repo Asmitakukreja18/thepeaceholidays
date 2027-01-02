@@ -360,5 +360,33 @@
     "highlights": ["Heritage & luxury stays", "Private chauffeur-driven circuits", "Custom multi-city pacing"],
     "packageSlugs": [],
     "featured": false
+  },
+  {
+    "slug": "mauritius",
+    "name": "Mauritius",
+    "country": "Mauritius",
+    "cities": ["Grand Baie", "Le Morne", "Belle Mare", "Ile aux Cerfs"],
+    "scope": "international",
+    "categories": ["beach-island", "city-luxury"],
+    "tagline": "Turquoise coral lagoons, luxury beach resorts, and romantic escapes",
+    "description": "A premier Indian Ocean honeymoon and luxury island escape featuring crystal-clear coral reefs, Ile aux Cerfs catamaran sails, and beachfront resorts.",
+    "image": "assets/images/destinations/mauritius.jpg",
+    "gallery": ["assets/images/destinations/mauritius.jpg"],
+    "bestTimeToVisit": "May – December",
+    "attractions": [
+      "Le Morne Brabant & Underwater Waterfall Viewpoint",
+      "Ile aux Cerfs Island Catamaran Excursion",
+      "Chamarel Seven Coloured Earths & Waterfalls",
+      "North & South Island Tour including Grand Bassin"
+    ],
+    "experiences": [
+      "Full-day catamaran sail & BBQ lunch at Ile aux Cerfs",
+      "Romantic sunset beachfront dining along Le Morne or Belle Mare",
+      "Snorkeling across protected coral lagoon waters"
+    ],
+    "highlights": ["Visa-free / VOA friendly for Indian travelers", "Beachfront 4-Star & 5-Star resorts", "Ideal Honeymoon & Couple retreat"],
+    "packageSlugs": [],
+    "visaSlug": "mauritius",
+    "featured": true
   }
 ]

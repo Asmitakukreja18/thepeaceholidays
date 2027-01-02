@@ -49,9 +49,9 @@
    - `CLOUDINARY_CLOUD_NAME` — Your Cloudinary cloud name
    - `CLOUDINARY_API_KEY` — Your Cloudinary API key
    - `CLOUDINARY_API_SECRET` — Your Cloudinary API secret
-   - `NOTIFY_EMAIL` — `info@thepeaceholidays.com` (receives instant email alerts on every enquiry)
+   - `NOTIFY_EMAIL` — `info@thepeaceholidays.com` (comma-separated for multiple inboxes; receives instant email alerts on every enquiry)
    - `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASS` — Google Workspace / Gmail App Password (e.g., `smtp.gmail.com`, `465`, `info@thepeaceholidays.com`, App Password) OR `RESEND_API_KEY`
-   - `CALLMEBOT_PHONE` (`918169473039`) & `CALLMEBOT_APIKEY` — Optional free 1-minute silent WhatsApp alert key (or `WHATSAPP_CLOUD_TOKEN` + `WHATSAPP_PHONE_ID` + `WHATSAPP_NOTIFY_TO`)
+   - `CALLMEBOT_RECIPIENTS` — Comma-separated `phone:apikey` pairs (e.g. `918169473039:key1,917718020703:key2,919594141969:key3`) so ALL team WhatsApp numbers notify simultaneously (or `WHATSAPP_CLOUD_TOKEN` + `WHATSAPP_PHONE_ID` + comma-separated `WHATSAPP_NOTIFY_TO`)
 5. Click **Deploy** and test everything on the generated `*.vercel.app` preview URL:
    - All pages & clean routes (`/visa`, `/destinations`, `/packages`, `/reviews`, `/admin`, `/no-such-route` → 404)
    - Visa search, filters, country pages, and Enquiry Boarding-Pass confirmation

@@ -119,28 +119,67 @@
     const destVideos = (videos || []).filter((v) => v.destinationSlug === dest.slug);
     const heroVid = destVideos.find((v) => v.mp4Url || v.webmUrl);
 
+    // Keep widescreen backdrop as crisp landscape image so portrait 9:16 videos never stretch/blur
     document.getElementById("dest-hero-media").innerHTML = TPHVideo.createAmbientVideoHTML({
-      mp4Url: heroVid?.mp4Url,
-      webmUrl: heroVid?.webmUrl,
-      posterUrl: heroVid?.posterUrl || dest.image,
+      posterUrl: dest.image,
       alt: `${dest.name}, ${dest.country}`,
       priority: true,
-      showControl: Boolean(heroVid?.mp4Url || heroVid?.webmUrl),
-      parallax: 30,
+      showControl: false,
+      parallax: 26,
     });
 
-    document.getElementById("dest-hero-copy").innerHTML = `
-      <a href="destinations.html" style="color:var(--tph-gold); font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em;">&larr; All Destinations</a>
-      <div style="margin-top:0.85rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span class="badge badge-gold">${dest.scope === "domestic" ? "India Domestic" : TPHStore.escapeHtml(dest.country)}</span>
-        <span class="badge badge-dark">Best Time: ${TPHStore.escapeHtml(dest.bestTimeToVisit)}</span>
+    const copyEl = document.getElementById("dest-hero-copy");
+    if (heroVid && (heroVid.mp4Url || heroVid.webmUrl)) {
+      copyEl.classList.add("hero-content--split");
+    }
+    copyEl.innerHTML = `
+      <div>
+        <a href="destinations.html" style="color:var(--tph-gold); font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em;">&larr; All Destinations</a>
+        <div style="margin-top:0.85rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <span class="badge badge-gold">${dest.scope === "domestic" ? "India Domestic" : TPHStore.escapeHtml(dest.country)}</span>
+          <span class="badge badge-dark">Best Time: ${TPHStore.escapeHtml(dest.bestTimeToVisit)}</span>
+        </div>
+        <h1 class="hero-title" style="margin-top:0.75rem;">${TPHStore.escapeHtml(dest.name)}</h1>
+        <p class="hero-subtitle">${TPHStore.escapeHtml(dest.tagline)}</p>
+        <div style="margin-top:1rem; font-size:0.88rem; color:var(--tph-sand);">
+          <strong>Key Cities &amp; Hubs:</strong> ${TPHStore.escapeHtml((dest.cities || []).join(" · "))}
+        </div>
       </div>
-      <h1 class="hero-title" style="margin-top:0.75rem;">${TPHStore.escapeHtml(dest.name)}</h1>
-      <p class="hero-subtitle">${TPHStore.escapeHtml(dest.tagline)}</p>
-      <div style="margin-top:1rem; font-size:0.88rem; color:var(--tph-sand);">
-        <strong>Key Cities &amp; Hubs:</strong> ${TPHStore.escapeHtml((dest.cities || []).join(" · "))}
-      </div>
+      ${
+        heroVid && (heroVid.mp4Url || heroVid.webmUrl)
+          ? `
+        <div class="dest-hero-reel">
+          ${TPHVideo.createAmbientVideoHTML({
+            mp4Url: heroVid.mp4Url,
+            webmUrl: heroVid.webmUrl,
+            posterUrl: heroVid.posterUrl || dest.image,
+            alt: `${dest.name} video highlight`,
+            priority: true,
+            showControl: false,
+          })}
+          <div class="dest-hero-reel-caption">
+            <span>${TPHStore.escapeHtml(dest.name)} Film</span>
+            <button type="button" id="dest-hero-expand-btn" class="btn btn-primary btn-sm" style="padding:0.28rem 0.65rem; font-size:0.7rem;">Full Screen &#9654;</button>
+          </div>
+        </div>
+      `
+          : ""
+      }
     `;
+
+    const expandBtn = document.getElementById("dest-hero-expand-btn");
+    if (expandBtn && heroVid) {
+      expandBtn.addEventListener("click", () => {
+        TPHVideo.openPlayer({
+          title: `${dest.name} — Travel Film`,
+          subtitle: dest.tagline,
+          vertical: true,
+          mp4Url: heroVid.mp4Url,
+          webmUrl: heroVid.webmUrl,
+          posterUrl: heroVid.posterUrl || dest.image,
+        });
+      });
+    }
 
     const linkedPackages = (packages || []).filter(
       (p) => p.destinationSlug === dest.slug || (dest.packageSlugs || []).includes(p.slug)

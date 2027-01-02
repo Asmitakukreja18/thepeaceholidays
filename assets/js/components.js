@@ -471,9 +471,11 @@
                 <div><span class="visa-fee-label">Delivery Status</span><strong style="color:var(--tph-azure-deep);">${TPHStore.escapeHtml(statusText)}</strong></div>
               </div>
               <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
-                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">All details packaged for Email (info@thepeaceholidays.com) &amp; WhatsApp (+91 81694 73039).</span>
+                <span style="font-size:0.82rem; color:var(--tph-ink-muted);">All details packaged for Email (info@thepeaceholidays.com) &amp; Team WhatsApp Desks (+91 81694 73039, +91 77180 20703, +91 95941 41969).</span>
                 <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">Send on WhatsApp &rarr;</a>
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">WhatsApp Desk 1 &rarr;</a>
+                  <a href="${TPHStore.buildWhatsAppUrl(waLines, "917718020703")}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Desk 2 (&hellip;20703)</a>
+                  <a href="${TPHStore.buildWhatsAppUrl(waLines, "919594141969")}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Desk 3 (&hellip;41969)</a>
                   <a href="${mailHref}" class="btn btn-outline btn-sm">Open Email Copy</a>
                 </div>
               </div>
